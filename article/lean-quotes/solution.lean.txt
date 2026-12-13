@@ -1,0 +1,3 @@
+theorem schanuel (n : ℕ) (z : Fin n → ℂ) (hz : LinearIndependent ℚ z) :
+    (n : Cardinal) ≤ Algebra.trdeg ℚ (IntermediateField.adjoin ℚ
+      (Set.range z ∪ Set.range (Complex.exp ∘ z)))

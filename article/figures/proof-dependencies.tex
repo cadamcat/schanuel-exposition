@@ -1,0 +1,28 @@
+\begin{tikzpicture}[
+  node distance=6mm and 8mm,
+  proofbox/.style={draw=black!40, rounded corners=2pt, align=center,
+               inner sep=5pt, font=\small, text width=0.25\linewidth},
+  link/.style={-{Stealth[length=2mm]}, draw=black!65}
+]
+\node[proofbox] (kummer) {Kummer action\\\S3, Lemma 3.1};
+\node[proofbox, right=of kummer] (fixed) {Algebraic independence\\via fixed line test\\\S3, Proposition 3.2};
+\node[proofbox, right=of fixed] (algebraic) {Algebraic-endpoint\\case excluded};
+
+\node[proofbox, below=of kummer] (branches) {Marked sheets and\\small group equations\\\S4};
+\node[proofbox, right=of branches] (jets) {Geometric lower bound\\and arithmetic upper bound\\\S\S5--6};
+\node[proofbox, right=of jets] (subgroup) {Subgroup germ and\\varying endpoint\\\S7, Proposition 2.1};
+
+\node[proofbox, below=of subgroup] (residue) {Forbidden integral\\translation\\\S2};
+\node[proofbox, left=of residue] (rank) {Differential independence\\Theorem 1.5};
+\node[proofbox, left=of rank] (schanuel) {Transcendence degree\\Theorem 1.1};
+
+\draw[link] (kummer) -- (fixed);
+\draw[link] (fixed) -- (algebraic);
+\draw[link] (kummer) -- (branches);
+\draw[link] (branches) -- (jets);
+\draw[link] (jets) -- (subgroup);
+\draw[link] (subgroup) -- (residue);
+\draw[link] (residue) -- (rank);
+\draw[link] (algebraic.east) -- ++(3mm,0) |- ([yshift=-5mm]rank.south) -- (rank.south);
+\draw[link] (rank) -- (schanuel);
+\end{tikzpicture}
