@@ -1,0 +1,706 @@
+[
+ {
+  "key": "b36913400493de5662b9b521",
+  "text": "The numbers e and pi are both transcendental.",
+  "heard": "The  numbers  e  and  pi  are  both  transcendental.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "b36913400493de5662b9b521",
+  "text": "Neither solves a nonzero polynomial equation with rational coefficients.",
+  "heard": "Neither  solves  a  non -zero  polynomial  equation  with  rational  coefficients.",
+  "ratio": 0.842,
+  "digits_ok": true,
+  "seed": 23
+ },
+ {
+  "key": "b36913400493de5662b9b521",
+  "text": "Could a nonzero polynomial in two variables, with rational coefficients, vanish at the pair e, pi?",
+  "heard": "Could  a  non -zero  polynomial  in  two  variables  with  rational  coefficients  vanish  at  the  pair  E  pi?",
+  "ratio": 0.909,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "b36913400493de5662b9b521",
+  "text": "Linear independence is not enough.",
+  "heard": "Linear  independence  is  not  enough.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "b36913400493de5662b9b521",
+  "text": "The square roots of two and three have an irrational ratio, yet together they satisfy three x squared minus two y squared equals zero.",
+  "heard": "The  square  roots  of  2  and  3  have  an  irrational  ratio,  yet  together  they  satisfy  3x  squared  minus  2y  squared  equals  0.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "b36913400493de5662b9b521",
+  "text": "Stephen Schanuel's conjecture concerns this difference between linear and algebraic independence.",
+  "heard": "Stephen  Chernwell's  conjecture  concerns  this  difference  between  linear  and  algebraic  independence.",
+  "ratio": 0.9,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "b36913400493de5662b9b521",
+  "text": "He proposed it in the nineteen-sixties, and Serge Lang recorded it in nineteen sixty-six.",
+  "heard": "He  proposed  it  in  the  1960s,  and  Serge  Lang  recorded  it  in  1966.",
+  "ratio": 0.649,
+  "digits_ok": true,
+  "seed": 23
+ },
+ {
+  "key": "b36913400493de5662b9b521",
+  "text": "OpenAI released a manuscript asserting a proof, with Lean source, on the twelfth of December twenty twenty-six.",
+  "heard": "OpenAI  released  a  manuscript  asserting  a  proof  with  Lean  Source  on  the  12th  of  December,  2026.",
+  "ratio": 0.842,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "b36913400493de5662b9b521",
+  "text": "The proof has yet to receive independent refereeing.",
+  "heard": "The  proof  has  yet  to  receive  independent  refereeing.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "b36913400493de5662b9b521",
+  "text": "We have not rebuilt the Lean proof or audited its axioms.",
+  "heard": "We  have  not  rebuilt  the  lean  proof  or  audited  its  axioms.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "312cb35d5c9968e9768e7815",
+  "text": "Take complex numbers z one to z n, linearly independent over the rationals: only the combination with all coefficients zero vanishes.",
+  "heard": "Take  complex  numbers,  z1  to  zn,  linearly  independent  over  the  rationals,  only  the  combination  with  all  coefficients,  0,  vanishes.",
+  "ratio": 0.927,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "312cb35d5c9968e9768e7815",
+  "text": "List them together with their exponentials.",
+  "heard": "List  them  together  with  their  exponentials.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "312cb35d5c9968e9768e7815",
+  "text": "The transcendence degree of the field they generate is the largest number of its elements that are algebraically independent over the rationals.",
+  "heard": "The  transcendence  degree  of  the  field  they  generate  is  the  largest  number  of  its  elements  that  are  algebraically  independent  over  the  rationals.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "312cb35d5c9968e9768e7815",
+  "text": "Schanuel's conjecture asks that it be at least n.",
+  "heard": "Shenwell's  conjecture  asks  that  it  be  at  least  n.",
+  "ratio": 0.889,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "312cb35d5c9968e9768e7815",
+  "text": "This is problem three one six one zero zero on MathDB.",
+  "heard": "This  is  problem  316100  on  MathDB.",
+  "ratio": 0.636,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "312cb35d5c9968e9768e7815",
+  "text": "OpenAI's manuscript asserts the full result.",
+  "heard": "OpenAI's  manuscript  asserts  the  full  result.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "312cb35d5c9968e9768e7815",
+  "text": "To see its consequence for e and pi, take the arguments one and i pi.",
+  "heard": "To  see  its  consequence  for  e  and  pi,  take  the  arguments  1  and  i  pi.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 37
+ },
+ {
+  "key": "312cb35d5c9968e9768e7815",
+  "text": "They are rationally independent, and their exponentials are e and minus one.",
+  "heard": "They  are  rationally  independent,  and  their  exponentials  are  e  and  minus  1.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "312cb35d5c9968e9768e7815",
+  "text": "The algebraic numbers i, one and minus one contribute no transcendence.",
+  "heard": "The  algebraic  numbers  i1  and  minus  1  contribute  no  transcendence.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "312cb35d5c9968e9768e7815",
+  "text": "Thus the bound forces e and pi to be algebraically independent.",
+  "heard": "Thus,  the  bound  forces  e  in  pi  to  be  algebraically  independent.",
+  "ratio": 0.952,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "254720ea533dc18c9c6983fb",
+  "text": "For algebraic arguments, the theorem of Lindemann and Weierstrass settles the question.",
+  "heard": "For  algebraic  arguments,  the  theorem  of  Lindemann  and  Weierstrass  settles  the  question.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "254720ea533dc18c9c6983fb",
+  "text": "If z one to z n are algebraic and rationally independent, their n exponentials are algebraically independent.",
+  "heard": "If  z1  to  zn  are  algebraic  and  rationally  independent,  their  n -exponentials  are  algebraically  independent.",
+  "ratio": 0.903,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "254720ea533dc18c9c6983fb",
+  "text": "The bound holds, and it is sharp.",
+  "heard": "The  bound  holds,  and  it  is  sharp.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "254720ea533dc18c9c6983fb",
+  "text": "At the other boundary, every exponential is algebraic, and the arguments are logarithms.",
+  "heard": "At  the  other  boundary,  every  exponential  is  algebraic,  and  the  arguments  are  logarithms.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "254720ea533dc18c9c6983fb",
+  "text": "Baker proved that rationally independent logarithms of nonzero algebraic numbers are linearly independent over the algebraic numbers.",
+  "heard": "Baker  proved  that  rationally  independent  logarithms  of  nonzero  algebraic  numbers  are  linearly  independent  over  the  algebraic  numbers.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "254720ea533dc18c9c6983fb",
+  "text": "Schanuel asks for algebraic independence instead.",
+  "heard": "Shenwell  asks  for  algebraic  independence  instead.",
+  "ratio": 0.833,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "254720ea533dc18c9c6983fb",
+  "text": "James Ax proved an analogue for power series without constant term.",
+  "heard": "James  Axe  proved  an  analogue  for  power  series  without  constant  term.",
+  "ratio": 0.909,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "254720ea533dc18c9c6983fb",
+  "text": "There, the bound is n plus one.",
+  "heard": "There,  the  bound  is  n  plus  1.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "01187e0823708656a2c51277",
+  "text": "The manuscript writes an argument z as an integral: the integral of d u over u, along the path u equals e to the r z, with r running from zero to one.",
+  "heard": "The  manuscript  writes  an  argument  z  as  an  integral,  the  integral  of  du  over  u,  along  the  path  u  equals  e  to  the  rz,  with  r  running  from  0  to  1.",
+  "ratio": 0.906,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "01187e0823708656a2c51277",
+  "text": "Along the path, d u over u equals z d r, so the integral is z.",
+  "heard": "Along  the  path,  du  over  u  equals  z  dr,  so  the  integral  is  z.",
+  "ratio": 0.8,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "01187e0823708656a2c51277",
+  "text": "An additional counterclockwise turn around zero adds two pi i, and leaves the endpoint e to the z unchanged.",
+  "heard": "An  additional  counterclockwise  turn  around  zero  adds  2  pi  i,  and  leaves  the  endpoint  e  to  the  z  unchanged.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "01187e0823708656a2c51277",
+  "text": "The manuscript uses arithmetic information about roots of the endpoints to study these marked integrals.",
+  "heard": "The  manuscript  uses  arithmetic  information  about  roots  of  the  endpoints  to  study  these  marked  integrals.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "5c81b2c63b51c30554fa21cb",
+  "text": "The manuscript's intermediate target concerns differentials.",
+  "heard": "The  manuscript's  intermediate  target  concerns  differentials.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "5c81b2c63b51c30554fa21cb",
+  "text": "Write d for the universal derivation over the rationals.",
+  "heard": "Write  d  for  the  universal  derivation  over  the  rationals.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "5c81b2c63b51c30554fa21cb",
+  "text": "The discrepancy w of z is d z minus d e to the z, over e to the z.",
+  "heard": "The  discrepancy  w  of  z  is  dz  minus  de  to  the  z  over  e  to  the  z.",
+  "ratio": 0.833,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "5c81b2c63b51c30554fa21cb",
+  "text": "For z equal to one, the discrepancy is minus d e over e.",
+  "heard": "For  z  equal  to  1,  the  discrepancy  is  minus  dE  over  E.",
+  "ratio": 0.88,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "5c81b2c63b51c30554fa21cb",
+  "text": "For z equal to i pi, it is d of i pi.",
+  "heard": "For  z  equal  to  i  pi,  it  is  d  of  i  pi.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "5c81b2c63b51c30554fa21cb",
+  "text": "Theorem one point five says that the discrepancies span as many dimensions as the rational rank of z.",
+  "heard": "Theorem  1 .5  says  that  the  discrepancies  span  as  many  dimensions  as  the  rational  rank  of  z.",
+  "ratio": 0.971,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "5c81b2c63b51c30554fa21cb",
+  "text": "The differentials of the field span a space whose dimension is its transcendence degree, and that space contains every discrepancy.",
+  "heard": "The  differentials  of  the  field  span  a  space  whose  dimension  is  its  transcendence  degree,  and  that  space  contains  every  discrepancy.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "5c81b2c63b51c30554fa21cb",
+  "text": "So Theorem one point five gives Schanuel's bound.",
+  "heard": "So,  theorem  1 .5  gives  Chanwell's  bound.",
+  "ratio": 0.8,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "9ac32147f38ee020847126b1",
+  "text": "Suppose it fails.",
+  "heard": "Suppose  it  fails.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "9ac32147f38ee020847126b1",
+  "text": "Adjoin theta, equal to two pi i, and take a shortest counterexample.",
+  "heard": "Adjoin  theta,  equal  to  2  pi  i,  and  take  a  shortest  counterexample.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 37
+ },
+ {
+  "key": "9ac32147f38ee020847126b1",
+  "text": "Its space of discrepancies, A, is a proper subspace.",
+  "heard": "Its  space  of  discrepancies,  A,  is  a  proper  subspace.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "9ac32147f38ee020847126b1",
+  "text": "Minimality shows that A contains no nonzero vector with loop coordinate zero and rational entries.",
+  "heard": "Minimality  shows  that  A  contains  no  non -zero  vector  with  loop  coordinate  0  and  rational  entries.",
+  "ratio": 0.897,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "9ac32147f38ee020847126b1",
+  "text": "The proof now divides by whether all endpoints, e to the z j, are algebraic.",
+  "heard": "The  proof  now  divides  by  whether  all  endpoints  e  to  the  zj  are  algebraic.",
+  "ratio": 0.897,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "9ac32147f38ee020847126b1",
+  "text": "Each case must end in a contradiction.",
+  "heard": "Each  case  must  end  in  a  contradiction.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4daaac28c2515c434f58c915",
+  "text": "Lift the path through u to the power N, where N is a power of two.",
+  "heard": "Lift  the  path  through  U  to  the  power  n,  where  n  is  a  power  of  2.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4daaac28c2515c434f58c915",
+  "text": "The lift ends at a root rho of the endpoint.",
+  "heard": "The  lift  ends  at  a  root  row  of  the  endpoint.",
+  "ratio": 0.9,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4daaac28c2515c434f58c915",
+  "text": "A Galois symmetry raises the root of unity zeta to a power, and multiplies rho by a power of zeta.",
+  "heard": "A  Galois  symmetry  raises  the  root  of  unity  zeta  to  a  power,  and  multiplies  rho  by  a  power  of  zeta.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4daaac28c2515c434f58c915",
+  "text": "In the limit, Galois scales the loop and translates the paths, inside an affine group.",
+  "heard": "In  the  limit,  Galois  scales  the  loop  and  translates  the  paths,  inside  an  affine  group.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4daaac28c2515c434f58c915",
+  "text": "Lemma three point one identifies the closure of this action with a group H, cut out by the root-of-unity relations among the endpoints.",
+  "heard": "Lemma  3 .1  identifies  the  closure  of  this  action  with  a  group  H,  cut  out  by  the  root  of  unity  relations  among  the  endpoints.",
+  "ratio": 0.98,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4daaac28c2515c434f58c915",
+  "text": "When all endpoints are algebraic, there is no nontrivial such relation, so H is the whole group.",
+  "heard": "When  all  endpoints  are  algebraic,  there  is  no  non -trivial  such  relation,  so  H  is  the  whole  group.",
+  "ratio": 0.914,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4daaac28c2515c434f58c915",
+  "text": "The fixed line test of a companion manuscript then excludes every polynomial relation among theta and the z j.",
+  "heard": "The  fixed -line  test  of  a  companion  manuscript  then  excludes  every  polynomial  relation  among  θ  and  the  zj.",
+  "ratio": 0.882,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4daaac28c2515c434f58c915",
+  "text": "This is Proposition three point two.",
+  "heard": "This  is  Proposition  3 .2.",
+  "ratio": 0.909,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4a74ca8ce33a45a5bb232d6f",
+  "text": "Otherwise, the manuscript lets a transcendental endpoint move on the algebraic locus of the tuple, and compares algebraic coordinates with marked logarithms nearby.",
+  "heard": "Otherwise,  the  manuscript  lets  a  transcendental  endpoint  move  on  the  algebraic  locus  of  the  tuple,  and  compares  algebraic  coordinates  with  marked  logarithms  nearby.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4a74ca8ce33a45a5bb232d6f",
+  "text": "Suppose the local image missed the germ of the group H.",
+  "heard": "Suppose  the  local  image  missed  the  germ  of  the  group  H.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4a74ca8ce33a45a5bb232d6f",
+  "text": "Geometry would then push the mean order of vanishing to about L times the degree, while arithmetic caps it at C times the degree, with C fixed.",
+  "heard": "Geometry  would  then  push  the  mean  order  of  vanishing  to  about  L  times  the  degree,  while  arithmetic  caps  it  at  C  times  the  degree  with  C  fixed.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4a74ca8ce33a45a5bb232d6f",
+  "text": "With L larger than C, that is impossible.",
+  "heard": "With  L  larger  than  C,  that  is  impossible.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4a74ca8ce33a45a5bb232d6f",
+  "text": "So the image contains a subgroup germ, whose inverse image still moves the endpoint.",
+  "heard": "So  the  image  contains  a  subgroup  germ  whose  inverse  image  still  moves  the  endpoint.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "608776a7f16721ed34f84d75",
+  "text": "A residue finishes the argument.",
+  "heard": "A  residue  finishes  the  argument.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "608776a7f16721ed34f84d75",
+  "text": "Near a divisor where the moving endpoint has a zero or a pole, each endpoint is a power of a local coordinate times a unit.",
+  "heard": "Near  a  divisor  where  the  moving  endpoint  has  a  zero  or  a  pole,  each  endpoint  is  a  power  of  a  local  coordinate  times  a  unit.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "608776a7f16721ed34f84d75",
+  "text": "The logarithmic differential of the i-th endpoint then has residue m i, an integer.",
+  "heard": "The  logarithmic  differential  of  the  i -th  endpoint  then  has  residue  Mi,  an  integer.",
+  "ratio": 0.897,
+  "digits_ok": true,
+  "seed": 53
+ },
+ {
+  "key": "608776a7f16721ed34f84d75",
+  "text": "So a nonzero integer vector m, with loop coordinate zero, lies in the space A.",
+  "heard": "So  a  non -zero  integer  vector  m  with  loop  coordinate  0  lies  in  the  space  A.",
+  "ratio": 0.903,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "608776a7f16721ed34f84d75",
+  "text": "Minimality excluded exactly such a vector.",
+  "heard": "Minimality  excluded  exactly  such  a  vector.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "608776a7f16721ed34f84d75",
+  "text": "The contradiction proves Theorem one point five, and with it the bound.",
+  "heard": "The  contradiction  proves  theorem  1 .5,  and  with  it,  the  bound.",
+  "ratio": 0.952,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "34318091990823cf82995081",
+  "text": "MathDB asks for the bound for every n at least one and every rationally independent tuple.",
+  "heard": "MathDB  asks  for  the  bound  for  every  n  at  least  one  and  every  rationally  independent  tuple.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "34318091990823cf82995081",
+  "text": "The manuscript's Theorem one point one allows any complex tuple, with the rational rank in place of n.",
+  "heard": "The  manuscript's  theorem  1 .1  allows  any  complex  tuple  with  the  rational  rank  in  place  of  n.",
+  "ratio": 0.971,
+  "digits_ok": true,
+  "seed": 53
+ },
+ {
+  "key": "34318091990823cf82995081",
+  "text": "Choosing a basis from the entries shows that the two are equivalent.",
+  "heard": "Choosing  a  basis  from  the  entries  shows  that  the  two  are  equivalent.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "34318091990823cf82995081",
+  "text": "The Lean theorem schanuel takes a natural number n and a rationally independent tuple z, indexed by Fin n.",
+  "heard": "The  Lean  Theorem  Shanwell  takes  a  natural  number  n  and  a  rationally  independent  tuple  z,  indexed  by  fin  n.",
+  "ratio": 0.944,
+  "digits_ok": true,
+  "seed": 37
+ },
+ {
+  "key": "34318091990823cf82995081",
+  "text": "It concludes that n is at most the transcendence degree, over the rationals, of the field generated by the values of z and of the complex exponential of z.",
+  "heard": "It  concludes  that  n  is  at  most  the  transcendence  degree,  over  the  rationals,  of  the  field  generated  by  the  values  of  z  and  of  the  complex  exponential  of  z.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "34318091990823cf82995081",
+  "text": "Lean also includes the empty tuple, where the bound reads zero at most zero.",
+  "heard": "Lean  also  includes  the  empty  tuple,  where  the  bound  reads  0  at  most  0.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "34318091990823cf82995081",
+  "text": "On source inspection, the Comparator challenge states the same type, with a placeholder for its proof.",
+  "heard": "On  source  inspection,  the  comparator  challenge  states  the  same  type,  with  a  placeholder  for  its  proof.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4b6463db38265ceddf8316c5",
+  "text": "The Lean proof takes a different route.",
+  "heard": "The  lean  proof  takes  a  different  route.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4b6463db38265ceddf8316c5",
+  "text": "It inducts on the rational dimension, after adjoining two pi i, down to a primitive counterexample with a transcendental endpoint.",
+  "heard": "It  inducts  on  the  rational  dimension,  after  adjoining  2pi  i,  down  to  a  primitive  counterexample  with  a  transcendental  endpoint.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4b6463db38265ceddf8316c5",
+  "text": "A separate chain, on logarithms of nonzero algebraic numbers, eliminates algebraic endpoints.",
+  "heard": "A  separate  chain  on  logarithms  of  non -zero  algebraic  numbers  eliminates  algebraic  endpoints.",
+  "ratio": 0.88,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4b6463db38265ceddf8316c5",
+  "text": "The residue comes first.",
+  "heard": "The  residue  comes  first.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4b6463db38265ceddf8316c5",
+  "text": "In Laurent series, for f equal to X to the m times a unit, X times f prime over f has constant coefficient m.",
+  "heard": "In  Loan  series,  for  f  equal  to  x  to  the  m  times  a  unit,  x  times  f  prime  over  f  has  constant  coefficient  m.",
+  "ratio": 0.958,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4b6463db38265ceddf8316c5",
+  "text": "The source uses this to extract an integer order vector.",
+  "heard": "The  source  uses  this  to  extract  an  integer  order  vector.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4b6463db38265ceddf8316c5",
+  "text": "A plane of rational approximations, taken along an ultrafilter, then spans the whole space together with the discrepancies.",
+  "heard": "A  plane  of  rational  approximations  taken  along  an  ultrafilter  then  spans  the  whole  space  together  with  the  discrepancies.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "4b6463db38265ceddf8316c5",
+  "text": "On that plane a jet inequality and a packing bound contradict each other, and the moving endpoint is excluded.",
+  "heard": "On  that  plane,  a  jet  inequality  and  a  packing  bound  contradict  each  other,  and  the  moving  endpoint  is  excluded.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "fb8ecf78494d32f88b440a07",
+  "text": "In the pinned source, the Comparator statement is proved as the theorem schanuel.",
+  "heard": "In  the  pinned  source,  the  comparator  statement  is  proved  as  the  theorem  Shanwell.",
+  "ratio": 0.923,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "fb8ecf78494d32f88b440a07",
+  "text": "We traced this by reading the source.",
+  "heard": "We  traced  this  by  reading  the  source.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 23
+ },
+ {
+  "key": "fb8ecf78494d32f88b440a07",
+  "text": "We have not rebuilt the development or run Comparator.",
+  "heard": "We  have  not  rebuilt  the  development  or  run  Comparator",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "fb8ecf78494d32f88b440a07",
+  "text": "Its configuration permits three axioms: propositional extensionality, quotient soundness and classical choice.",
+  "heard": "Its  configuration  permits  three  axioms,  propositional  extensionality,  quotient  soundness,  and  classical  choice.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "fb8ecf78494d32f88b440a07",
+  "text": "The manuscript also gives applications: the four exponentials conjectures, and the decidability of the real exponential field, through earlier conditional results.",
+  "heard": "The  manuscript  also  gives  applications,  the  four  exponentials  conjectures,  and  the  decidability  of  the  real  exponential  field  through  earlier  conditional  results.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 23
+ },
+ {
+  "key": "fb8ecf78494d32f88b440a07",
+  "text": "A separate manuscript states a p-adic analogue.",
+  "heard": "A  separate  manuscript  states  a  p -adic  analogue.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 37
+ },
+ {
+  "key": "fb8ecf78494d32f88b440a07",
+  "text": "The proof has yet to receive independent refereeing.",
+  "heard": "The  proof  has  yet  to  receive  independent  refereeing.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ },
+ {
+  "key": "fb8ecf78494d32f88b440a07",
+  "text": "The mathematics and the formalization are due to OpenAI and the cited antecedents.",
+  "heard": "The  mathematics  and  the  formalization  are  due  to  OpenAI  and  the  cited  antecedents.",
+  "ratio": 1.0,
+  "digits_ok": true,
+  "seed": 11
+ }
+]

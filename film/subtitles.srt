@@ -1,0 +1,573 @@
+1
+00:00:00,500 --> 00:00:02,800
+The numbers e and pi
+are both transcendental.
+
+2
+00:00:03,610 --> 00:00:07,460
+Neither solves a nonzero polynomial
+equation with rational coefficients.
+
+3
+00:00:08,400 --> 00:00:11,680
+Could a nonzero polynomial in two
+variables, with rational coefficients,
+
+4
+00:00:12,340 --> 00:00:14,090
+vanish at the pair e, pi?
+
+5
+00:00:15,150 --> 00:00:16,800
+Linear independence is not enough.
+
+6
+00:00:17,670 --> 00:00:19,970
+The square roots of 2 and
+3 have an irrational ratio,
+
+7
+00:00:20,290 --> 00:00:23,920
+yet together they satisfy three x
+squared minus two y squared equals zero.
+
+8
+00:00:24,730 --> 00:00:27,660
+Stephen Schanuel's conjecture concerns
+this difference between linear and
+
+9
+00:00:27,660 --> 00:00:31,450
+algebraic independence.
+He proposed it in the 1960s,
+
+10
+00:00:31,450 --> 00:00:34,030
+and Serge Lang recorded it in 1966.
+
+11
+00:00:35,010 --> 00:00:38,050
+OpenAI released a manuscript
+asserting a proof, with Lean source,
+
+12
+00:00:38,050 --> 00:00:43,680
+on 12 December 2026. The proof has
+yet to receive independent refereeing.
+
+13
+00:00:44,510 --> 00:00:47,420
+We have not rebuilt the Lean
+proof or audited its axioms.
+
+14
+00:00:50,883 --> 00:00:55,553
+Take complex numbers z one to z n,
+linearly independent over the rationals:
+
+15
+00:00:55,593 --> 00:00:58,553
+only the combination with all
+coefficients zero vanishes.
+
+16
+00:00:59,483 --> 00:01:01,763
+List them together with
+their exponentials.
+
+17
+00:01:02,443 --> 00:01:05,593
+The transcendence degree of the field
+they generate is the largest number of its
+
+18
+00:01:05,593 --> 00:01:08,313
+elements that are algebraically
+independent over the rationals.
+
+19
+00:01:09,103 --> 00:01:12,023
+Schanuel's conjecture asks
+that it be at least n.
+
+20
+00:01:12,993 --> 00:01:16,703
+This is problem 316100 on MathDB.
+
+21
+00:01:17,713 --> 00:01:19,673
+OpenAI's manuscript
+asserts the full result.
+
+22
+00:01:20,603 --> 00:01:24,423
+To see its consequence for e and pi,
+take the arguments 1 and i pi.
+
+23
+00:01:25,293 --> 00:01:29,723
+They are rationally independent,
+and their exponentials are e and minus 1.
+
+24
+00:01:30,483 --> 00:01:34,663
+The algebraic numbers i,
+1 and minus 1 contribute no transcendence.
+
+25
+00:01:35,473 --> 00:01:39,413
+Thus the bound forces e and pi
+to be algebraically independent.
+
+26
+00:01:42,683 --> 00:01:45,893
+For algebraic arguments, the theorem of
+Lindemann and Weierstrass settles the
+
+27
+00:01:45,893 --> 00:01:50,003
+question. If z one to z n are
+algebraic and rationally independent,
+
+28
+00:01:50,443 --> 00:01:54,673
+their n exponentials are algebraically
+independent. The bound holds,
+
+29
+00:01:54,913 --> 00:01:55,943
+and it is sharp.
+
+30
+00:01:56,793 --> 00:01:59,783
+At the other boundary,
+every exponential is algebraic,
+
+31
+00:01:59,803 --> 00:02:01,343
+and the arguments are logarithms.
+
+32
+00:02:02,173 --> 00:02:06,053
+Baker proved that rationally independent
+logarithms of nonzero algebraic numbers
+
+33
+00:02:06,053 --> 00:02:08,353
+are linearly independent
+over the algebraic numbers.
+
+34
+00:02:09,263 --> 00:02:12,213
+Schanuel asks for algebraic
+independence instead.
+
+35
+00:02:13,223 --> 00:02:18,073
+James Ax proved an analogue for power
+series without constant term. There,
+
+36
+00:02:18,213 --> 00:02:20,173
+the bound is n plus 1.
+
+37
+00:02:24,050 --> 00:02:28,190
+The manuscript writes an argument z as
+an integral: the integral of d u over u,
+
+38
+00:02:28,390 --> 00:02:34,380
+along the path u equals e to the r z, with
+r running from 0 to 1. Along the path,
+
+39
+00:02:34,640 --> 00:02:38,660
+d u over u equals z d r,
+so the integral is z.
+
+40
+00:02:39,420 --> 00:02:42,790
+An additional counterclockwise
+turn around zero adds two pi i,
+
+41
+00:02:43,030 --> 00:02:46,020
+and leaves the endpoint
+e to the z unchanged.
+
+42
+00:02:47,150 --> 00:02:51,130
+The manuscript uses arithmetic information
+about roots of the endpoints to study
+
+43
+00:02:51,130 --> 00:02:52,500
+these marked integrals.
+
+44
+00:02:55,750 --> 00:02:58,540
+The manuscript's intermediate
+target concerns differentials.
+
+45
+00:02:59,470 --> 00:03:02,170
+Write d for the universal
+derivation over the rationals.
+
+46
+00:03:02,960 --> 00:03:08,780
+The discrepancy w of z is d z minus
+d e to the z, over e to the z.
+
+47
+00:03:09,740 --> 00:03:13,510
+For z equal to 1,
+the discrepancy is minus d e over e.
+
+48
+00:03:14,500 --> 00:03:17,830
+For z equal to i pi, it is d of i pi.
+
+49
+00:03:18,950 --> 00:03:23,680
+Theorem 1.5 says that the discrepancies
+span as many dimensions as the rational
+
+50
+00:03:23,680 --> 00:03:28,690
+rank of z. The differentials of the
+field span a space whose dimension is its
+
+51
+00:03:28,690 --> 00:03:32,190
+transcendence degree,
+and that space contains every discrepancy.
+
+52
+00:03:32,960 --> 00:03:35,750
+So Theorem 1.5 gives Schanuel's bound.
+
+53
+00:03:36,870 --> 00:03:40,600
+Suppose it fails. Adjoin theta,
+equal to two pi i,
+
+54
+00:03:40,800 --> 00:03:44,950
+and take a shortest counterexample.
+Its space of discrepancies, A,
+
+55
+00:03:45,190 --> 00:03:46,490
+is a proper subspace.
+
+56
+00:03:47,380 --> 00:03:51,260
+Minimality shows that A contains no
+nonzero vector with loop coordinate zero
+
+57
+00:03:51,260 --> 00:03:52,610
+and rational entries.
+
+58
+00:03:53,300 --> 00:03:57,290
+The proof now divides by whether all
+endpoints, e to the z j, are algebraic.
+
+59
+00:03:57,960 --> 00:04:00,450
+Each case must end in a contradiction.
+
+60
+00:04:04,467 --> 00:04:08,657
+Lift the path through u to the power N,
+where N is a power of two.
+
+61
+00:04:09,467 --> 00:04:11,547
+The lift ends at a root
+rho of the endpoint.
+
+62
+00:04:12,557 --> 00:04:15,657
+A Galois symmetry raises the
+root of unity zeta to a power,
+
+63
+00:04:15,817 --> 00:04:18,337
+and multiplies rho by a power of zeta.
+
+64
+00:04:19,047 --> 00:04:22,167
+In the limit, Galois scales the
+loop and translates the paths,
+
+65
+00:04:22,447 --> 00:04:23,667
+inside an affine group.
+
+66
+00:04:24,657 --> 00:04:28,397
+Lemma 3.1 identifies the closure
+of this action with a group H,
+
+67
+00:04:28,637 --> 00:04:31,907
+cut out by the root-of-unity
+relations among the endpoints.
+
+68
+00:04:33,177 --> 00:04:36,637
+When all endpoints are algebraic,
+there is no nontrivial such relation,
+
+69
+00:04:36,937 --> 00:04:38,337
+so H is the whole group.
+
+70
+00:04:39,187 --> 00:04:42,847
+The fixed line test of a companion
+manuscript then excludes every polynomial
+
+71
+00:04:42,847 --> 00:04:47,727
+relation among theta and the z j.
+This is Proposition 3.2.
+
+72
+00:04:51,733 --> 00:04:54,883
+Otherwise, the manuscript lets a
+transcendental endpoint move on the
+
+73
+00:04:54,883 --> 00:04:56,303
+algebraic locus of the tuple,
+
+74
+00:04:56,383 --> 00:05:00,053
+and compares algebraic coordinates
+with marked logarithms nearby.
+
+75
+00:05:00,983 --> 00:05:03,313
+Suppose the local image missed
+the germ of the group H.
+
+76
+00:05:04,343 --> 00:05:08,403
+Geometry would then push the mean order
+of vanishing to about L times the degree,
+
+77
+00:05:08,623 --> 00:05:12,663
+while arithmetic caps it at C
+times the degree, with C fixed.
+
+78
+00:05:13,593 --> 00:05:18,803
+With L larger than C, that is impossible.
+So the image contains a subgroup germ,
+
+79
+00:05:18,803 --> 00:05:21,123
+whose inverse image
+still moves the endpoint.
+
+80
+00:05:22,093 --> 00:05:23,473
+A residue finishes the argument.
+
+81
+00:05:24,563 --> 00:05:27,143
+Near a divisor where the moving
+endpoint has a zero or a pole,
+
+82
+00:05:27,363 --> 00:05:30,383
+each endpoint is a power of a
+local coordinate times a unit.
+
+83
+00:05:31,333 --> 00:05:36,633
+The logarithmic differential of the i-th
+endpoint then has residue m i, an integer.
+
+84
+00:05:37,343 --> 00:05:41,683
+So a nonzero integer vector m, with loop
+coordinate zero, lies in the space A.
+
+85
+00:05:42,673 --> 00:05:48,223
+Minimality excluded exactly such a vector.
+The contradiction proves Theorem 1.5,
+
+86
+00:05:48,303 --> 00:05:49,953
+and with it the bound.
+
+87
+00:05:53,417 --> 00:05:57,297
+MathDB asks for the bound for every n at
+least 1 and every rationally independent
+
+88
+00:05:57,297 --> 00:06:02,427
+tuple. The manuscript's Theorem
+1.1 allows any complex tuple,
+
+89
+00:06:02,427 --> 00:06:04,347
+with the rational rank in place of n.
+
+90
+00:06:05,397 --> 00:06:08,477
+Choosing a basis from the entries
+shows that the two are equivalent.
+
+91
+00:06:09,247 --> 00:06:12,827
+The Lean theorem schanuel takes a natural
+number n and a rationally independent
+
+92
+00:06:12,827 --> 00:06:15,147
+tuple z, indexed by Fin n.
+
+93
+00:06:16,057 --> 00:06:20,637
+It concludes that n is at most the
+transcendence degree, over the rationals,
+
+94
+00:06:20,737 --> 00:06:25,677
+of the field generated by the values of
+z and of the complex exponential of z.
+
+95
+00:06:26,707 --> 00:06:30,997
+Lean also includes the empty tuple,
+where the bound reads zero at most zero.
+
+96
+00:06:32,027 --> 00:06:35,167
+On source inspection, the Comparator
+challenge states the same type,
+
+97
+00:06:35,347 --> 00:06:37,047
+with a placeholder for its proof.
+
+98
+00:06:41,067 --> 00:06:44,907
+The Lean proof takes a different route.
+It inducts on the rational dimension,
+
+99
+00:06:45,227 --> 00:06:46,567
+after adjoining two pi i,
+
+100
+00:06:46,727 --> 00:06:51,497
+down to a primitive counterexample with a
+transcendental endpoint. A separate chain,
+
+101
+00:06:51,497 --> 00:06:56,147
+on logarithms of nonzero algebraic
+numbers, eliminates algebraic endpoints.
+
+102
+00:06:56,797 --> 00:06:59,657
+The residue comes first.
+In Laurent series,
+
+103
+00:07:00,017 --> 00:07:02,077
+for f equal to X to the m times a unit,
+
+104
+00:07:02,217 --> 00:07:05,517
+X times f prime over f has
+constant coefficient m.
+
+105
+00:07:06,487 --> 00:07:09,527
+The source uses this to extract
+an integer order vector.
+
+106
+00:07:10,657 --> 00:07:13,527
+A plane of rational approximations,
+taken along an ultrafilter,
+
+107
+00:07:13,527 --> 00:07:16,287
+then spans the whole space
+together with the discrepancies.
+
+108
+00:07:17,177 --> 00:07:20,477
+On that plane a jet inequality and a
+packing bound contradict each other,
+
+109
+00:07:20,617 --> 00:07:22,527
+and the moving endpoint is excluded.
+
+110
+00:07:26,533 --> 00:07:29,693
+In the pinned source, the Comparator
+statement is proved as the theorem
+
+111
+00:07:29,693 --> 00:07:33,053
+schanuel.
+We traced this by reading the source.
+
+112
+00:07:33,963 --> 00:07:36,613
+We have not rebuilt the
+development or run Comparator.
+
+113
+00:07:37,443 --> 00:07:41,363
+Its configuration permits three axioms:
+propositional extensionality,
+
+114
+00:07:41,643 --> 00:07:43,943
+quotient soundness and classical choice.
+
+115
+00:07:45,133 --> 00:07:48,503
+The manuscript also gives applications:
+the four exponentials conjectures,
+
+116
+00:07:48,623 --> 00:07:51,123
+and the decidability of
+the real exponential field,
+
+117
+00:07:51,123 --> 00:07:52,843
+through earlier conditional results.
+
+118
+00:07:54,013 --> 00:07:56,453
+A separate manuscript
+states a p-adic analogue.
+
+119
+00:07:57,243 --> 00:07:59,363
+The proof has yet to receive
+independent refereeing.
+
+120
+00:08:00,193 --> 00:08:05,003
+The mathematics and the formalization are
+due to OpenAI and the cited antecedents.
+

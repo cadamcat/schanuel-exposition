@@ -1,0 +1,479 @@
+{
+ "chapter": "c4",
+ "voice": "chatterbox-calm",
+ "model": "chatterbox (Resemble AI, MIT)",
+ "speed": null,
+ "audio": "c4.wav",
+ "duration": 31.7,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 1.78,
+   "where": "chapter start",
+   "reason": [
+    "title card held 2 s, first picture 0.25 s before the first word"
+   ]
+  },
+  {
+   "at": 31.19,
+   "seconds": 0.51,
+   "where": "after c4b3",
+   "reason": [
+    "tail+1.0: picture fades"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c4b1",
+   "status": "interpretation",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.25,
+   "end": 16.86,
+   "holdEnd": 17.24,
+   "text": "The manuscript writes an argument z as an integral: the integral of d u over u, along the path u equals e to the r z, with r running from 0 to 1. Along the path, d u over u equals z d r, so the integral is z.",
+   "words": [
+    {
+     "word": "The",
+     "start": 2.25,
+     "end": 2.3
+    },
+    {
+     "word": "manuscript",
+     "start": 2.29,
+     "end": 2.67
+    },
+    {
+     "word": "writes",
+     "start": 2.67,
+     "end": 2.95
+    },
+    {
+     "word": "an",
+     "start": 2.95,
+     "end": 3.11
+    },
+    {
+     "word": "argument",
+     "start": 3.11,
+     "end": 3.35
+    },
+    {
+     "word": "z",
+     "start": 3.35,
+     "end": 3.61
+    },
+    {
+     "word": "as",
+     "start": 3.61,
+     "end": 3.91
+    },
+    {
+     "word": "an",
+     "start": 3.91,
+     "end": 4.05
+    },
+    {
+     "word": "integral:",
+     "start": 4.05,
+     "end": 4.39
+    },
+    {
+     "word": "the",
+     "start": 4.59,
+     "end": 4.99
+    },
+    {
+     "word": "integral",
+     "start": 4.99,
+     "end": 5.27
+    },
+    {
+     "word": "of",
+     "start": 5.27,
+     "end": 5.59
+    },
+    {
+     "word": "d",
+     "start": 5.59,
+     "end": 5.7
+    },
+    {
+     "word": "u",
+     "start": 5.7,
+     "end": 5.81
+    },
+    {
+     "word": "over",
+     "start": 5.81,
+     "end": 6.13
+    },
+    {
+     "word": "u,",
+     "start": 6.13,
+     "end": 6.39
+    },
+    {
+     "word": "along",
+     "start": 6.59,
+     "end": 7.17
+    },
+    {
+     "word": "the",
+     "start": 7.17,
+     "end": 7.35
+    },
+    {
+     "word": "path",
+     "start": 7.35,
+     "end": 7.53
+    },
+    {
+     "word": "u",
+     "start": 7.53,
+     "end": 7.75
+    },
+    {
+     "word": "equals",
+     "start": 7.75,
+     "end": 8.07
+    },
+    {
+     "word": "e",
+     "start": 8.07,
+     "end": 8.31
+    },
+    {
+     "word": "to",
+     "start": 8.31,
+     "end": 8.49
+    },
+    {
+     "word": "the",
+     "start": 8.49,
+     "end": 8.59
+    },
+    {
+     "word": "r",
+     "start": 8.59,
+     "end": 8.79
+    },
+    {
+     "word": "z,",
+     "start": 8.79,
+     "end": 8.99
+    },
+    {
+     "word": "with",
+     "start": 9.21,
+     "end": 9.75
+    },
+    {
+     "word": "r",
+     "start": 9.75,
+     "end": 9.91
+    },
+    {
+     "word": "running",
+     "start": 9.91,
+     "end": 10.15
+    },
+    {
+     "word": "from",
+     "start": 10.15,
+     "end": 10.41
+    },
+    {
+     "word": "0",
+     "start": 10.41,
+     "end": 10.61
+    },
+    {
+     "word": "to",
+     "start": 10.61,
+     "end": 10.83
+    },
+    {
+     "word": "1.",
+     "start": 10.83,
+     "end": 11.05
+    },
+    {
+     "word": "Along",
+     "start": 11.96,
+     "end": 12.18
+    },
+    {
+     "word": "the",
+     "start": 12.18,
+     "end": 12.36
+    },
+    {
+     "word": "path,",
+     "start": 12.36,
+     "end": 12.58
+    },
+    {
+     "word": "d",
+     "start": 12.84,
+     "end": 13.06
+    },
+    {
+     "word": "u",
+     "start": 13.06,
+     "end": 13.28
+    },
+    {
+     "word": "over",
+     "start": 13.28,
+     "end": 13.94
+    },
+    {
+     "word": "u",
+     "start": 13.94,
+     "end": 14.18
+    },
+    {
+     "word": "equals",
+     "start": 14.18,
+     "end": 14.54
+    },
+    {
+     "word": "z",
+     "start": 14.54,
+     "end": 14.76
+    },
+    {
+     "word": "d",
+     "start": 14.76,
+     "end": 14.89
+    },
+    {
+     "word": "r,",
+     "start": 14.89,
+     "end": 15.02
+    },
+    {
+     "word": "so",
+     "start": 15.3,
+     "end": 15.54
+    },
+    {
+     "word": "the",
+     "start": 15.54,
+     "end": 15.66
+    },
+    {
+     "word": "integral",
+     "start": 15.66,
+     "end": 15.98
+    },
+    {
+     "word": "is",
+     "start": 15.98,
+     "end": 16.3
+    },
+    {
+     "word": "z.",
+     "start": 16.3,
+     "end": 16.86
+    }
+   ]
+  },
+  {
+   "id": "c4b2",
+   "status": "interpretation",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 17.24,
+   "end": 24.22,
+   "holdEnd": 24.785,
+   "text": "An additional counterclockwise turn around zero adds two pi i, and leaves the endpoint e to the z unchanged.",
+   "words": [
+    {
+     "word": "An",
+     "start": 17.62,
+     "end": 17.67
+    },
+    {
+     "word": "additional",
+     "start": 17.65,
+     "end": 18.01
+    },
+    {
+     "word": "counterclockwise",
+     "start": 18.01,
+     "end": 18.71
+    },
+    {
+     "word": "turn",
+     "start": 18.71,
+     "end": 19.13
+    },
+    {
+     "word": "around",
+     "start": 19.13,
+     "end": 19.45
+    },
+    {
+     "word": "zero",
+     "start": 19.45,
+     "end": 19.79
+    },
+    {
+     "word": "adds",
+     "start": 19.79,
+     "end": 20.23
+    },
+    {
+     "word": "two",
+     "start": 20.23,
+     "end": 20.51
+    },
+    {
+     "word": "pi",
+     "start": 20.51,
+     "end": 20.71
+    },
+    {
+     "word": "i,",
+     "start": 20.71,
+     "end": 20.99
+    },
+    {
+     "word": "and",
+     "start": 21.23,
+     "end": 21.71
+    },
+    {
+     "word": "leaves",
+     "start": 21.71,
+     "end": 21.95
+    },
+    {
+     "word": "the",
+     "start": 21.95,
+     "end": 22.09
+    },
+    {
+     "word": "endpoint",
+     "start": 22.09,
+     "end": 22.33
+    },
+    {
+     "word": "e",
+     "start": 22.33,
+     "end": 22.75
+    },
+    {
+     "word": "to",
+     "start": 22.75,
+     "end": 22.91
+    },
+    {
+     "word": "the",
+     "start": 22.91,
+     "end": 23.01
+    },
+    {
+     "word": "z",
+     "start": 23.01,
+     "end": 23.19
+    },
+    {
+     "word": "unchanged.",
+     "start": 23.19,
+     "end": 24.22
+    }
+   ]
+  },
+  {
+   "id": "c4b3",
+   "status": "interpretation",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 24.785,
+   "end": 30.7,
+   "holdEnd": 31.7,
+   "text": "The manuscript uses arithmetic information about roots of the endpoints to study these marked integrals.",
+   "words": [
+    {
+     "word": "The",
+     "start": 25.35,
+     "end": 25.4
+    },
+    {
+     "word": "manuscript",
+     "start": 25.35,
+     "end": 25.77
+    },
+    {
+     "word": "uses",
+     "start": 25.77,
+     "end": 26.17
+    },
+    {
+     "word": "arithmetic",
+     "start": 26.17,
+     "end": 26.59
+    },
+    {
+     "word": "information",
+     "start": 26.59,
+     "end": 27.19
+    },
+    {
+     "word": "about",
+     "start": 27.19,
+     "end": 27.71
+    },
+    {
+     "word": "roots",
+     "start": 27.71,
+     "end": 28.07
+    },
+    {
+     "word": "of",
+     "start": 28.07,
+     "end": 28.25
+    },
+    {
+     "word": "the",
+     "start": 28.25,
+     "end": 28.35
+    },
+    {
+     "word": "endpoints",
+     "start": 28.35,
+     "end": 28.83
+    },
+    {
+     "word": "to",
+     "start": 28.83,
+     "end": 29.05
+    },
+    {
+     "word": "study",
+     "start": 29.05,
+     "end": 29.33
+    },
+    {
+     "word": "these",
+     "start": 29.33,
+     "end": 29.57
+    },
+    {
+     "word": "marked",
+     "start": 29.57,
+     "end": 29.81
+    },
+    {
+     "word": "integrals.",
+     "start": 29.81,
+     "end": 30.7
+    }
+   ]
+  }
+ ]
+}

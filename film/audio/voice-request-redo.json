@@ -1,0 +1,25 @@
+{
+ "voice": "chatterbox-calm",
+ "lead": 0.25,
+ "sent_gap": 0.45,
+ "para_gap": 0.8,
+ "tail": 0.3,
+ "passages": [
+  {
+   "key": "f9c54af07ae6c9a1eb7aadbd",
+   "paragraphs": [
+    [
+     "Thus the bound forces e and pi to be algebraically independent."
+    ]
+   ]
+  },
+  {
+   "key": "19d969281387b47e0f68b0fa",
+   "paragraphs": [
+    [
+     "In Lor-on series, for f equal to X to the m times a unit, X times f prime over f has constant coefficient m."
+    ]
+   ]
+  }
+ ]
+}

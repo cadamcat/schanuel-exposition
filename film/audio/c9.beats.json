@@ -1,0 +1,634 @@
+{
+ "chapter": "c9",
+ "voice": "chatterbox-calm",
+ "model": "chatterbox (Resemble AI, MIT)",
+ "speed": null,
+ "audio": "c9.wav",
+ "duration": 45.46,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 2.46,
+   "where": "chapter start",
+   "reason": [
+    "chapter title over the table header; the first row on screen before the first word"
+   ]
+  },
+  {
+   "at": 44.77,
+   "seconds": 0.69,
+   "where": "after c9b3",
+   "reason": [
+    "tail+1.2: last row read, then the picture fades"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c9b1",
+   "status": "lean",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.8,
+   "end": 17.88,
+   "holdEnd": 18.205,
+   "text": "The Lean proof takes a different route. It inducts on the rational dimension, after adjoining two pi i, down to a primitive counterexample with a transcendental endpoint. A separate chain, on logarithms of nonzero algebraic numbers, eliminates algebraic endpoints.",
+   "words": [
+    {
+     "word": "The",
+     "start": 2.8,
+     "end": 2.87
+    },
+    {
+     "word": "Lean",
+     "start": 2.87,
+     "end": 3.11
+    },
+    {
+     "word": "proof",
+     "start": 3.11,
+     "end": 3.31
+    },
+    {
+     "word": "takes",
+     "start": 3.31,
+     "end": 3.65
+    },
+    {
+     "word": "a",
+     "start": 3.65,
+     "end": 3.83
+    },
+    {
+     "word": "different",
+     "start": 3.83,
+     "end": 4.09
+    },
+    {
+     "word": "route.",
+     "start": 4.09,
+     "end": 4.37
+    },
+    {
+     "word": "It",
+     "start": 5.28,
+     "end": 5.5
+    },
+    {
+     "word": "inducts",
+     "start": 5.5,
+     "end": 5.9
+    },
+    {
+     "word": "on",
+     "start": 5.9,
+     "end": 5.98
+    },
+    {
+     "word": "the",
+     "start": 5.98,
+     "end": 6.06
+    },
+    {
+     "word": "rational",
+     "start": 6.06,
+     "end": 6.3
+    },
+    {
+     "word": "dimension,",
+     "start": 6.3,
+     "end": 6.64
+    },
+    {
+     "word": "after",
+     "start": 6.96,
+     "end": 7.3
+    },
+    {
+     "word": "adjoining",
+     "start": 7.3,
+     "end": 7.72
+    },
+    {
+     "word": "two",
+     "start": 7.72,
+     "end": 7.903
+    },
+    {
+     "word": "pi",
+     "start": 7.903,
+     "end": 8.04
+    },
+    {
+     "word": "i,",
+     "start": 8.04,
+     "end": 8.3
+    },
+    {
+     "word": "down",
+     "start": 8.46,
+     "end": 8.98
+    },
+    {
+     "word": "to",
+     "start": 8.98,
+     "end": 9.12
+    },
+    {
+     "word": "a",
+     "start": 9.12,
+     "end": 9.24
+    },
+    {
+     "word": "primitive",
+     "start": 9.24,
+     "end": 9.52
+    },
+    {
+     "word": "counterexample",
+     "start": 9.52,
+     "end": 10.34
+    },
+    {
+     "word": "with",
+     "start": 10.34,
+     "end": 10.5
+    },
+    {
+     "word": "a",
+     "start": 10.5,
+     "end": 10.58
+    },
+    {
+     "word": "transcendental",
+     "start": 10.58,
+     "end": 11.2
+    },
+    {
+     "word": "endpoint.",
+     "start": 11.2,
+     "end": 11.44
+    },
+    {
+     "word": "A",
+     "start": 12.45,
+     "end": 12.69
+    },
+    {
+     "word": "separate",
+     "start": 12.69,
+     "end": 12.95
+    },
+    {
+     "word": "chain,",
+     "start": 12.95,
+     "end": 13.23
+    },
+    {
+     "word": "on",
+     "start": 13.23,
+     "end": 13.57
+    },
+    {
+     "word": "logarithms",
+     "start": 13.57,
+     "end": 14.23
+    },
+    {
+     "word": "of",
+     "start": 14.23,
+     "end": 14.43
+    },
+    {
+     "word": "nonzero",
+     "start": 14.43,
+     "end": 14.87
+    },
+    {
+     "word": "algebraic",
+     "start": 14.87,
+     "end": 15.43
+    },
+    {
+     "word": "numbers,",
+     "start": 15.43,
+     "end": 15.69
+    },
+    {
+     "word": "eliminates",
+     "start": 15.69,
+     "end": 16.25
+    },
+    {
+     "word": "algebraic",
+     "start": 16.25,
+     "end": 17.17
+    },
+    {
+     "word": "endpoints.",
+     "start": 17.17,
+     "end": 17.88
+    }
+   ]
+  },
+  {
+   "id": "c9b2",
+   "status": "lean",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 18.205,
+   "end": 31.26,
+   "holdEnd": 31.825,
+   "text": "The residue comes first. In Laurent series, for f equal to X to the m times a unit, X times f prime over f has constant coefficient m. The source uses this to extract an integer order vector.",
+   "words": [
+    {
+     "word": "The",
+     "start": 18.53,
+     "end": 18.6
+    },
+    {
+     "word": "residue",
+     "start": 18.6,
+     "end": 18.86
+    },
+    {
+     "word": "comes",
+     "start": 18.86,
+     "end": 19.28
+    },
+    {
+     "word": "first.",
+     "start": 19.28,
+     "end": 19.7
+    },
+    {
+     "word": "In",
+     "start": 20.59,
+     "end": 20.89
+    },
+    {
+     "word": "Laurent",
+     "start": 20.89,
+     "end": 21.09
+    },
+    {
+     "word": "series,",
+     "start": 21.09,
+     "end": 21.39
+    },
+    {
+     "word": "for",
+     "start": 21.75,
+     "end": 22.01
+    },
+    {
+     "word": "f",
+     "start": 22.01,
+     "end": 22.19
+    },
+    {
+     "word": "equal",
+     "start": 22.19,
+     "end": 22.35
+    },
+    {
+     "word": "to",
+     "start": 22.35,
+     "end": 22.53
+    },
+    {
+     "word": "X",
+     "start": 22.53,
+     "end": 22.69
+    },
+    {
+     "word": "to",
+     "start": 22.69,
+     "end": 22.83
+    },
+    {
+     "word": "the",
+     "start": 22.83,
+     "end": 22.95
+    },
+    {
+     "word": "m",
+     "start": 22.95,
+     "end": 23.13
+    },
+    {
+     "word": "times",
+     "start": 23.13,
+     "end": 23.33
+    },
+    {
+     "word": "a",
+     "start": 23.33,
+     "end": 23.55
+    },
+    {
+     "word": "unit,",
+     "start": 23.55,
+     "end": 23.81
+    },
+    {
+     "word": "X",
+     "start": 23.95,
+     "end": 24.33
+    },
+    {
+     "word": "times",
+     "start": 24.33,
+     "end": 24.55
+    },
+    {
+     "word": "f",
+     "start": 24.55,
+     "end": 24.83
+    },
+    {
+     "word": "prime",
+     "start": 24.83,
+     "end": 25.05
+    },
+    {
+     "word": "over",
+     "start": 25.05,
+     "end": 25.31
+    },
+    {
+     "word": "f",
+     "start": 25.31,
+     "end": 25.63
+    },
+    {
+     "word": "has",
+     "start": 25.63,
+     "end": 26.15
+    },
+    {
+     "word": "constant",
+     "start": 26.15,
+     "end": 26.41
+    },
+    {
+     "word": "coefficient",
+     "start": 26.41,
+     "end": 26.87
+    },
+    {
+     "word": "m.",
+     "start": 26.87,
+     "end": 27.25
+    },
+    {
+     "word": "The",
+     "start": 28.22,
+     "end": 28.48
+    },
+    {
+     "word": "source",
+     "start": 28.48,
+     "end": 28.68
+    },
+    {
+     "word": "uses",
+     "start": 28.68,
+     "end": 28.98
+    },
+    {
+     "word": "this",
+     "start": 28.98,
+     "end": 29.24
+    },
+    {
+     "word": "to",
+     "start": 29.24,
+     "end": 29.44
+    },
+    {
+     "word": "extract",
+     "start": 29.44,
+     "end": 29.82
+    },
+    {
+     "word": "an",
+     "start": 29.82,
+     "end": 30.02
+    },
+    {
+     "word": "integer",
+     "start": 30.02,
+     "end": 30.24
+    },
+    {
+     "word": "order",
+     "start": 30.24,
+     "end": 30.54
+    },
+    {
+     "word": "vector.",
+     "start": 30.54,
+     "end": 31.26
+    }
+   ]
+  },
+  {
+   "id": "c9b3",
+   "status": "lean",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 31.825,
+   "end": 44.26,
+   "holdEnd": 45.46,
+   "text": "A plane of rational approximations, taken along an ultrafilter, then spans the whole space together with the discrepancies. On that plane a jet inequality and a packing bound contradict each other, and the moving endpoint is excluded.",
+   "words": [
+    {
+     "word": "A",
+     "start": 32.39,
+     "end": 32.44
+    },
+    {
+     "word": "plane",
+     "start": 32.4,
+     "end": 32.58
+    },
+    {
+     "word": "of",
+     "start": 32.58,
+     "end": 32.72
+    },
+    {
+     "word": "rational",
+     "start": 32.72,
+     "end": 32.98
+    },
+    {
+     "word": "approximations,",
+     "start": 32.98,
+     "end": 33.88
+    },
+    {
+     "word": "taken",
+     "start": 33.88,
+     "end": 34.22
+    },
+    {
+     "word": "along",
+     "start": 34.22,
+     "end": 34.52
+    },
+    {
+     "word": "an",
+     "start": 34.52,
+     "end": 34.7
+    },
+    {
+     "word": "ultrafilter,",
+     "start": 34.7,
+     "end": 35.26
+    },
+    {
+     "word": "then",
+     "start": 35.26,
+     "end": 35.84
+    },
+    {
+     "word": "spans",
+     "start": 35.84,
+     "end": 36.1
+    },
+    {
+     "word": "the",
+     "start": 36.1,
+     "end": 36.34
+    },
+    {
+     "word": "whole",
+     "start": 36.34,
+     "end": 36.5
+    },
+    {
+     "word": "space",
+     "start": 36.5,
+     "end": 36.72
+    },
+    {
+     "word": "together",
+     "start": 36.72,
+     "end": 37.08
+    },
+    {
+     "word": "with",
+     "start": 37.08,
+     "end": 37.36
+    },
+    {
+     "word": "the",
+     "start": 37.36,
+     "end": 37.44
+    },
+    {
+     "word": "discrepancies.",
+     "start": 37.44,
+     "end": 38.02
+    },
+    {
+     "word": "On",
+     "start": 38.91,
+     "end": 39.17
+    },
+    {
+     "word": "that",
+     "start": 39.17,
+     "end": 39.35
+    },
+    {
+     "word": "plane",
+     "start": 39.35,
+     "end": 39.59
+    },
+    {
+     "word": "a",
+     "start": 39.73,
+     "end": 39.87
+    },
+    {
+     "word": "jet",
+     "start": 39.87,
+     "end": 40.01
+    },
+    {
+     "word": "inequality",
+     "start": 40.01,
+     "end": 40.23
+    },
+    {
+     "word": "and",
+     "start": 40.23,
+     "end": 40.75
+    },
+    {
+     "word": "a",
+     "start": 40.75,
+     "end": 40.85
+    },
+    {
+     "word": "packing",
+     "start": 40.85,
+     "end": 41.07
+    },
+    {
+     "word": "bound",
+     "start": 41.07,
+     "end": 41.31
+    },
+    {
+     "word": "contradict",
+     "start": 41.31,
+     "end": 41.69
+    },
+    {
+     "word": "each",
+     "start": 41.69,
+     "end": 41.97
+    },
+    {
+     "word": "other,",
+     "start": 41.97,
+     "end": 42.21
+    },
+    {
+     "word": "and",
+     "start": 42.35,
+     "end": 42.75
+    },
+    {
+     "word": "the",
+     "start": 42.75,
+     "end": 42.85
+    },
+    {
+     "word": "moving",
+     "start": 42.85,
+     "end": 43.07
+    },
+    {
+     "word": "endpoint",
+     "start": 43.07,
+     "end": 43.31
+    },
+    {
+     "word": "is",
+     "start": 43.31,
+     "end": 43.61
+    },
+    {
+     "word": "excluded.",
+     "start": 43.61,
+     "end": 44.26
+    }
+   ]
+  }
+ ]
+}

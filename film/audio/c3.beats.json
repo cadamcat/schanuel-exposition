@@ -1,0 +1,514 @@
+{
+ "chapter": "c3",
+ "voice": "chatterbox-calm",
+ "model": "chatterbox (Resemble AI, MIT)",
+ "speed": null,
+ "audio": "c3.wav",
+ "duration": 41.34,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 1.77,
+   "where": "chapter start",
+   "reason": [
+    "chapter title held 2 s over the first picture, which is on screen 0.25 s before the first word"
+   ]
+  },
+  {
+   "at": 40.1,
+   "seconds": 1.24,
+   "where": "after c3b3",
+   "reason": [
+    "tail+1.6: Ax's bound read, then the picture fades"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c3b1",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.25,
+   "end": 15.51,
+   "holdEnd": 15.935,
+   "text": "For algebraic arguments, the theorem of Lindemann and Weierstrass settles the question. If z one to z n are algebraic and rationally independent, their n exponentials are algebraically independent. The bound holds, and it is sharp.",
+   "words": [
+    {
+     "word": "For",
+     "start": 2.25,
+     "end": 2.3
+    },
+    {
+     "word": "algebraic",
+     "start": 2.26,
+     "end": 2.82
+    },
+    {
+     "word": "arguments,",
+     "start": 2.82,
+     "end": 3.14
+    },
+    {
+     "word": "the",
+     "start": 3.42,
+     "end": 3.58
+    },
+    {
+     "word": "theorem",
+     "start": 3.58,
+     "end": 3.84
+    },
+    {
+     "word": "of",
+     "start": 3.84,
+     "end": 4.02
+    },
+    {
+     "word": "Lindemann",
+     "start": 4.02,
+     "end": 4.38
+    },
+    {
+     "word": "and",
+     "start": 4.38,
+     "end": 4.52
+    },
+    {
+     "word": "Weierstrass",
+     "start": 4.52,
+     "end": 5.02
+    },
+    {
+     "word": "settles",
+     "start": 5.02,
+     "end": 5.36
+    },
+    {
+     "word": "the",
+     "start": 5.36,
+     "end": 5.46
+    },
+    {
+     "word": "question.",
+     "start": 5.46,
+     "end": 5.6
+    },
+    {
+     "word": "If",
+     "start": 6.55,
+     "end": 6.81
+    },
+    {
+     "word": "z",
+     "start": 6.81,
+     "end": 6.923
+    },
+    {
+     "word": "one",
+     "start": 6.923,
+     "end": 7.15
+    },
+    {
+     "word": "to",
+     "start": 7.15,
+     "end": 7.47
+    },
+    {
+     "word": "z",
+     "start": 7.47,
+     "end": 7.57
+    },
+    {
+     "word": "n",
+     "start": 7.57,
+     "end": 7.67
+    },
+    {
+     "word": "are",
+     "start": 7.67,
+     "end": 8.03
+    },
+    {
+     "word": "algebraic",
+     "start": 8.03,
+     "end": 8.77
+    },
+    {
+     "word": "and",
+     "start": 8.77,
+     "end": 8.85
+    },
+    {
+     "word": "rationally",
+     "start": 8.85,
+     "end": 9.33
+    },
+    {
+     "word": "independent,",
+     "start": 9.33,
+     "end": 9.57
+    },
+    {
+     "word": "their",
+     "start": 10.01,
+     "end": 10.39
+    },
+    {
+     "word": "n",
+     "start": 10.39,
+     "end": 10.61
+    },
+    {
+     "word": "exponentials",
+     "start": 10.61,
+     "end": 11.35
+    },
+    {
+     "word": "are",
+     "start": 11.35,
+     "end": 11.49
+    },
+    {
+     "word": "algebraically",
+     "start": 11.49,
+     "end": 12.03
+    },
+    {
+     "word": "independent.",
+     "start": 12.03,
+     "end": 12.37
+    },
+    {
+     "word": "The",
+     "start": 13.52,
+     "end": 13.78
+    },
+    {
+     "word": "bound",
+     "start": 13.78,
+     "end": 13.92
+    },
+    {
+     "word": "holds,",
+     "start": 13.92,
+     "end": 14.24
+    },
+    {
+     "word": "and",
+     "start": 14.48,
+     "end": 14.8
+    },
+    {
+     "word": "it",
+     "start": 14.8,
+     "end": 14.94
+    },
+    {
+     "word": "is",
+     "start": 14.94,
+     "end": 15.06
+    },
+    {
+     "word": "sharp.",
+     "start": 15.06,
+     "end": 15.51
+    }
+   ]
+  },
+  {
+   "id": "c3b2",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 15.935,
+   "end": 31.78,
+   "holdEnd": 32.285,
+   "text": "At the other boundary, every exponential is algebraic, and the arguments are logarithms. Baker proved that rationally independent logarithms of nonzero algebraic numbers are linearly independent over the algebraic numbers. Schanuel asks for algebraic independence instead.",
+   "words": [
+    {
+     "word": "At",
+     "start": 16.36,
+     "end": 16.41
+    },
+    {
+     "word": "the",
+     "start": 16.41,
+     "end": 16.51
+    },
+    {
+     "word": "other",
+     "start": 16.51,
+     "end": 16.73
+    },
+    {
+     "word": "boundary,",
+     "start": 16.73,
+     "end": 17.15
+    },
+    {
+     "word": "every",
+     "start": 17.37,
+     "end": 17.73
+    },
+    {
+     "word": "exponential",
+     "start": 17.73,
+     "end": 18.17
+    },
+    {
+     "word": "is",
+     "start": 18.17,
+     "end": 18.57
+    },
+    {
+     "word": "algebraic,",
+     "start": 18.57,
+     "end": 19.35
+    },
+    {
+     "word": "and",
+     "start": 19.37,
+     "end": 19.57
+    },
+    {
+     "word": "the",
+     "start": 19.57,
+     "end": 19.65
+    },
+    {
+     "word": "arguments",
+     "start": 19.65,
+     "end": 20.03
+    },
+    {
+     "word": "are",
+     "start": 20.03,
+     "end": 20.29
+    },
+    {
+     "word": "logarithms.",
+     "start": 20.29,
+     "end": 20.91
+    },
+    {
+     "word": "Baker",
+     "start": 21.74,
+     "end": 22.04
+    },
+    {
+     "word": "proved",
+     "start": 22.04,
+     "end": 22.36
+    },
+    {
+     "word": "that",
+     "start": 22.36,
+     "end": 22.68
+    },
+    {
+     "word": "rationally",
+     "start": 22.68,
+     "end": 23.18
+    },
+    {
+     "word": "independent",
+     "start": 23.18,
+     "end": 23.38
+    },
+    {
+     "word": "logarithms",
+     "start": 23.38,
+     "end": 24.3
+    },
+    {
+     "word": "of",
+     "start": 24.3,
+     "end": 24.48
+    },
+    {
+     "word": "nonzero",
+     "start": 24.48,
+     "end": 24.86
+    },
+    {
+     "word": "algebraic",
+     "start": 24.86,
+     "end": 25.4
+    },
+    {
+     "word": "numbers",
+     "start": 25.4,
+     "end": 25.62
+    },
+    {
+     "word": "are",
+     "start": 25.62,
+     "end": 25.92
+    },
+    {
+     "word": "linearly",
+     "start": 25.92,
+     "end": 26.2
+    },
+    {
+     "word": "independent",
+     "start": 26.2,
+     "end": 26.64
+    },
+    {
+     "word": "over",
+     "start": 26.64,
+     "end": 27.1
+    },
+    {
+     "word": "the",
+     "start": 27.1,
+     "end": 27.2
+    },
+    {
+     "word": "algebraic",
+     "start": 27.2,
+     "end": 27.68
+    },
+    {
+     "word": "numbers.",
+     "start": 27.68,
+     "end": 27.92
+    },
+    {
+     "word": "Schanuel",
+     "start": 28.83,
+     "end": 29.37
+    },
+    {
+     "word": "asks",
+     "start": 29.37,
+     "end": 29.71
+    },
+    {
+     "word": "for",
+     "start": 29.71,
+     "end": 30.03
+    },
+    {
+     "word": "algebraic",
+     "start": 30.03,
+     "end": 30.59
+    },
+    {
+     "word": "independence",
+     "start": 30.59,
+     "end": 30.81
+    },
+    {
+     "word": "instead.",
+     "start": 30.81,
+     "end": 31.78
+    }
+   ]
+  },
+  {
+   "id": "c3b3",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 32.285,
+   "end": 39.74,
+   "holdEnd": 41.34,
+   "text": "James Ax proved an analogue for power series without constant term. There, the bound is n plus 1.",
+   "words": [
+    {
+     "word": "James",
+     "start": 32.79,
+     "end": 32.95
+    },
+    {
+     "word": "Ax",
+     "start": 32.95,
+     "end": 33.45
+    },
+    {
+     "word": "proved",
+     "start": 33.45,
+     "end": 33.63
+    },
+    {
+     "word": "an",
+     "start": 33.63,
+     "end": 33.87
+    },
+    {
+     "word": "analogue",
+     "start": 33.87,
+     "end": 34.37
+    },
+    {
+     "word": "for",
+     "start": 34.37,
+     "end": 34.53
+    },
+    {
+     "word": "power",
+     "start": 34.53,
+     "end": 34.75
+    },
+    {
+     "word": "series",
+     "start": 34.75,
+     "end": 35.13
+    },
+    {
+     "word": "without",
+     "start": 35.13,
+     "end": 35.47
+    },
+    {
+     "word": "constant",
+     "start": 35.47,
+     "end": 35.97
+    },
+    {
+     "word": "term.",
+     "start": 35.97,
+     "end": 36.37
+    },
+    {
+     "word": "There,",
+     "start": 37.24,
+     "end": 37.64
+    },
+    {
+     "word": "the",
+     "start": 37.78,
+     "end": 38.04
+    },
+    {
+     "word": "bound",
+     "start": 38.04,
+     "end": 38.28
+    },
+    {
+     "word": "is",
+     "start": 38.28,
+     "end": 38.6
+    },
+    {
+     "word": "n",
+     "start": 38.6,
+     "end": 38.9
+    },
+    {
+     "word": "plus",
+     "start": 38.9,
+     "end": 39.12
+    },
+    {
+     "word": "1.",
+     "start": 39.12,
+     "end": 39.74
+    }
+   ]
+  }
+ ]
+}

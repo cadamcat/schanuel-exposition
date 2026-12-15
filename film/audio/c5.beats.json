@@ -1,0 +1,906 @@
+{
+ "chapter": "c5",
+ "voice": "chatterbox-calm",
+ "model": "chatterbox (Resemble AI, MIT)",
+ "speed": null,
+ "audio": "c5.wav",
+ "duration": 68.15,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 1.91,
+   "where": "chapter start",
+   "reason": [
+    "chapter title over the first picture, which is on screen 0.25 s before the first word"
+   ]
+  },
+  {
+   "at": 43.08,
+   "seconds": 0.4,
+   "where": "passage join",
+   "reason": [
+    "median paragraph pause of the voice in this chapter"
+   ]
+  },
+  {
+   "at": 67.4,
+   "seconds": 0.75,
+   "where": "after c5b5",
+   "reason": [
+    "tail+1.2: map read, then the picture fades"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c5b1",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.25,
+   "end": 15.28,
+   "holdEnd": 15.76,
+   "text": "The manuscript's intermediate target concerns differentials. Write d for the universal derivation over the rationals. The discrepancy w of z is d z minus d e to the z, over e to the z.",
+   "words": [
+    {
+     "word": "The",
+     "start": 2.25,
+     "end": 2.32
+    },
+    {
+     "word": "manuscript's",
+     "start": 2.32,
+     "end": 2.98
+    },
+    {
+     "word": "intermediate",
+     "start": 2.98,
+     "end": 3.24
+    },
+    {
+     "word": "target",
+     "start": 3.24,
+     "end": 3.76
+    },
+    {
+     "word": "concerns",
+     "start": 3.76,
+     "end": 4.16
+    },
+    {
+     "word": "differentials.",
+     "start": 4.16,
+     "end": 5.04
+    },
+    {
+     "word": "Write",
+     "start": 5.97,
+     "end": 6.21
+    },
+    {
+     "word": "d",
+     "start": 6.21,
+     "end": 6.45
+    },
+    {
+     "word": "for",
+     "start": 6.45,
+     "end": 6.73
+    },
+    {
+     "word": "the",
+     "start": 6.73,
+     "end": 6.85
+    },
+    {
+     "word": "universal",
+     "start": 6.85,
+     "end": 7.09
+    },
+    {
+     "word": "derivation",
+     "start": 7.09,
+     "end": 7.75
+    },
+    {
+     "word": "over",
+     "start": 7.75,
+     "end": 8.01
+    },
+    {
+     "word": "the",
+     "start": 8.01,
+     "end": 8.15
+    },
+    {
+     "word": "rationals.",
+     "start": 8.15,
+     "end": 8.67
+    },
+    {
+     "word": "The",
+     "start": 9.46,
+     "end": 9.66
+    },
+    {
+     "word": "discrepancy",
+     "start": 9.66,
+     "end": 10.24
+    },
+    {
+     "word": "w",
+     "start": 10.24,
+     "end": 10.5
+    },
+    {
+     "word": "of",
+     "start": 10.5,
+     "end": 10.84
+    },
+    {
+     "word": "z",
+     "start": 10.84,
+     "end": 11.02
+    },
+    {
+     "word": "is",
+     "start": 11.02,
+     "end": 11.46
+    },
+    {
+     "word": "d",
+     "start": 11.46,
+     "end": 11.62
+    },
+    {
+     "word": "z",
+     "start": 11.62,
+     "end": 11.78
+    },
+    {
+     "word": "minus",
+     "start": 11.78,
+     "end": 12.52
+    },
+    {
+     "word": "d",
+     "start": 12.52,
+     "end": 12.73
+    },
+    {
+     "word": "e",
+     "start": 12.73,
+     "end": 12.94
+    },
+    {
+     "word": "to",
+     "start": 12.94,
+     "end": 13.16
+    },
+    {
+     "word": "the",
+     "start": 13.16,
+     "end": 13.34
+    },
+    {
+     "word": "z,",
+     "start": 13.34,
+     "end": 13.54
+    },
+    {
+     "word": "over",
+     "start": 13.54,
+     "end": 14.2
+    },
+    {
+     "word": "e",
+     "start": 14.2,
+     "end": 14.5
+    },
+    {
+     "word": "to",
+     "start": 14.5,
+     "end": 14.72
+    },
+    {
+     "word": "the",
+     "start": 14.72,
+     "end": 14.82
+    },
+    {
+     "word": "z.",
+     "start": 14.82,
+     "end": 15.28
+    }
+   ]
+  },
+  {
+   "id": "c5b2",
+   "status": "interpretation",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 15.76,
+   "end": 24.33,
+   "holdEnd": 24.89,
+   "text": "For z equal to 1, the discrepancy is minus d e over e. For z equal to i pi, it is d of i pi.",
+   "words": [
+    {
+     "word": "For",
+     "start": 16.24,
+     "end": 16.49
+    },
+    {
+     "word": "z",
+     "start": 16.49,
+     "end": 16.69
+    },
+    {
+     "word": "equal",
+     "start": 16.69,
+     "end": 17.05
+    },
+    {
+     "word": "to",
+     "start": 17.05,
+     "end": 17.29
+    },
+    {
+     "word": "1,",
+     "start": 17.29,
+     "end": 17.47
+    },
+    {
+     "word": "the",
+     "start": 17.69,
+     "end": 17.95
+    },
+    {
+     "word": "discrepancy",
+     "start": 17.95,
+     "end": 18.61
+    },
+    {
+     "word": "is",
+     "start": 18.61,
+     "end": 18.79
+    },
+    {
+     "word": "minus",
+     "start": 18.79,
+     "end": 19.09
+    },
+    {
+     "word": "d",
+     "start": 19.09,
+     "end": 19.3
+    },
+    {
+     "word": "e",
+     "start": 19.3,
+     "end": 19.51
+    },
+    {
+     "word": "over",
+     "start": 19.51,
+     "end": 19.79
+    },
+    {
+     "word": "e.",
+     "start": 19.79,
+     "end": 20.01
+    },
+    {
+     "word": "For",
+     "start": 21.0,
+     "end": 21.28
+    },
+    {
+     "word": "z",
+     "start": 21.28,
+     "end": 21.46
+    },
+    {
+     "word": "equal",
+     "start": 21.46,
+     "end": 21.76
+    },
+    {
+     "word": "to",
+     "start": 21.76,
+     "end": 21.98
+    },
+    {
+     "word": "i",
+     "start": 21.98,
+     "end": 22.16
+    },
+    {
+     "word": "pi,",
+     "start": 22.16,
+     "end": 22.3
+    },
+    {
+     "word": "it",
+     "start": 22.52,
+     "end": 22.92
+    },
+    {
+     "word": "is",
+     "start": 22.92,
+     "end": 23.14
+    },
+    {
+     "word": "d",
+     "start": 23.14,
+     "end": 23.46
+    },
+    {
+     "word": "of",
+     "start": 23.46,
+     "end": 23.72
+    },
+    {
+     "word": "i",
+     "start": 23.72,
+     "end": 23.82
+    },
+    {
+     "word": "pi.",
+     "start": 23.82,
+     "end": 24.33
+    }
+   ]
+  },
+  {
+   "id": "c5b3",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 24.89,
+   "end": 42.25,
+   "holdEnd": 43.08,
+   "text": "Theorem 1.5 says that the discrepancies span as many dimensions as the rational rank of z. The differentials of the field span a space whose dimension is its transcendence degree, and that space contains every discrepancy. So Theorem 1.5 gives Schanuel's bound.",
+   "words": [
+    {
+     "word": "Theorem",
+     "start": 25.45,
+     "end": 25.66
+    },
+    {
+     "word": "1.5",
+     "start": 25.66,
+     "end": 26.44
+    },
+    {
+     "word": "says",
+     "start": 26.44,
+     "end": 26.82
+    },
+    {
+     "word": "that",
+     "start": 26.82,
+     "end": 27.18
+    },
+    {
+     "word": "the",
+     "start": 27.18,
+     "end": 27.38
+    },
+    {
+     "word": "discrepancies",
+     "start": 27.38,
+     "end": 28.0
+    },
+    {
+     "word": "span",
+     "start": 28.0,
+     "end": 28.24
+    },
+    {
+     "word": "as",
+     "start": 28.24,
+     "end": 28.58
+    },
+    {
+     "word": "many",
+     "start": 28.58,
+     "end": 28.76
+    },
+    {
+     "word": "dimensions",
+     "start": 28.76,
+     "end": 29.22
+    },
+    {
+     "word": "as",
+     "start": 29.22,
+     "end": 29.76
+    },
+    {
+     "word": "the",
+     "start": 29.76,
+     "end": 29.86
+    },
+    {
+     "word": "rational",
+     "start": 29.86,
+     "end": 30.18
+    },
+    {
+     "word": "rank",
+     "start": 30.18,
+     "end": 30.46
+    },
+    {
+     "word": "of",
+     "start": 30.46,
+     "end": 30.66
+    },
+    {
+     "word": "z.",
+     "start": 30.66,
+     "end": 30.78
+    },
+    {
+     "word": "The",
+     "start": 31.69,
+     "end": 31.89
+    },
+    {
+     "word": "differentials",
+     "start": 31.89,
+     "end": 32.51
+    },
+    {
+     "word": "of",
+     "start": 32.51,
+     "end": 32.63
+    },
+    {
+     "word": "the",
+     "start": 32.63,
+     "end": 32.75
+    },
+    {
+     "word": "field",
+     "start": 32.75,
+     "end": 33.09
+    },
+    {
+     "word": "span",
+     "start": 33.09,
+     "end": 33.39
+    },
+    {
+     "word": "a",
+     "start": 33.39,
+     "end": 33.63
+    },
+    {
+     "word": "space",
+     "start": 33.63,
+     "end": 33.95
+    },
+    {
+     "word": "whose",
+     "start": 33.95,
+     "end": 34.23
+    },
+    {
+     "word": "dimension",
+     "start": 34.23,
+     "end": 34.57
+    },
+    {
+     "word": "is",
+     "start": 34.57,
+     "end": 35.03
+    },
+    {
+     "word": "its",
+     "start": 35.03,
+     "end": 35.19
+    },
+    {
+     "word": "transcendence",
+     "start": 35.19,
+     "end": 35.77
+    },
+    {
+     "word": "degree,",
+     "start": 35.77,
+     "end": 36.01
+    },
+    {
+     "word": "and",
+     "start": 36.25,
+     "end": 36.77
+    },
+    {
+     "word": "that",
+     "start": 36.77,
+     "end": 36.89
+    },
+    {
+     "word": "space",
+     "start": 36.89,
+     "end": 37.13
+    },
+    {
+     "word": "contains",
+     "start": 37.13,
+     "end": 37.57
+    },
+    {
+     "word": "every",
+     "start": 37.57,
+     "end": 37.97
+    },
+    {
+     "word": "discrepancy.",
+     "start": 37.97,
+     "end": 38.69
+    },
+    {
+     "word": "So",
+     "start": 39.46,
+     "end": 39.68
+    },
+    {
+     "word": "Theorem",
+     "start": 39.7,
+     "end": 40.02
+    },
+    {
+     "word": "1.5",
+     "start": 40.02,
+     "end": 40.76
+    },
+    {
+     "word": "gives",
+     "start": 40.76,
+     "end": 41.18
+    },
+    {
+     "word": "Schanuel's",
+     "start": 41.18,
+     "end": 41.74
+    },
+    {
+     "word": "bound.",
+     "start": 41.74,
+     "end": 42.25
+    }
+   ]
+  },
+  {
+   "id": "c5b4",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 43.08,
+   "end": 59.11,
+   "holdEnd": 59.455,
+   "text": "Suppose it fails. Adjoin theta, equal to two pi i, and take a shortest counterexample. Its space of discrepancies, A, is a proper subspace. Minimality shows that A contains no nonzero vector with loop coordinate zero and rational entries.",
+   "words": [
+    {
+     "word": "Suppose",
+     "start": 43.37,
+     "end": 43.65
+    },
+    {
+     "word": "it",
+     "start": 43.65,
+     "end": 43.79
+    },
+    {
+     "word": "fails.",
+     "start": 43.79,
+     "end": 44.09
+    },
+    {
+     "word": "Adjoin",
+     "start": 44.94,
+     "end": 45.38
+    },
+    {
+     "word": "theta,",
+     "start": 45.38,
+     "end": 45.56
+    },
+    {
+     "word": "equal",
+     "start": 45.78,
+     "end": 46.3
+    },
+    {
+     "word": "to",
+     "start": 46.3,
+     "end": 46.52
+    },
+    {
+     "word": "two",
+     "start": 46.52,
+     "end": 46.68
+    },
+    {
+     "word": "pi",
+     "start": 46.68,
+     "end": 46.84
+    },
+    {
+     "word": "i,",
+     "start": 46.84,
+     "end": 47.1
+    },
+    {
+     "word": "and",
+     "start": 47.3,
+     "end": 47.62
+    },
+    {
+     "word": "take",
+     "start": 47.62,
+     "end": 47.76
+    },
+    {
+     "word": "a",
+     "start": 47.76,
+     "end": 47.82
+    },
+    {
+     "word": "shortest",
+     "start": 47.82,
+     "end": 48.14
+    },
+    {
+     "word": "counterexample.",
+     "start": 48.14,
+     "end": 49.0
+    },
+    {
+     "word": "Its",
+     "start": 49.71,
+     "end": 49.97
+    },
+    {
+     "word": "space",
+     "start": 49.97,
+     "end": 50.15
+    },
+    {
+     "word": "of",
+     "start": 50.15,
+     "end": 50.35
+    },
+    {
+     "word": "discrepancies,",
+     "start": 50.35,
+     "end": 51.09
+    },
+    {
+     "word": "A,",
+     "start": 51.21,
+     "end": 51.45
+    },
+    {
+     "word": "is",
+     "start": 51.69,
+     "end": 52.13
+    },
+    {
+     "word": "a",
+     "start": 52.13,
+     "end": 52.19
+    },
+    {
+     "word": "proper",
+     "start": 52.19,
+     "end": 52.45
+    },
+    {
+     "word": "subspace.",
+     "start": 52.45,
+     "end": 52.99
+    },
+    {
+     "word": "Minimality",
+     "start": 53.88,
+     "end": 54.44
+    },
+    {
+     "word": "shows",
+     "start": 54.44,
+     "end": 54.66
+    },
+    {
+     "word": "that",
+     "start": 54.66,
+     "end": 54.98
+    },
+    {
+     "word": "A",
+     "start": 54.98,
+     "end": 55.18
+    },
+    {
+     "word": "contains",
+     "start": 55.18,
+     "end": 55.5
+    },
+    {
+     "word": "no",
+     "start": 55.5,
+     "end": 55.8
+    },
+    {
+     "word": "nonzero",
+     "start": 55.8,
+     "end": 56.32
+    },
+    {
+     "word": "vector",
+     "start": 56.32,
+     "end": 56.62
+    },
+    {
+     "word": "with",
+     "start": 56.62,
+     "end": 56.94
+    },
+    {
+     "word": "loop",
+     "start": 56.94,
+     "end": 57.14
+    },
+    {
+     "word": "coordinate",
+     "start": 57.14,
+     "end": 57.42
+    },
+    {
+     "word": "zero",
+     "start": 57.42,
+     "end": 57.76
+    },
+    {
+     "word": "and",
+     "start": 57.76,
+     "end": 58.06
+    },
+    {
+     "word": "rational",
+     "start": 58.06,
+     "end": 58.32
+    },
+    {
+     "word": "entries.",
+     "start": 58.32,
+     "end": 59.11
+    }
+   ]
+  },
+  {
+   "id": "c5b5",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 59.455,
+   "end": 66.95,
+   "holdEnd": 68.15,
+   "text": "The proof now divides by whether all endpoints, e to the z j, are algebraic. Each case must end in a contradiction.",
+   "words": [
+    {
+     "word": "The",
+     "start": 59.8,
+     "end": 59.85
+    },
+    {
+     "word": "proof",
+     "start": 59.85,
+     "end": 59.99
+    },
+    {
+     "word": "now",
+     "start": 59.99,
+     "end": 60.19
+    },
+    {
+     "word": "divides",
+     "start": 60.19,
+     "end": 60.63
+    },
+    {
+     "word": "by",
+     "start": 60.63,
+     "end": 60.85
+    },
+    {
+     "word": "whether",
+     "start": 60.85,
+     "end": 61.05
+    },
+    {
+     "word": "all",
+     "start": 61.05,
+     "end": 61.25
+    },
+    {
+     "word": "endpoints,",
+     "start": 61.25,
+     "end": 61.81
+    },
+    {
+     "word": "e",
+     "start": 61.81,
+     "end": 62.11
+    },
+    {
+     "word": "to",
+     "start": 62.11,
+     "end": 62.31
+    },
+    {
+     "word": "the",
+     "start": 62.31,
+     "end": 62.43
+    },
+    {
+     "word": "z",
+     "start": 62.43,
+     "end": 62.56
+    },
+    {
+     "word": "j,",
+     "start": 62.56,
+     "end": 62.69
+    },
+    {
+     "word": "are",
+     "start": 62.69,
+     "end": 63.11
+    },
+    {
+     "word": "algebraic.",
+     "start": 63.11,
+     "end": 63.79
+    },
+    {
+     "word": "Each",
+     "start": 64.46,
+     "end": 64.76
+    },
+    {
+     "word": "case",
+     "start": 64.76,
+     "end": 65.1
+    },
+    {
+     "word": "must",
+     "start": 65.1,
+     "end": 65.36
+    },
+    {
+     "word": "end",
+     "start": 65.36,
+     "end": 65.7
+    },
+    {
+     "word": "in",
+     "start": 65.7,
+     "end": 65.94
+    },
+    {
+     "word": "a",
+     "start": 65.94,
+     "end": 66.04
+    },
+    {
+     "word": "contradiction.",
+     "start": 66.04,
+     "end": 66.95
+    }
+   ]
+  }
+ ]
+}

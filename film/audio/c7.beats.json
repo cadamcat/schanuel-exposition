@@ -1,0 +1,866 @@
+{
+ "chapter": "c7",
+ "voice": "chatterbox-calm",
+ "model": "chatterbox (Resemble AI, MIT)",
+ "speed": null,
+ "audio": "c7.wav",
+ "duration": 62.22,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 2.34,
+   "where": "chapter start",
+   "reason": [
+    "the proof map holds under the chapter title"
+   ]
+  },
+  {
+   "at": 61.45,
+   "seconds": 0.77,
+   "where": "after c7b4",
+   "reason": [
+    "tail+1.2: map read, then the picture fades"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c7b1",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.8,
+   "end": 11.12,
+   "holdEnd": 11.585,
+   "text": "Otherwise, the manuscript lets a transcendental endpoint move on the algebraic locus of the tuple, and compares algebraic coordinates with marked logarithms nearby.",
+   "words": [
+    {
+     "word": "Otherwise,",
+     "start": 2.8,
+     "end": 3.05
+    },
+    {
+     "word": "the",
+     "start": 3.35,
+     "end": 3.51
+    },
+    {
+     "word": "manuscript",
+     "start": 3.51,
+     "end": 3.91
+    },
+    {
+     "word": "lets",
+     "start": 3.91,
+     "end": 4.25
+    },
+    {
+     "word": "a",
+     "start": 4.25,
+     "end": 4.37
+    },
+    {
+     "word": "transcendental",
+     "start": 4.37,
+     "end": 5.01
+    },
+    {
+     "word": "endpoint",
+     "start": 5.01,
+     "end": 5.23
+    },
+    {
+     "word": "move",
+     "start": 5.23,
+     "end": 5.69
+    },
+    {
+     "word": "on",
+     "start": 5.69,
+     "end": 5.89
+    },
+    {
+     "word": "the",
+     "start": 5.89,
+     "end": 5.95
+    },
+    {
+     "word": "algebraic",
+     "start": 5.95,
+     "end": 6.49
+    },
+    {
+     "word": "locus",
+     "start": 6.49,
+     "end": 6.79
+    },
+    {
+     "word": "of",
+     "start": 6.79,
+     "end": 6.93
+    },
+    {
+     "word": "the",
+     "start": 6.93,
+     "end": 7.01
+    },
+    {
+     "word": "tuple,",
+     "start": 7.01,
+     "end": 7.37
+    },
+    {
+     "word": "and",
+     "start": 7.45,
+     "end": 7.83
+    },
+    {
+     "word": "compares",
+     "start": 7.83,
+     "end": 8.19
+    },
+    {
+     "word": "algebraic",
+     "start": 8.19,
+     "end": 8.85
+    },
+    {
+     "word": "coordinates",
+     "start": 8.85,
+     "end": 9.17
+    },
+    {
+     "word": "with",
+     "start": 9.17,
+     "end": 9.51
+    },
+    {
+     "word": "marked",
+     "start": 9.51,
+     "end": 9.77
+    },
+    {
+     "word": "logarithms",
+     "start": 9.77,
+     "end": 10.39
+    },
+    {
+     "word": "nearby.",
+     "start": 10.39,
+     "end": 11.12
+    }
+   ]
+  },
+  {
+   "id": "c7b2",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 11.585,
+   "end": 32.19,
+   "holdEnd": 32.65,
+   "text": "Suppose the local image missed the germ of the group H. Geometry would then push the mean order of vanishing to about L times the degree, while arithmetic caps it at C times the degree, with C fixed. With L larger than C, that is impossible. So the image contains a subgroup germ, whose inverse image still moves the endpoint.",
+   "words": [
+    {
+     "word": "Suppose",
+     "start": 12.05,
+     "end": 12.2
+    },
+    {
+     "word": "the",
+     "start": 12.2,
+     "end": 12.5
+    },
+    {
+     "word": "local",
+     "start": 12.5,
+     "end": 12.68
+    },
+    {
+     "word": "image",
+     "start": 12.68,
+     "end": 13.0
+    },
+    {
+     "word": "missed",
+     "start": 13.0,
+     "end": 13.3
+    },
+    {
+     "word": "the",
+     "start": 13.3,
+     "end": 13.44
+    },
+    {
+     "word": "germ",
+     "start": 13.44,
+     "end": 13.66
+    },
+    {
+     "word": "of",
+     "start": 13.66,
+     "end": 13.82
+    },
+    {
+     "word": "the",
+     "start": 13.82,
+     "end": 13.92
+    },
+    {
+     "word": "group",
+     "start": 13.92,
+     "end": 14.12
+    },
+    {
+     "word": "H.",
+     "start": 14.12,
+     "end": 14.38
+    },
+    {
+     "word": "Geometry",
+     "start": 15.41,
+     "end": 15.99
+    },
+    {
+     "word": "would",
+     "start": 15.99,
+     "end": 16.19
+    },
+    {
+     "word": "then",
+     "start": 16.19,
+     "end": 16.37
+    },
+    {
+     "word": "push",
+     "start": 16.37,
+     "end": 16.65
+    },
+    {
+     "word": "the",
+     "start": 16.65,
+     "end": 16.85
+    },
+    {
+     "word": "mean",
+     "start": 16.85,
+     "end": 16.99
+    },
+    {
+     "word": "order",
+     "start": 16.99,
+     "end": 17.21
+    },
+    {
+     "word": "of",
+     "start": 17.21,
+     "end": 17.47
+    },
+    {
+     "word": "vanishing",
+     "start": 17.47,
+     "end": 17.93
+    },
+    {
+     "word": "to",
+     "start": 17.93,
+     "end": 18.33
+    },
+    {
+     "word": "about",
+     "start": 18.33,
+     "end": 18.55
+    },
+    {
+     "word": "L",
+     "start": 18.55,
+     "end": 18.75
+    },
+    {
+     "word": "times",
+     "start": 18.75,
+     "end": 19.01
+    },
+    {
+     "word": "the",
+     "start": 19.01,
+     "end": 19.25
+    },
+    {
+     "word": "degree,",
+     "start": 19.25,
+     "end": 19.47
+    },
+    {
+     "word": "while",
+     "start": 19.69,
+     "end": 20.23
+    },
+    {
+     "word": "arithmetic",
+     "start": 20.23,
+     "end": 20.61
+    },
+    {
+     "word": "caps",
+     "start": 20.61,
+     "end": 21.13
+    },
+    {
+     "word": "it",
+     "start": 21.13,
+     "end": 21.39
+    },
+    {
+     "word": "at",
+     "start": 21.39,
+     "end": 21.55
+    },
+    {
+     "word": "C",
+     "start": 21.55,
+     "end": 21.71
+    },
+    {
+     "word": "times",
+     "start": 21.71,
+     "end": 22.03
+    },
+    {
+     "word": "the",
+     "start": 22.03,
+     "end": 22.25
+    },
+    {
+     "word": "degree,",
+     "start": 22.25,
+     "end": 22.47
+    },
+    {
+     "word": "with",
+     "start": 22.47,
+     "end": 23.05
+    },
+    {
+     "word": "C",
+     "start": 23.05,
+     "end": 23.29
+    },
+    {
+     "word": "fixed.",
+     "start": 23.29,
+     "end": 23.73
+    },
+    {
+     "word": "With",
+     "start": 24.66,
+     "end": 24.84
+    },
+    {
+     "word": "L",
+     "start": 24.84,
+     "end": 25.14
+    },
+    {
+     "word": "larger",
+     "start": 25.14,
+     "end": 25.52
+    },
+    {
+     "word": "than",
+     "start": 25.52,
+     "end": 25.74
+    },
+    {
+     "word": "C,",
+     "start": 25.74,
+     "end": 25.94
+    },
+    {
+     "word": "that",
+     "start": 26.14,
+     "end": 26.6
+    },
+    {
+     "word": "is",
+     "start": 26.6,
+     "end": 26.7
+    },
+    {
+     "word": "impossible.",
+     "start": 26.7,
+     "end": 26.92
+    },
+    {
+     "word": "So",
+     "start": 28.03,
+     "end": 28.23
+    },
+    {
+     "word": "the",
+     "start": 28.23,
+     "end": 28.39
+    },
+    {
+     "word": "image",
+     "start": 28.39,
+     "end": 28.73
+    },
+    {
+     "word": "contains",
+     "start": 28.73,
+     "end": 29.01
+    },
+    {
+     "word": "a",
+     "start": 29.01,
+     "end": 29.29
+    },
+    {
+     "word": "subgroup",
+     "start": 29.29,
+     "end": 29.63
+    },
+    {
+     "word": "germ,",
+     "start": 29.63,
+     "end": 29.87
+    },
+    {
+     "word": "whose",
+     "start": 29.87,
+     "end": 30.25
+    },
+    {
+     "word": "inverse",
+     "start": 30.25,
+     "end": 30.55
+    },
+    {
+     "word": "image",
+     "start": 30.55,
+     "end": 30.89
+    },
+    {
+     "word": "still",
+     "start": 30.89,
+     "end": 31.19
+    },
+    {
+     "word": "moves",
+     "start": 31.19,
+     "end": 31.43
+    },
+    {
+     "word": "the",
+     "start": 31.43,
+     "end": 31.59
+    },
+    {
+     "word": "endpoint.",
+     "start": 31.59,
+     "end": 32.19
+    }
+   ]
+  },
+  {
+   "id": "c7b3",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 32.65,
+   "end": 47.7,
+   "holdEnd": 48.055,
+   "text": "A residue finishes the argument. Near a divisor where the moving endpoint has a zero or a pole, each endpoint is a power of a local coordinate times a unit. The logarithmic differential of the i-th endpoint then has residue m i, an integer.",
+   "words": [
+    {
+     "word": "A",
+     "start": 33.16,
+     "end": 33.21
+    },
+    {
+     "word": "residue",
+     "start": 33.2,
+     "end": 33.48
+    },
+    {
+     "word": "finishes",
+     "start": 33.48,
+     "end": 33.82
+    },
+    {
+     "word": "the",
+     "start": 33.82,
+     "end": 34.18
+    },
+    {
+     "word": "argument.",
+     "start": 34.18,
+     "end": 34.54
+    },
+    {
+     "word": "Near",
+     "start": 35.63,
+     "end": 35.83
+    },
+    {
+     "word": "a",
+     "start": 35.83,
+     "end": 35.93
+    },
+    {
+     "word": "divisor",
+     "start": 35.93,
+     "end": 36.43
+    },
+    {
+     "word": "where",
+     "start": 36.43,
+     "end": 36.53
+    },
+    {
+     "word": "the",
+     "start": 36.53,
+     "end": 36.67
+    },
+    {
+     "word": "moving",
+     "start": 36.67,
+     "end": 36.85
+    },
+    {
+     "word": "endpoint",
+     "start": 36.85,
+     "end": 37.09
+    },
+    {
+     "word": "has",
+     "start": 37.09,
+     "end": 37.41
+    },
+    {
+     "word": "a",
+     "start": 37.41,
+     "end": 37.53
+    },
+    {
+     "word": "zero",
+     "start": 37.53,
+     "end": 37.69
+    },
+    {
+     "word": "or",
+     "start": 37.69,
+     "end": 37.91
+    },
+    {
+     "word": "a",
+     "start": 37.91,
+     "end": 37.99
+    },
+    {
+     "word": "pole,",
+     "start": 37.99,
+     "end": 38.21
+    },
+    {
+     "word": "each",
+     "start": 38.43,
+     "end": 38.93
+    },
+    {
+     "word": "endpoint",
+     "start": 38.93,
+     "end": 39.25
+    },
+    {
+     "word": "is",
+     "start": 39.25,
+     "end": 39.55
+    },
+    {
+     "word": "a",
+     "start": 39.55,
+     "end": 39.61
+    },
+    {
+     "word": "power",
+     "start": 39.61,
+     "end": 39.85
+    },
+    {
+     "word": "of",
+     "start": 39.85,
+     "end": 40.03
+    },
+    {
+     "word": "a",
+     "start": 40.03,
+     "end": 40.11
+    },
+    {
+     "word": "local",
+     "start": 40.11,
+     "end": 40.31
+    },
+    {
+     "word": "coordinate",
+     "start": 40.31,
+     "end": 40.73
+    },
+    {
+     "word": "times",
+     "start": 40.73,
+     "end": 41.03
+    },
+    {
+     "word": "a",
+     "start": 41.03,
+     "end": 41.21
+    },
+    {
+     "word": "unit.",
+     "start": 41.21,
+     "end": 41.45
+    },
+    {
+     "word": "The",
+     "start": 42.4,
+     "end": 42.6
+    },
+    {
+     "word": "logarithmic",
+     "start": 42.6,
+     "end": 43.14
+    },
+    {
+     "word": "differential",
+     "start": 43.14,
+     "end": 43.48
+    },
+    {
+     "word": "of",
+     "start": 43.48,
+     "end": 43.96
+    },
+    {
+     "word": "the",
+     "start": 43.96,
+     "end": 44.04
+    },
+    {
+     "word": "i-th",
+     "start": 44.04,
+     "end": 44.44
+    },
+    {
+     "word": "endpoint",
+     "start": 44.44,
+     "end": 44.66
+    },
+    {
+     "word": "then",
+     "start": 44.66,
+     "end": 45.28
+    },
+    {
+     "word": "has",
+     "start": 45.28,
+     "end": 45.54
+    },
+    {
+     "word": "residue",
+     "start": 45.54,
+     "end": 45.94
+    },
+    {
+     "word": "m",
+     "start": 45.94,
+     "end": 46.16
+    },
+    {
+     "word": "i,",
+     "start": 46.16,
+     "end": 46.38
+    },
+    {
+     "word": "an",
+     "start": 46.74,
+     "end": 47.1
+    },
+    {
+     "word": "integer.",
+     "start": 47.1,
+     "end": 47.7
+    }
+   ]
+  },
+  {
+   "id": "c7b4",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 48.055,
+   "end": 61.02,
+   "holdEnd": 62.22,
+   "text": "So a nonzero integer vector m, with loop coordinate zero, lies in the space A. Minimality excluded exactly such a vector. The contradiction proves Theorem 1.5, and with it the bound.",
+   "words": [
+    {
+     "word": "So",
+     "start": 48.41,
+     "end": 48.53
+    },
+    {
+     "word": "a",
+     "start": 48.53,
+     "end": 48.73
+    },
+    {
+     "word": "nonzero",
+     "start": 48.73,
+     "end": 49.11
+    },
+    {
+     "word": "integer",
+     "start": 49.11,
+     "end": 49.37
+    },
+    {
+     "word": "vector",
+     "start": 49.37,
+     "end": 49.69
+    },
+    {
+     "word": "m,",
+     "start": 49.69,
+     "end": 50.03
+    },
+    {
+     "word": "with",
+     "start": 50.03,
+     "end": 50.45
+    },
+    {
+     "word": "loop",
+     "start": 50.45,
+     "end": 50.67
+    },
+    {
+     "word": "coordinate",
+     "start": 50.67,
+     "end": 50.91
+    },
+    {
+     "word": "zero,",
+     "start": 50.91,
+     "end": 51.23
+    },
+    {
+     "word": "lies",
+     "start": 51.23,
+     "end": 51.75
+    },
+    {
+     "word": "in",
+     "start": 51.75,
+     "end": 52.09
+    },
+    {
+     "word": "the",
+     "start": 52.09,
+     "end": 52.19
+    },
+    {
+     "word": "space",
+     "start": 52.19,
+     "end": 52.35
+    },
+    {
+     "word": "A.",
+     "start": 52.35,
+     "end": 52.75
+    },
+    {
+     "word": "Minimality",
+     "start": 53.74,
+     "end": 54.36
+    },
+    {
+     "word": "excluded",
+     "start": 54.36,
+     "end": 54.84
+    },
+    {
+     "word": "exactly",
+     "start": 54.84,
+     "end": 55.34
+    },
+    {
+     "word": "such",
+     "start": 55.34,
+     "end": 55.76
+    },
+    {
+     "word": "a",
+     "start": 55.76,
+     "end": 55.84
+    },
+    {
+     "word": "vector.",
+     "start": 55.84,
+     "end": 56.12
+    },
+    {
+     "word": "The",
+     "start": 56.95,
+     "end": 57.09
+    },
+    {
+     "word": "contradiction",
+     "start": 57.09,
+     "end": 57.47
+    },
+    {
+     "word": "proves",
+     "start": 57.47,
+     "end": 57.93
+    },
+    {
+     "word": "Theorem",
+     "start": 57.93,
+     "end": 58.33
+    },
+    {
+     "word": "1.5,",
+     "start": 58.33,
+     "end": 59.29
+    },
+    {
+     "word": "and",
+     "start": 59.37,
+     "end": 59.87
+    },
+    {
+     "word": "with",
+     "start": 59.87,
+     "end": 60.05
+    },
+    {
+     "word": "it",
+     "start": 60.05,
+     "end": 60.31
+    },
+    {
+     "word": "the",
+     "start": 60.33,
+     "end": 60.49
+    },
+    {
+     "word": "bound.",
+     "start": 60.49,
+     "end": 61.02
+    }
+   ]
+  }
+ ]
+}

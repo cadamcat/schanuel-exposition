@@ -1,0 +1,18 @@
+[
+ {
+  "key": "f9c54af07ae6c9a1eb7aadbd",
+  "text": "Thus the bound forces e and pi to be algebraically independent.",
+  "heard": "thus  the  bound  forces  e  and  π  to  be  algebraically  independent.",
+  "ratio": 0.947,
+  "digits_ok": true,
+  "seed": 23
+ },
+ {
+  "key": "19d969281387b47e0f68b0fa",
+  "text": "In Lor-on series, for f equal to X to the m times a unit, X times f prime over f has constant coefficient m.",
+  "heard": "In  Laurent  series,  for  f  equal  to  x  to  the  m  times  a  unit,  x  times  f  prime  over  f  has  constant  coefficient  m.",
+  "ratio": 0.939,
+  "digits_ok": true,
+  "seed": 11
+ }
+]

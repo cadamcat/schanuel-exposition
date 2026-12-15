@@ -1,0 +1,201 @@
+{
+ "voice": "chatterbox-calm",
+ "lead": 0.25,
+ "sent_gap": 0.45,
+ "para_gap": 0.8,
+ "tail": 0.3,
+ "passages": [
+  {
+   "key": "b36913400493de5662b9b521",
+   "paragraphs": [
+    [
+     "The numbers e and pi are both transcendental.",
+     "Neither solves a nonzero polynomial equation with rational coefficients.",
+     "Could a nonzero polynomial in two variables, with rational coefficients, vanish at the pair e, pi?"
+    ],
+    [
+     "Linear independence is not enough.",
+     "The square roots of two and three have an irrational ratio, yet together they satisfy three x squared minus two y squared equals zero.",
+     "Stephen Schanuel's conjecture concerns this difference between linear and algebraic independence.",
+     "He proposed it in the nineteen-sixties, and Serge Lang recorded it in nineteen sixty-six."
+    ],
+    [
+     "OpenAI released a manuscript asserting a proof, with Lean source, on the twelfth of December twenty twenty-six.",
+     "The proof has yet to receive independent refereeing.",
+     "We have not rebuilt the Lean proof or audited its axioms."
+    ]
+   ]
+  },
+  {
+   "key": "312cb35d5c9968e9768e7815",
+   "paragraphs": [
+    [
+     "Take complex numbers z one to z n, linearly independent over the rationals: only the combination with all coefficients zero vanishes.",
+     "List them together with their exponentials.",
+     "The transcendence degree of the field they generate is the largest number of its elements that are algebraically independent over the rationals.",
+     "Schanuel's conjecture asks that it be at least n.",
+     "This is problem three one six one zero zero on MathDB."
+    ],
+    [
+     "OpenAI's manuscript asserts the full result.",
+     "To see its consequence for e and pi, take the arguments one and i pi.",
+     "They are rationally independent, and their exponentials are e and minus one.",
+     "The algebraic numbers i, one and minus one contribute no transcendence.",
+     "Thus the bound forces e and pi to be algebraically independent."
+    ]
+   ]
+  },
+  {
+   "key": "254720ea533dc18c9c6983fb",
+   "paragraphs": [
+    [
+     "For algebraic arguments, the theorem of Lindemann and Weierstrass settles the question.",
+     "If z one to z n are algebraic and rationally independent, their n exponentials are algebraically independent.",
+     "The bound holds, and it is sharp.",
+     "At the other boundary, every exponential is algebraic, and the arguments are logarithms.",
+     "Baker proved that rationally independent logarithms of nonzero algebraic numbers are linearly independent over the algebraic numbers.",
+     "Schanuel asks for algebraic independence instead."
+    ],
+    [
+     "James Ax proved an analogue for power series without constant term.",
+     "There, the bound is n plus one."
+    ]
+   ]
+  },
+  {
+   "key": "01187e0823708656a2c51277",
+   "paragraphs": [
+    [
+     "The manuscript writes an argument z as an integral: the integral of d u over u, along the path u equals e to the r z, with r running from zero to one.",
+     "Along the path, d u over u equals z d r, so the integral is z.",
+     "An additional counterclockwise turn around zero adds two pi i, and leaves the endpoint e to the z unchanged."
+    ],
+    [
+     "The manuscript uses arithmetic information about roots of the endpoints to study these marked integrals."
+    ]
+   ]
+  },
+  {
+   "key": "5c81b2c63b51c30554fa21cb",
+   "paragraphs": [
+    [
+     "The manuscript's intermediate target concerns differentials.",
+     "Write d for the universal derivation over the rationals.",
+     "The discrepancy w of z is d z minus d e to the z, over e to the z.",
+     "For z equal to one, the discrepancy is minus d e over e.",
+     "For z equal to i pi, it is d of i pi."
+    ],
+    [
+     "Theorem one point five says that the discrepancies span as many dimensions as the rational rank of z.",
+     "The differentials of the field span a space whose dimension is its transcendence degree, and that space contains every discrepancy.",
+     "So Theorem one point five gives Schanuel's bound."
+    ]
+   ]
+  },
+  {
+   "key": "9ac32147f38ee020847126b1",
+   "paragraphs": [
+    [
+     "Suppose it fails.",
+     "Adjoin theta, equal to two pi i, and take a shortest counterexample.",
+     "Its space of discrepancies, A, is a proper subspace.",
+     "Minimality shows that A contains no nonzero vector with loop coordinate zero and rational entries.",
+     "The proof now divides by whether all endpoints, e to the z j, are algebraic.",
+     "Each case must end in a contradiction."
+    ]
+   ]
+  },
+  {
+   "key": "4daaac28c2515c434f58c915",
+   "paragraphs": [
+    [
+     "Lift the path through u to the power N, where N is a power of two.",
+     "The lift ends at a root rho of the endpoint.",
+     "A Galois symmetry raises the root of unity zeta to a power, and multiplies rho by a power of zeta.",
+     "In the limit, Galois scales the loop and translates the paths, inside an affine group.",
+     "Lemma three point one identifies the closure of this action with a group H, cut out by the root-of-unity relations among the endpoints."
+    ],
+    [
+     "When all endpoints are algebraic, there is no nontrivial such relation, so H is the whole group.",
+     "The fixed line test of a companion manuscript then excludes every polynomial relation among theta and the z j.",
+     "This is Proposition three point two."
+    ]
+   ]
+  },
+  {
+   "key": "4a74ca8ce33a45a5bb232d6f",
+   "paragraphs": [
+    [
+     "Otherwise, the manuscript lets a transcendental endpoint move on the algebraic locus of the tuple, and compares algebraic coordinates with marked logarithms nearby.",
+     "Suppose the local image missed the germ of the group H.",
+     "Geometry would then push the mean order of vanishing to about L times the degree, while arithmetic caps it at C times the degree, with C fixed.",
+     "With L larger than C, that is impossible.",
+     "So the image contains a subgroup germ, whose inverse image still moves the endpoint."
+    ]
+   ]
+  },
+  {
+   "key": "608776a7f16721ed34f84d75",
+   "paragraphs": [
+    [
+     "A residue finishes the argument.",
+     "Near a divisor where the moving endpoint has a zero or a pole, each endpoint is a power of a local coordinate times a unit.",
+     "The logarithmic differential of the i-th endpoint then has residue m i, an integer.",
+     "So a nonzero integer vector m, with loop coordinate zero, lies in the space A.",
+     "Minimality excluded exactly such a vector.",
+     "The contradiction proves Theorem one point five, and with it the bound."
+    ]
+   ]
+  },
+  {
+   "key": "34318091990823cf82995081",
+   "paragraphs": [
+    [
+     "MathDB asks for the bound for every n at least one and every rationally independent tuple.",
+     "The manuscript's Theorem one point one allows any complex tuple, with the rational rank in place of n.",
+     "Choosing a basis from the entries shows that the two are equivalent.",
+     "The Lean theorem schanuel takes a natural number n and a rationally independent tuple z, indexed by Fin n.",
+     "It concludes that n is at most the transcendence degree, over the rationals, of the field generated by the values of z and of the complex exponential of z."
+    ],
+    [
+     "Lean also includes the empty tuple, where the bound reads zero at most zero.",
+     "On source inspection, the Comparator challenge states the same type, with a placeholder for its proof."
+    ]
+   ]
+  },
+  {
+   "key": "4b6463db38265ceddf8316c5",
+   "paragraphs": [
+    [
+     "The Lean proof takes a different route.",
+     "It inducts on the rational dimension, after adjoining two pi i, down to a primitive counterexample with a transcendental endpoint.",
+     "A separate chain, on logarithms of nonzero algebraic numbers, eliminates algebraic endpoints.",
+     "The residue comes first.",
+     "In Laurent series, for f equal to X to the m times a unit, X times f prime over f has constant coefficient m.",
+     "The source uses this to extract an integer order vector."
+    ],
+    [
+     "A plane of rational approximations, taken along an ultrafilter, then spans the whole space together with the discrepancies.",
+     "On that plane a jet inequality and a packing bound contradict each other, and the moving endpoint is excluded."
+    ]
+   ]
+  },
+  {
+   "key": "fb8ecf78494d32f88b440a07",
+   "paragraphs": [
+    [
+     "In the pinned source, the Comparator statement is proved as the theorem schanuel.",
+     "We traced this by reading the source.",
+     "We have not rebuilt the development or run Comparator.",
+     "Its configuration permits three axioms: propositional extensionality, quotient soundness and classical choice."
+    ],
+    [
+     "The manuscript also gives applications: the four exponentials conjectures, and the decidability of the real exponential field, through earlier conditional results.",
+     "A separate manuscript states a p-adic analogue.",
+     "The proof has yet to receive independent refereeing.",
+     "The mathematics and the formalization are due to OpenAI and the cited antecedents."
+    ]
+   ]
+  }
+ ]
+}

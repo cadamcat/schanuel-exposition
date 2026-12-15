@@ -1,0 +1,526 @@
+{
+ "chapter": "c10",
+ "voice": "chatterbox-calm",
+ "model": "chatterbox (Resemble AI, MIT)",
+ "speed": null,
+ "audio": "c10.wav",
+ "duration": 49.27,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 2.47,
+   "where": "chapter start",
+   "reason": [
+    "chapter title over the first card, which is on screen before the first word"
+   ]
+  },
+  {
+   "at": 41.72,
+   "seconds": 7.55,
+   "where": "after c10b4",
+   "reason": [
+    "tail+8.0: the ledger fades; then the references and the credit, about 7 s"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c10b1",
+   "status": "lean",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.8,
+   "end": 9.32,
+   "holdEnd": 9.775,
+   "text": "In the pinned source, the Comparator statement is proved as the theorem schanuel. We traced this by reading the source.",
+   "words": [
+    {
+     "word": "In",
+     "start": 2.8,
+     "end": 2.85
+    },
+    {
+     "word": "the",
+     "start": 2.84,
+     "end": 2.94
+    },
+    {
+     "word": "pinned",
+     "start": 2.94,
+     "end": 3.12
+    },
+    {
+     "word": "source,",
+     "start": 3.12,
+     "end": 3.38
+    },
+    {
+     "word": "the",
+     "start": 3.68,
+     "end": 3.84
+    },
+    {
+     "word": "Comparator",
+     "start": 3.84,
+     "end": 4.28
+    },
+    {
+     "word": "statement",
+     "start": 4.28,
+     "end": 4.54
+    },
+    {
+     "word": "is",
+     "start": 4.54,
+     "end": 4.94
+    },
+    {
+     "word": "proved",
+     "start": 4.94,
+     "end": 5.2
+    },
+    {
+     "word": "as",
+     "start": 5.2,
+     "end": 5.5
+    },
+    {
+     "word": "the",
+     "start": 5.5,
+     "end": 5.66
+    },
+    {
+     "word": "theorem",
+     "start": 5.66,
+     "end": 5.96
+    },
+    {
+     "word": "schanuel.",
+     "start": 5.96,
+     "end": 6.5
+    },
+    {
+     "word": "We",
+     "start": 7.37,
+     "end": 7.59
+    },
+    {
+     "word": "traced",
+     "start": 7.59,
+     "end": 7.81
+    },
+    {
+     "word": "this",
+     "start": 7.81,
+     "end": 8.05
+    },
+    {
+     "word": "by",
+     "start": 8.05,
+     "end": 8.25
+    },
+    {
+     "word": "reading",
+     "start": 8.25,
+     "end": 8.49
+    },
+    {
+     "word": "the",
+     "start": 8.49,
+     "end": 8.69
+    },
+    {
+     "word": "source.",
+     "start": 8.69,
+     "end": 9.32
+    }
+   ]
+  },
+  {
+   "id": "c10b2",
+   "status": "interpretation",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 9.775,
+   "end": 20.21,
+   "holdEnd": 20.805,
+   "text": "We have not rebuilt the development or run Comparator. Its configuration permits three axioms: propositional extensionality, quotient soundness and classical choice.",
+   "words": [
+    {
+     "word": "We",
+     "start": 10.23,
+     "end": 10.28
+    },
+    {
+     "word": "have",
+     "start": 10.28,
+     "end": 10.44
+    },
+    {
+     "word": "not",
+     "start": 10.44,
+     "end": 10.66
+    },
+    {
+     "word": "rebuilt",
+     "start": 10.66,
+     "end": 11.02
+    },
+    {
+     "word": "the",
+     "start": 11.02,
+     "end": 11.22
+    },
+    {
+     "word": "development",
+     "start": 11.22,
+     "end": 11.56
+    },
+    {
+     "word": "or",
+     "start": 11.56,
+     "end": 12.04
+    },
+    {
+     "word": "run",
+     "start": 12.04,
+     "end": 12.26
+    },
+    {
+     "word": "Comparator.",
+     "start": 12.26,
+     "end": 12.88
+    },
+    {
+     "word": "Its",
+     "start": 13.71,
+     "end": 13.87
+    },
+    {
+     "word": "configuration",
+     "start": 13.87,
+     "end": 14.35
+    },
+    {
+     "word": "permits",
+     "start": 14.35,
+     "end": 14.87
+    },
+    {
+     "word": "three",
+     "start": 14.87,
+     "end": 15.19
+    },
+    {
+     "word": "axioms:",
+     "start": 15.19,
+     "end": 15.93
+    },
+    {
+     "word": "propositional",
+     "start": 16.05,
+     "end": 16.85
+    },
+    {
+     "word": "extensionality,",
+     "start": 16.85,
+     "end": 17.63
+    },
+    {
+     "word": "quotient",
+     "start": 17.91,
+     "end": 18.47
+    },
+    {
+     "word": "soundness",
+     "start": 18.47,
+     "end": 18.89
+    },
+    {
+     "word": "and",
+     "start": 18.95,
+     "end": 19.13
+    },
+    {
+     "word": "classical",
+     "start": 19.13,
+     "end": 19.41
+    },
+    {
+     "word": "choice.",
+     "start": 19.41,
+     "end": 20.21
+    }
+   ]
+  },
+  {
+   "id": "c10b3",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 20.805,
+   "end": 32.72,
+   "holdEnd": 33.115,
+   "text": "The manuscript also gives applications: the four exponentials conjectures, and the decidability of the real exponential field, through earlier conditional results. A separate manuscript states a p-adic analogue.",
+   "words": [
+    {
+     "word": "The",
+     "start": 21.4,
+     "end": 21.45
+    },
+    {
+     "word": "manuscript",
+     "start": 21.45,
+     "end": 21.79
+    },
+    {
+     "word": "also",
+     "start": 21.79,
+     "end": 22.15
+    },
+    {
+     "word": "gives",
+     "start": 22.15,
+     "end": 22.39
+    },
+    {
+     "word": "applications:",
+     "start": 22.39,
+     "end": 22.85
+    },
+    {
+     "word": "the",
+     "start": 23.29,
+     "end": 23.49
+    },
+    {
+     "word": "four",
+     "start": 23.49,
+     "end": 23.63
+    },
+    {
+     "word": "exponentials",
+     "start": 23.63,
+     "end": 24.23
+    },
+    {
+     "word": "conjectures,",
+     "start": 24.23,
+     "end": 24.77
+    },
+    {
+     "word": "and",
+     "start": 24.89,
+     "end": 25.47
+    },
+    {
+     "word": "the",
+     "start": 25.47,
+     "end": 25.57
+    },
+    {
+     "word": "decidability",
+     "start": 25.57,
+     "end": 26.07
+    },
+    {
+     "word": "of",
+     "start": 26.07,
+     "end": 26.35
+    },
+    {
+     "word": "the",
+     "start": 26.35,
+     "end": 26.43
+    },
+    {
+     "word": "real",
+     "start": 26.43,
+     "end": 26.63
+    },
+    {
+     "word": "exponential",
+     "start": 26.63,
+     "end": 27.01
+    },
+    {
+     "word": "field,",
+     "start": 27.01,
+     "end": 27.39
+    },
+    {
+     "word": "through",
+     "start": 27.39,
+     "end": 28.05
+    },
+    {
+     "word": "earlier",
+     "start": 28.05,
+     "end": 28.37
+    },
+    {
+     "word": "conditional",
+     "start": 28.37,
+     "end": 28.69
+    },
+    {
+     "word": "results.",
+     "start": 28.69,
+     "end": 29.11
+    },
+    {
+     "word": "A",
+     "start": 30.28,
+     "end": 30.4
+    },
+    {
+     "word": "separate",
+     "start": 30.4,
+     "end": 30.62
+    },
+    {
+     "word": "manuscript",
+     "start": 30.62,
+     "end": 30.96
+    },
+    {
+     "word": "states",
+     "start": 30.96,
+     "end": 31.34
+    },
+    {
+     "word": "a",
+     "start": 31.34,
+     "end": 31.6
+    },
+    {
+     "word": "p-adic",
+     "start": 31.6,
+     "end": 31.96
+    },
+    {
+     "word": "analogue.",
+     "start": 31.96,
+     "end": 32.72
+    }
+   ]
+  },
+  {
+   "id": "c10b4",
+   "status": "interpretation",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 33.115,
+   "end": 41.27,
+   "holdEnd": 49.27,
+   "text": "The proof has yet to receive independent refereeing. The mathematics and the formalization are due to OpenAI and the cited antecedents.",
+   "words": [
+    {
+     "word": "The",
+     "start": 33.51,
+     "end": 33.56
+    },
+    {
+     "word": "proof",
+     "start": 33.51,
+     "end": 33.75
+    },
+    {
+     "word": "has",
+     "start": 33.75,
+     "end": 33.91
+    },
+    {
+     "word": "yet",
+     "start": 33.91,
+     "end": 34.11
+    },
+    {
+     "word": "to",
+     "start": 34.11,
+     "end": 34.25
+    },
+    {
+     "word": "receive",
+     "start": 34.25,
+     "end": 34.55
+    },
+    {
+     "word": "independent",
+     "start": 34.55,
+     "end": 34.87
+    },
+    {
+     "word": "refereeing.",
+     "start": 34.87,
+     "end": 35.63
+    },
+    {
+     "word": "The",
+     "start": 36.46,
+     "end": 36.62
+    },
+    {
+     "word": "mathematics",
+     "start": 36.62,
+     "end": 36.98
+    },
+    {
+     "word": "and",
+     "start": 36.98,
+     "end": 37.56
+    },
+    {
+     "word": "the",
+     "start": 37.56,
+     "end": 37.68
+    },
+    {
+     "word": "formalization",
+     "start": 37.68,
+     "end": 38.32
+    },
+    {
+     "word": "are",
+     "start": 38.32,
+     "end": 38.72
+    },
+    {
+     "word": "due",
+     "start": 38.72,
+     "end": 38.88
+    },
+    {
+     "word": "to",
+     "start": 38.88,
+     "end": 39.04
+    },
+    {
+     "word": "OpenAI",
+     "start": 39.04,
+     "end": 39.52
+    },
+    {
+     "word": "and",
+     "start": 39.52,
+     "end": 39.9
+    },
+    {
+     "word": "the",
+     "start": 39.9,
+     "end": 40.0
+    },
+    {
+     "word": "cited",
+     "start": 40.0,
+     "end": 40.26
+    },
+    {
+     "word": "antecedents.",
+     "start": 40.26,
+     "end": 41.27
+    }
+   ]
+  }
+ ]
+}

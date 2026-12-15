@@ -1,0 +1,671 @@
+{
+ "chapter": "c2",
+ "voice": "chatterbox-calm",
+ "model": "chatterbox (Resemble AI, MIT)",
+ "speed": null,
+ "audio": "c2.wav",
+ "duration": 51.78,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 1.87,
+   "where": "chapter start",
+   "reason": [
+    "title card held 2 s, first picture 0.25 s before the first word"
+   ]
+  },
+  {
+   "at": 51.24,
+   "seconds": 0.54,
+   "where": "after c2b4",
+   "reason": [
+    "tail+1.0: conclusion read, then the picture fades"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c2b1",
+   "status": "interpretation",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.25,
+   "end": 13.13,
+   "holdEnd": 13.47,
+   "text": "Take complex numbers z one to z n, linearly independent over the rationals: only the combination with all coefficients zero vanishes. List them together with their exponentials.",
+   "words": [
+    {
+     "word": "Take",
+     "start": 2.25,
+     "end": 2.34
+    },
+    {
+     "word": "complex",
+     "start": 2.34,
+     "end": 2.7
+    },
+    {
+     "word": "numbers",
+     "start": 2.7,
+     "end": 3.1
+    },
+    {
+     "word": "z",
+     "start": 3.4,
+     "end": 3.587
+    },
+    {
+     "word": "one",
+     "start": 3.587,
+     "end": 3.96
+    },
+    {
+     "word": "to",
+     "start": 3.96,
+     "end": 4.2
+    },
+    {
+     "word": "z",
+     "start": 4.2,
+     "end": 4.3
+    },
+    {
+     "word": "n,",
+     "start": 4.3,
+     "end": 4.4
+    },
+    {
+     "word": "linearly",
+     "start": 4.7,
+     "end": 5.24
+    },
+    {
+     "word": "independent",
+     "start": 5.24,
+     "end": 5.64
+    },
+    {
+     "word": "over",
+     "start": 5.64,
+     "end": 6.22
+    },
+    {
+     "word": "the",
+     "start": 6.22,
+     "end": 6.36
+    },
+    {
+     "word": "rationals:",
+     "start": 6.36,
+     "end": 6.92
+    },
+    {
+     "word": "only",
+     "start": 6.96,
+     "end": 7.42
+    },
+    {
+     "word": "the",
+     "start": 7.42,
+     "end": 7.58
+    },
+    {
+     "word": "combination",
+     "start": 7.58,
+     "end": 7.9
+    },
+    {
+     "word": "with",
+     "start": 7.9,
+     "end": 8.28
+    },
+    {
+     "word": "all",
+     "start": 8.28,
+     "end": 8.42
+    },
+    {
+     "word": "coefficients",
+     "start": 8.42,
+     "end": 8.8
+    },
+    {
+     "word": "zero",
+     "start": 9.18,
+     "end": 9.44
+    },
+    {
+     "word": "vanishes.",
+     "start": 9.52,
+     "end": 9.92
+    },
+    {
+     "word": "List",
+     "start": 10.85,
+     "end": 11.23
+    },
+    {
+     "word": "them",
+     "start": 11.23,
+     "end": 11.39
+    },
+    {
+     "word": "together",
+     "start": 11.39,
+     "end": 11.69
+    },
+    {
+     "word": "with",
+     "start": 11.69,
+     "end": 11.99
+    },
+    {
+     "word": "their",
+     "start": 11.99,
+     "end": 12.15
+    },
+    {
+     "word": "exponentials.",
+     "start": 12.15,
+     "end": 13.13
+    }
+   ]
+  },
+  {
+   "id": "c2b2",
+   "status": "interpretation",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 13.47,
+   "end": 28.07,
+   "holdEnd": 28.575,
+   "text": "The transcendence degree of the field they generate is the largest number of its elements that are algebraically independent over the rationals. Schanuel's conjecture asks that it be at least n. This is problem 316100 on MathDB.",
+   "words": [
+    {
+     "word": "The",
+     "start": 13.81,
+     "end": 13.86
+    },
+    {
+     "word": "transcendence",
+     "start": 13.86,
+     "end": 14.38
+    },
+    {
+     "word": "degree",
+     "start": 14.38,
+     "end": 14.58
+    },
+    {
+     "word": "of",
+     "start": 14.58,
+     "end": 14.88
+    },
+    {
+     "word": "the",
+     "start": 14.88,
+     "end": 14.96
+    },
+    {
+     "word": "field",
+     "start": 14.96,
+     "end": 15.22
+    },
+    {
+     "word": "they",
+     "start": 15.22,
+     "end": 15.36
+    },
+    {
+     "word": "generate",
+     "start": 15.36,
+     "end": 15.7
+    },
+    {
+     "word": "is",
+     "start": 15.7,
+     "end": 16.0
+    },
+    {
+     "word": "the",
+     "start": 16.0,
+     "end": 16.12
+    },
+    {
+     "word": "largest",
+     "start": 16.12,
+     "end": 16.38
+    },
+    {
+     "word": "number",
+     "start": 16.38,
+     "end": 16.7
+    },
+    {
+     "word": "of",
+     "start": 16.7,
+     "end": 16.86
+    },
+    {
+     "word": "its",
+     "start": 16.86,
+     "end": 16.96
+    },
+    {
+     "word": "elements",
+     "start": 16.96,
+     "end": 17.28
+    },
+    {
+     "word": "that",
+     "start": 17.28,
+     "end": 17.54
+    },
+    {
+     "word": "are",
+     "start": 17.54,
+     "end": 17.64
+    },
+    {
+     "word": "algebraically",
+     "start": 17.64,
+     "end": 18.24
+    },
+    {
+     "word": "independent",
+     "start": 18.24,
+     "end": 18.56
+    },
+    {
+     "word": "over",
+     "start": 18.56,
+     "end": 19.0
+    },
+    {
+     "word": "the",
+     "start": 19.0,
+     "end": 19.16
+    },
+    {
+     "word": "rationals.",
+     "start": 19.16,
+     "end": 19.68
+    },
+    {
+     "word": "Schanuel's",
+     "start": 20.47,
+     "end": 21.05
+    },
+    {
+     "word": "conjecture",
+     "start": 21.05,
+     "end": 21.51
+    },
+    {
+     "word": "asks",
+     "start": 21.51,
+     "end": 21.81
+    },
+    {
+     "word": "that",
+     "start": 21.81,
+     "end": 22.09
+    },
+    {
+     "word": "it",
+     "start": 22.09,
+     "end": 22.29
+    },
+    {
+     "word": "be",
+     "start": 22.29,
+     "end": 22.45
+    },
+    {
+     "word": "at",
+     "start": 22.45,
+     "end": 22.65
+    },
+    {
+     "word": "least",
+     "start": 22.65,
+     "end": 23.05
+    },
+    {
+     "word": "n.",
+     "start": 23.05,
+     "end": 23.39
+    },
+    {
+     "word": "This",
+     "start": 24.36,
+     "end": 24.64
+    },
+    {
+     "word": "is",
+     "start": 24.64,
+     "end": 24.78
+    },
+    {
+     "word": "problem",
+     "start": 24.78,
+     "end": 25.06
+    },
+    {
+     "word": "316100",
+     "start": 25.06,
+     "end": 26.52
+    },
+    {
+     "word": "on",
+     "start": 26.52,
+     "end": 27.28
+    },
+    {
+     "word": "MathDB.",
+     "start": 27.28,
+     "end": 28.07
+    }
+   ]
+  },
+  {
+   "id": "c2b3",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 28.575,
+   "end": 41.09,
+   "holdEnd": 41.47,
+   "text": "OpenAI's manuscript asserts the full result. To see its consequence for e and pi, take the arguments 1 and i pi. They are rationally independent, and their exponentials are e and minus 1.",
+   "words": [
+    {
+     "word": "OpenAI's",
+     "start": 29.08,
+     "end": 29.62
+    },
+    {
+     "word": "manuscript",
+     "start": 29.62,
+     "end": 30.06
+    },
+    {
+     "word": "asserts",
+     "start": 30.06,
+     "end": 30.6
+    },
+    {
+     "word": "the",
+     "start": 30.6,
+     "end": 30.62
+    },
+    {
+     "word": "full",
+     "start": 30.62,
+     "end": 30.8
+    },
+    {
+     "word": "result.",
+     "start": 30.8,
+     "end": 31.04
+    },
+    {
+     "word": "To",
+     "start": 31.97,
+     "end": 32.33
+    },
+    {
+     "word": "see",
+     "start": 32.33,
+     "end": 32.47
+    },
+    {
+     "word": "its",
+     "start": 32.47,
+     "end": 32.61
+    },
+    {
+     "word": "consequence",
+     "start": 32.61,
+     "end": 32.99
+    },
+    {
+     "word": "for",
+     "start": 32.99,
+     "end": 33.29
+    },
+    {
+     "word": "e",
+     "start": 33.29,
+     "end": 33.39
+    },
+    {
+     "word": "and",
+     "start": 33.39,
+     "end": 33.51
+    },
+    {
+     "word": "pi,",
+     "start": 33.51,
+     "end": 33.67
+    },
+    {
+     "word": "take",
+     "start": 33.89,
+     "end": 34.25
+    },
+    {
+     "word": "the",
+     "start": 34.25,
+     "end": 34.37
+    },
+    {
+     "word": "arguments",
+     "start": 34.37,
+     "end": 34.67
+    },
+    {
+     "word": "1",
+     "start": 34.67,
+     "end": 34.95
+    },
+    {
+     "word": "and",
+     "start": 34.95,
+     "end": 35.29
+    },
+    {
+     "word": "i",
+     "start": 35.29,
+     "end": 35.53
+    },
+    {
+     "word": "pi.",
+     "start": 35.53,
+     "end": 35.79
+    },
+    {
+     "word": "They",
+     "start": 36.66,
+     "end": 36.9
+    },
+    {
+     "word": "are",
+     "start": 36.9,
+     "end": 37.02
+    },
+    {
+     "word": "rationally",
+     "start": 37.02,
+     "end": 37.52
+    },
+    {
+     "word": "independent,",
+     "start": 37.52,
+     "end": 37.76
+    },
+    {
+     "word": "and",
+     "start": 38.22,
+     "end": 38.46
+    },
+    {
+     "word": "their",
+     "start": 38.46,
+     "end": 38.58
+    },
+    {
+     "word": "exponentials",
+     "start": 38.58,
+     "end": 39.44
+    },
+    {
+     "word": "are",
+     "start": 39.44,
+     "end": 39.54
+    },
+    {
+     "word": "e",
+     "start": 39.54,
+     "end": 39.78
+    },
+    {
+     "word": "and",
+     "start": 39.78,
+     "end": 40.08
+    },
+    {
+     "word": "minus",
+     "start": 40.08,
+     "end": 40.38
+    },
+    {
+     "word": "1.",
+     "start": 40.38,
+     "end": 41.09
+    }
+   ]
+  },
+  {
+   "id": "c2b4",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 41.47,
+   "end": 50.78,
+   "holdEnd": 51.78,
+   "text": "The algebraic numbers i, 1 and minus 1 contribute no transcendence. Thus the bound forces e and pi to be algebraically independent.",
+   "words": [
+    {
+     "word": "The",
+     "start": 41.85,
+     "end": 41.9
+    },
+    {
+     "word": "algebraic",
+     "start": 41.89,
+     "end": 42.41
+    },
+    {
+     "word": "numbers",
+     "start": 42.41,
+     "end": 42.69
+    },
+    {
+     "word": "i,",
+     "start": 42.69,
+     "end": 42.917
+    },
+    {
+     "word": "1",
+     "start": 42.917,
+     "end": 43.37
+    },
+    {
+     "word": "and",
+     "start": 43.37,
+     "end": 43.71
+    },
+    {
+     "word": "minus",
+     "start": 43.71,
+     "end": 43.99
+    },
+    {
+     "word": "1",
+     "start": 43.99,
+     "end": 44.31
+    },
+    {
+     "word": "contribute",
+     "start": 44.31,
+     "end": 44.73
+    },
+    {
+     "word": "no",
+     "start": 44.73,
+     "end": 45.21
+    },
+    {
+     "word": "transcendence.",
+     "start": 45.21,
+     "end": 46.03
+    },
+    {
+     "word": "Thus",
+     "start": 46.84,
+     "end": 47.12
+    },
+    {
+     "word": "the",
+     "start": 47.12,
+     "end": 47.32
+    },
+    {
+     "word": "bound",
+     "start": 47.32,
+     "end": 47.48
+    },
+    {
+     "word": "forces",
+     "start": 47.48,
+     "end": 47.86
+    },
+    {
+     "word": "e",
+     "start": 47.86,
+     "end": 48.26
+    },
+    {
+     "word": "and",
+     "start": 48.26,
+     "end": 48.48
+    },
+    {
+     "word": "pi",
+     "start": 48.48,
+     "end": 48.66
+    },
+    {
+     "word": "to",
+     "start": 48.66,
+     "end": 49.1
+    },
+    {
+     "word": "be",
+     "start": 49.1,
+     "end": 49.22
+    },
+    {
+     "word": "algebraically",
+     "start": 49.22,
+     "end": 49.84
+    },
+    {
+     "word": "independent.",
+     "start": 49.84,
+     "end": 50.78
+    }
+   ]
+  }
+ ]
+}

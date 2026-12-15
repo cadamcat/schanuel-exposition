@@ -1,0 +1,674 @@
+{
+ "chapter": "c6",
+ "voice": "chatterbox-calm",
+ "model": "chatterbox (Resemble AI, MIT)",
+ "speed": null,
+ "audio": "c6.wav",
+ "duration": 47.26,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 2.34,
+   "where": "chapter start",
+   "reason": [
+    "the proof map holds under the chapter title, then the plane is on screen before the first word"
+   ]
+  },
+  {
+   "at": 46.51,
+   "seconds": 0.75,
+   "where": "after c6b3",
+   "reason": [
+    "tail+1.2: map read, then the picture fades"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c6b1",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.8,
+   "end": 16.67,
+   "holdEnd": 17.025,
+   "text": "Lift the path through u to the power N, where N is a power of two. The lift ends at a root rho of the endpoint. A Galois symmetry raises the root of unity zeta to a power, and multiplies rho by a power of zeta.",
+   "words": [
+    {
+     "word": "Lift",
+     "start": 2.8,
+     "end": 2.97
+    },
+    {
+     "word": "the",
+     "start": 2.97,
+     "end": 3.15
+    },
+    {
+     "word": "path",
+     "start": 3.15,
+     "end": 3.41
+    },
+    {
+     "word": "through",
+     "start": 3.41,
+     "end": 3.75
+    },
+    {
+     "word": "u",
+     "start": 3.75,
+     "end": 4.01
+    },
+    {
+     "word": "to",
+     "start": 4.01,
+     "end": 4.45
+    },
+    {
+     "word": "the",
+     "start": 4.45,
+     "end": 4.53
+    },
+    {
+     "word": "power",
+     "start": 4.53,
+     "end": 4.77
+    },
+    {
+     "word": "N,",
+     "start": 4.77,
+     "end": 5.09
+    },
+    {
+     "word": "where",
+     "start": 5.23,
+     "end": 5.81
+    },
+    {
+     "word": "N",
+     "start": 5.81,
+     "end": 6.05
+    },
+    {
+     "word": "is",
+     "start": 6.05,
+     "end": 6.27
+    },
+    {
+     "word": "a",
+     "start": 6.27,
+     "end": 6.37
+    },
+    {
+     "word": "power",
+     "start": 6.37,
+     "end": 6.57
+    },
+    {
+     "word": "of",
+     "start": 6.57,
+     "end": 6.79
+    },
+    {
+     "word": "two.",
+     "start": 6.79,
+     "end": 6.99
+    },
+    {
+     "word": "The",
+     "start": 7.8,
+     "end": 8.04
+    },
+    {
+     "word": "lift",
+     "start": 8.04,
+     "end": 8.24
+    },
+    {
+     "word": "ends",
+     "start": 8.24,
+     "end": 8.5
+    },
+    {
+     "word": "at",
+     "start": 8.5,
+     "end": 8.74
+    },
+    {
+     "word": "a",
+     "start": 8.74,
+     "end": 8.84
+    },
+    {
+     "word": "root",
+     "start": 8.84,
+     "end": 9.02
+    },
+    {
+     "word": "rho",
+     "start": 9.02,
+     "end": 9.26
+    },
+    {
+     "word": "of",
+     "start": 9.26,
+     "end": 9.54
+    },
+    {
+     "word": "the",
+     "start": 9.54,
+     "end": 9.64
+    },
+    {
+     "word": "endpoint.",
+     "start": 9.64,
+     "end": 9.88
+    },
+    {
+     "word": "A",
+     "start": 10.89,
+     "end": 11.15
+    },
+    {
+     "word": "Galois",
+     "start": 11.15,
+     "end": 11.43
+    },
+    {
+     "word": "symmetry",
+     "start": 11.43,
+     "end": 11.73
+    },
+    {
+     "word": "raises",
+     "start": 11.73,
+     "end": 12.21
+    },
+    {
+     "word": "the",
+     "start": 12.21,
+     "end": 12.47
+    },
+    {
+     "word": "root",
+     "start": 12.47,
+     "end": 12.61
+    },
+    {
+     "word": "of",
+     "start": 12.61,
+     "end": 12.85
+    },
+    {
+     "word": "unity",
+     "start": 12.85,
+     "end": 13.03
+    },
+    {
+     "word": "zeta",
+     "start": 13.03,
+     "end": 13.43
+    },
+    {
+     "word": "to",
+     "start": 13.43,
+     "end": 13.59
+    },
+    {
+     "word": "a",
+     "start": 13.59,
+     "end": 13.69
+    },
+    {
+     "word": "power,",
+     "start": 13.69,
+     "end": 13.99
+    },
+    {
+     "word": "and",
+     "start": 14.15,
+     "end": 14.63
+    },
+    {
+     "word": "multiplies",
+     "start": 14.63,
+     "end": 15.19
+    },
+    {
+     "word": "rho",
+     "start": 15.19,
+     "end": 15.31
+    },
+    {
+     "word": "by",
+     "start": 15.31,
+     "end": 15.57
+    },
+    {
+     "word": "a",
+     "start": 15.57,
+     "end": 15.71
+    },
+    {
+     "word": "power",
+     "start": 15.71,
+     "end": 15.91
+    },
+    {
+     "word": "of",
+     "start": 15.91,
+     "end": 16.13
+    },
+    {
+     "word": "zeta.",
+     "start": 16.13,
+     "end": 16.67
+    }
+   ]
+  },
+  {
+   "id": "c6b2",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 17.025,
+   "end": 30.24,
+   "holdEnd": 30.875,
+   "text": "In the limit, Galois scales the loop and translates the paths, inside an affine group. Lemma 3.1 identifies the closure of this action with a group H, cut out by the root-of-unity relations among the endpoints.",
+   "words": [
+    {
+     "word": "In",
+     "start": 17.38,
+     "end": 17.44
+    },
+    {
+     "word": "the",
+     "start": 17.44,
+     "end": 17.5
+    },
+    {
+     "word": "limit,",
+     "start": 17.5,
+     "end": 17.76
+    },
+    {
+     "word": "Galois",
+     "start": 17.96,
+     "end": 18.56
+    },
+    {
+     "word": "scales",
+     "start": 18.56,
+     "end": 18.88
+    },
+    {
+     "word": "the",
+     "start": 18.88,
+     "end": 19.2
+    },
+    {
+     "word": "loop",
+     "start": 19.2,
+     "end": 19.38
+    },
+    {
+     "word": "and",
+     "start": 19.38,
+     "end": 19.6
+    },
+    {
+     "word": "translates",
+     "start": 19.6,
+     "end": 20.02
+    },
+    {
+     "word": "the",
+     "start": 20.02,
+     "end": 20.3
+    },
+    {
+     "word": "paths,",
+     "start": 20.3,
+     "end": 20.5
+    },
+    {
+     "word": "inside",
+     "start": 20.78,
+     "end": 21.12
+    },
+    {
+     "word": "an",
+     "start": 21.12,
+     "end": 21.44
+    },
+    {
+     "word": "affine",
+     "start": 21.44,
+     "end": 21.82
+    },
+    {
+     "word": "group.",
+     "start": 21.82,
+     "end": 22.0
+    },
+    {
+     "word": "Lemma",
+     "start": 22.99,
+     "end": 23.45
+    },
+    {
+     "word": "3.1",
+     "start": 23.45,
+     "end": 24.13
+    },
+    {
+     "word": "identifies",
+     "start": 24.13,
+     "end": 24.49
+    },
+    {
+     "word": "the",
+     "start": 24.49,
+     "end": 24.91
+    },
+    {
+     "word": "closure",
+     "start": 24.91,
+     "end": 25.21
+    },
+    {
+     "word": "of",
+     "start": 25.21,
+     "end": 25.43
+    },
+    {
+     "word": "this",
+     "start": 25.43,
+     "end": 25.57
+    },
+    {
+     "word": "action",
+     "start": 25.57,
+     "end": 25.89
+    },
+    {
+     "word": "with",
+     "start": 25.89,
+     "end": 26.17
+    },
+    {
+     "word": "a",
+     "start": 26.17,
+     "end": 26.25
+    },
+    {
+     "word": "group",
+     "start": 26.25,
+     "end": 26.43
+    },
+    {
+     "word": "H,",
+     "start": 26.43,
+     "end": 26.73
+    },
+    {
+     "word": "cut",
+     "start": 26.97,
+     "end": 27.39
+    },
+    {
+     "word": "out",
+     "start": 27.39,
+     "end": 27.59
+    },
+    {
+     "word": "by",
+     "start": 27.59,
+     "end": 27.75
+    },
+    {
+     "word": "the",
+     "start": 27.75,
+     "end": 27.91
+    },
+    {
+     "word": "root-of-unity",
+     "start": 27.91,
+     "end": 28.47
+    },
+    {
+     "word": "relations",
+     "start": 28.47,
+     "end": 28.83
+    },
+    {
+     "word": "among",
+     "start": 28.83,
+     "end": 29.29
+    },
+    {
+     "word": "the",
+     "start": 29.29,
+     "end": 29.51
+    },
+    {
+     "word": "endpoints.",
+     "start": 29.51,
+     "end": 30.24
+    }
+   ]
+  },
+  {
+   "id": "c6b3",
+   "status": "manuscript",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 30.875,
+   "end": 46.06,
+   "holdEnd": 47.26,
+   "text": "When all endpoints are algebraic, there is no nontrivial such relation, so H is the whole group. The fixed line test of a companion manuscript then excludes every polynomial relation among theta and the z j. This is Proposition 3.2.",
+   "words": [
+    {
+     "word": "When",
+     "start": 31.51,
+     "end": 31.56
+    },
+    {
+     "word": "all",
+     "start": 31.55,
+     "end": 31.79
+    },
+    {
+     "word": "endpoints",
+     "start": 31.79,
+     "end": 32.31
+    },
+    {
+     "word": "are",
+     "start": 32.31,
+     "end": 32.51
+    },
+    {
+     "word": "algebraic,",
+     "start": 32.51,
+     "end": 33.23
+    },
+    {
+     "word": "there",
+     "start": 33.25,
+     "end": 33.45
+    },
+    {
+     "word": "is",
+     "start": 33.45,
+     "end": 33.61
+    },
+    {
+     "word": "no",
+     "start": 33.61,
+     "end": 33.81
+    },
+    {
+     "word": "nontrivial",
+     "start": 33.81,
+     "end": 34.45
+    },
+    {
+     "word": "such",
+     "start": 34.45,
+     "end": 34.63
+    },
+    {
+     "word": "relation,",
+     "start": 34.63,
+     "end": 34.97
+    },
+    {
+     "word": "so",
+     "start": 35.27,
+     "end": 35.63
+    },
+    {
+     "word": "H",
+     "start": 35.63,
+     "end": 35.97
+    },
+    {
+     "word": "is",
+     "start": 35.97,
+     "end": 36.11
+    },
+    {
+     "word": "the",
+     "start": 36.11,
+     "end": 36.23
+    },
+    {
+     "word": "whole",
+     "start": 36.23,
+     "end": 36.41
+    },
+    {
+     "word": "group.",
+     "start": 36.41,
+     "end": 36.67
+    },
+    {
+     "word": "The",
+     "start": 37.52,
+     "end": 37.76
+    },
+    {
+     "word": "fixed",
+     "start": 37.76,
+     "end": 38.04
+    },
+    {
+     "word": "line",
+     "start": 38.04,
+     "end": 38.2
+    },
+    {
+     "word": "test",
+     "start": 38.2,
+     "end": 38.44
+    },
+    {
+     "word": "of",
+     "start": 38.44,
+     "end": 38.66
+    },
+    {
+     "word": "a",
+     "start": 38.66,
+     "end": 38.72
+    },
+    {
+     "word": "companion",
+     "start": 38.72,
+     "end": 38.98
+    },
+    {
+     "word": "manuscript",
+     "start": 38.98,
+     "end": 39.44
+    },
+    {
+     "word": "then",
+     "start": 39.44,
+     "end": 40.04
+    },
+    {
+     "word": "excludes",
+     "start": 40.04,
+     "end": 40.58
+    },
+    {
+     "word": "every",
+     "start": 40.58,
+     "end": 40.76
+    },
+    {
+     "word": "polynomial",
+     "start": 40.76,
+     "end": 41.18
+    },
+    {
+     "word": "relation",
+     "start": 41.18,
+     "end": 41.64
+    },
+    {
+     "word": "among",
+     "start": 41.64,
+     "end": 42.12
+    },
+    {
+     "word": "theta",
+     "start": 42.12,
+     "end": 42.36
+    },
+    {
+     "word": "and",
+     "start": 42.36,
+     "end": 42.68
+    },
+    {
+     "word": "the",
+     "start": 42.68,
+     "end": 42.88
+    },
+    {
+     "word": "z",
+     "start": 42.88,
+     "end": 43.02
+    },
+    {
+     "word": "j.",
+     "start": 43.02,
+     "end": 43.16
+    },
+    {
+     "word": "This",
+     "start": 44.09,
+     "end": 44.43
+    },
+    {
+     "word": "is",
+     "start": 44.43,
+     "end": 44.69
+    },
+    {
+     "word": "Proposition",
+     "start": 44.69,
+     "end": 45.17
+    },
+    {
+     "word": "3.2.",
+     "start": 45.17,
+     "end": 46.06
+    }
+   ]
+  }
+ ]
+}

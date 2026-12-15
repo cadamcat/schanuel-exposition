@@ -1,0 +1,683 @@
+{
+ "chapter": "c1",
+ "voice": "chatterbox-calm",
+ "model": "chatterbox (Resemble AI, MIT)",
+ "speed": null,
+ "audio": "c1.wav",
+ "duration": 48.62,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 0.03,
+   "where": "chapter start",
+   "reason": [
+    "number line on screen before the first word"
+   ]
+  },
+  {
+   "at": 47.89,
+   "seconds": 0.73,
+   "where": "after c1b5",
+   "reason": [
+    "tail+1.2: last card read, then the picture fades"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c1b1",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 0.5,
+   "end": 7.46,
+   "holdEnd": 7.93,
+   "text": "The numbers e and pi are both transcendental. Neither solves a nonzero polynomial equation with rational coefficients.",
+   "words": [
+    {
+     "word": "The",
+     "start": 0.5,
+     "end": 0.55
+    },
+    {
+     "word": "numbers",
+     "start": 0.5,
+     "end": 0.82
+    },
+    {
+     "word": "e",
+     "start": 0.82,
+     "end": 1.08
+    },
+    {
+     "word": "and",
+     "start": 1.08,
+     "end": 1.32
+    },
+    {
+     "word": "pi",
+     "start": 1.32,
+     "end": 1.52
+    },
+    {
+     "word": "are",
+     "start": 1.52,
+     "end": 1.78
+    },
+    {
+     "word": "both",
+     "start": 1.78,
+     "end": 2.06
+    },
+    {
+     "word": "transcendental.",
+     "start": 2.06,
+     "end": 2.8
+    },
+    {
+     "word": "Neither",
+     "start": 3.61,
+     "end": 3.91
+    },
+    {
+     "word": "solves",
+     "start": 3.91,
+     "end": 4.31
+    },
+    {
+     "word": "a",
+     "start": 4.31,
+     "end": 4.49
+    },
+    {
+     "word": "nonzero",
+     "start": 4.49,
+     "end": 4.93
+    },
+    {
+     "word": "polynomial",
+     "start": 4.93,
+     "end": 5.23
+    },
+    {
+     "word": "equation",
+     "start": 5.23,
+     "end": 5.77
+    },
+    {
+     "word": "with",
+     "start": 5.77,
+     "end": 6.15
+    },
+    {
+     "word": "rational",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "word": "coefficients.",
+     "start": 6.49,
+     "end": 7.46
+    }
+   ]
+  },
+  {
+   "id": "c1b2",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 7.93,
+   "end": 14.09,
+   "holdEnd": 14.62,
+   "text": "Could a nonzero polynomial in two variables, with rational coefficients, vanish at the pair e, pi?",
+   "words": [
+    {
+     "word": "Could",
+     "start": 8.4,
+     "end": 8.45
+    },
+    {
+     "word": "a",
+     "start": 8.42,
+     "end": 8.58
+    },
+    {
+     "word": "nonzero",
+     "start": 8.58,
+     "end": 9.02
+    },
+    {
+     "word": "polynomial",
+     "start": 9.02,
+     "end": 9.32
+    },
+    {
+     "word": "in",
+     "start": 9.32,
+     "end": 9.88
+    },
+    {
+     "word": "two",
+     "start": 9.88,
+     "end": 9.98
+    },
+    {
+     "word": "variables,",
+     "start": 9.98,
+     "end": 10.48
+    },
+    {
+     "word": "with",
+     "start": 10.48,
+     "end": 10.9
+    },
+    {
+     "word": "rational",
+     "start": 10.9,
+     "end": 11.22
+    },
+    {
+     "word": "coefficients,",
+     "start": 11.22,
+     "end": 11.68
+    },
+    {
+     "word": "vanish",
+     "start": 12.34,
+     "end": 12.62
+    },
+    {
+     "word": "at",
+     "start": 12.62,
+     "end": 12.88
+    },
+    {
+     "word": "the",
+     "start": 12.88,
+     "end": 12.96
+    },
+    {
+     "word": "pair",
+     "start": 12.96,
+     "end": 13.18
+    },
+    {
+     "word": "e,",
+     "start": 13.18,
+     "end": 13.44
+    },
+    {
+     "word": "pi?",
+     "start": 13.44,
+     "end": 14.09
+    }
+   ]
+  },
+  {
+   "id": "c1b3",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 14.62,
+   "end": 23.92,
+   "holdEnd": 24.325,
+   "text": "Linear independence is not enough. The square roots of 2 and 3 have an irrational ratio, yet together they satisfy three x squared minus two y squared equals zero.",
+   "words": [
+    {
+     "word": "Linear",
+     "start": 15.15,
+     "end": 15.48
+    },
+    {
+     "word": "independence",
+     "start": 15.48,
+     "end": 15.74
+    },
+    {
+     "word": "is",
+     "start": 15.74,
+     "end": 16.32
+    },
+    {
+     "word": "not",
+     "start": 16.32,
+     "end": 16.52
+    },
+    {
+     "word": "enough.",
+     "start": 16.52,
+     "end": 16.8
+    },
+    {
+     "word": "The",
+     "start": 17.67,
+     "end": 17.93
+    },
+    {
+     "word": "square",
+     "start": 17.93,
+     "end": 18.09
+    },
+    {
+     "word": "roots",
+     "start": 18.09,
+     "end": 18.33
+    },
+    {
+     "word": "of",
+     "start": 18.33,
+     "end": 18.51
+    },
+    {
+     "word": "2",
+     "start": 18.51,
+     "end": 18.67
+    },
+    {
+     "word": "and",
+     "start": 18.67,
+     "end": 18.79
+    },
+    {
+     "word": "3",
+     "start": 18.79,
+     "end": 18.99
+    },
+    {
+     "word": "have",
+     "start": 18.99,
+     "end": 19.19
+    },
+    {
+     "word": "an",
+     "start": 19.19,
+     "end": 19.33
+    },
+    {
+     "word": "irrational",
+     "start": 19.33,
+     "end": 19.49
+    },
+    {
+     "word": "ratio,",
+     "start": 19.49,
+     "end": 19.97
+    },
+    {
+     "word": "yet",
+     "start": 20.29,
+     "end": 20.59
+    },
+    {
+     "word": "together",
+     "start": 20.59,
+     "end": 20.85
+    },
+    {
+     "word": "they",
+     "start": 20.85,
+     "end": 21.15
+    },
+    {
+     "word": "satisfy",
+     "start": 21.15,
+     "end": 21.45
+    },
+    {
+     "word": "three",
+     "start": 21.45,
+     "end": 21.87
+    },
+    {
+     "word": "x",
+     "start": 21.87,
+     "end": 22.01
+    },
+    {
+     "word": "squared",
+     "start": 22.01,
+     "end": 22.23
+    },
+    {
+     "word": "minus",
+     "start": 22.23,
+     "end": 22.53
+    },
+    {
+     "word": "two",
+     "start": 22.53,
+     "end": 22.77
+    },
+    {
+     "word": "y",
+     "start": 22.77,
+     "end": 22.89
+    },
+    {
+     "word": "squared",
+     "start": 22.89,
+     "end": 23.13
+    },
+    {
+     "word": "equals",
+     "start": 23.13,
+     "end": 23.33
+    },
+    {
+     "word": "zero.",
+     "start": 23.33,
+     "end": 23.92
+    }
+   ]
+  },
+  {
+   "id": "c1b4",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 24.325,
+   "end": 34.03,
+   "holdEnd": 34.52,
+   "text": "Stephen Schanuel's conjecture concerns this difference between linear and algebraic independence. He proposed it in the 1960s, and Serge Lang recorded it in 1966.",
+   "words": [
+    {
+     "word": "Stephen",
+     "start": 24.73,
+     "end": 24.92
+    },
+    {
+     "word": "Schanuel's",
+     "start": 24.92,
+     "end": 25.36
+    },
+    {
+     "word": "conjecture",
+     "start": 25.36,
+     "end": 25.82
+    },
+    {
+     "word": "concerns",
+     "start": 25.82,
+     "end": 26.16
+    },
+    {
+     "word": "this",
+     "start": 26.16,
+     "end": 26.48
+    },
+    {
+     "word": "difference",
+     "start": 26.48,
+     "end": 26.82
+    },
+    {
+     "word": "between",
+     "start": 26.82,
+     "end": 27.06
+    },
+    {
+     "word": "linear",
+     "start": 27.06,
+     "end": 27.4
+    },
+    {
+     "word": "and",
+     "start": 27.4,
+     "end": 27.66
+    },
+    {
+     "word": "algebraic",
+     "start": 27.66,
+     "end": 28.12
+    },
+    {
+     "word": "independence.",
+     "start": 28.12,
+     "end": 28.36
+    },
+    {
+     "word": "He",
+     "start": 29.57,
+     "end": 29.81
+    },
+    {
+     "word": "proposed",
+     "start": 29.81,
+     "end": 30.05
+    },
+    {
+     "word": "it",
+     "start": 30.05,
+     "end": 30.35
+    },
+    {
+     "word": "in",
+     "start": 30.35,
+     "end": 30.49
+    },
+    {
+     "word": "the",
+     "start": 30.49,
+     "end": 30.57
+    },
+    {
+     "word": "1960s,",
+     "start": 30.57,
+     "end": 31.45
+    },
+    {
+     "word": "and",
+     "start": 31.45,
+     "end": 31.63
+    },
+    {
+     "word": "Serge",
+     "start": 31.63,
+     "end": 31.85
+    },
+    {
+     "word": "Lang",
+     "start": 31.85,
+     "end": 32.09
+    },
+    {
+     "word": "recorded",
+     "start": 32.09,
+     "end": 32.37
+    },
+    {
+     "word": "it",
+     "start": 32.37,
+     "end": 32.69
+    },
+    {
+     "word": "in",
+     "start": 32.69,
+     "end": 32.85
+    },
+    {
+     "word": "1966.",
+     "start": 32.85,
+     "end": 34.03
+    }
+   ]
+  },
+  {
+   "id": "c1b5",
+   "status": "interpretation",
+   "hold": "short",
+   "paragraph": "1.3",
+   "start": 34.52,
+   "end": 47.42,
+   "holdEnd": 48.62,
+   "text": "OpenAI released a manuscript asserting a proof, with Lean source, on 12 December 2026. The proof has yet to receive independent refereeing. We have not rebuilt the Lean proof or audited its axioms.",
+   "words": [
+    {
+     "word": "OpenAI",
+     "start": 35.01,
+     "end": 35.33
+    },
+    {
+     "word": "released",
+     "start": 35.33,
+     "end": 35.71
+    },
+    {
+     "word": "a",
+     "start": 35.71,
+     "end": 35.93
+    },
+    {
+     "word": "manuscript",
+     "start": 35.93,
+     "end": 36.31
+    },
+    {
+     "word": "asserting",
+     "start": 36.31,
+     "end": 36.75
+    },
+    {
+     "word": "a",
+     "start": 36.75,
+     "end": 36.83
+    },
+    {
+     "word": "proof,",
+     "start": 36.83,
+     "end": 37.11
+    },
+    {
+     "word": "with",
+     "start": 37.11,
+     "end": 37.53
+    },
+    {
+     "word": "Lean",
+     "start": 37.53,
+     "end": 37.77
+    },
+    {
+     "word": "source,",
+     "start": 37.77,
+     "end": 38.05
+    },
+    {
+     "word": "on",
+     "start": 38.05,
+     "end": 38.73
+    },
+    {
+     "word": "12",
+     "start": 38.73,
+     "end": 39.23
+    },
+    {
+     "word": "December",
+     "start": 39.23,
+     "end": 39.51
+    },
+    {
+     "word": "2026.",
+     "start": 39.67,
+     "end": 40.23
+    },
+    {
+     "word": "The",
+     "start": 41.34,
+     "end": 41.56
+    },
+    {
+     "word": "proof",
+     "start": 41.56,
+     "end": 41.8
+    },
+    {
+     "word": "has",
+     "start": 41.8,
+     "end": 41.96
+    },
+    {
+     "word": "yet",
+     "start": 41.96,
+     "end": 42.16
+    },
+    {
+     "word": "to",
+     "start": 42.16,
+     "end": 42.3
+    },
+    {
+     "word": "receive",
+     "start": 42.3,
+     "end": 42.6
+    },
+    {
+     "word": "independent",
+     "start": 42.6,
+     "end": 42.92
+    },
+    {
+     "word": "refereeing.",
+     "start": 42.92,
+     "end": 43.68
+    },
+    {
+     "word": "We",
+     "start": 44.51,
+     "end": 44.69
+    },
+    {
+     "word": "have",
+     "start": 44.69,
+     "end": 44.81
+    },
+    {
+     "word": "not",
+     "start": 44.81,
+     "end": 44.99
+    },
+    {
+     "word": "rebuilt",
+     "start": 44.99,
+     "end": 45.31
+    },
+    {
+     "word": "the",
+     "start": 45.31,
+     "end": 45.47
+    },
+    {
+     "word": "Lean",
+     "start": 45.47,
+     "end": 45.63
+    },
+    {
+     "word": "proof",
+     "start": 45.63,
+     "end": 45.79
+    },
+    {
+     "word": "or",
+     "start": 45.79,
+     "end": 46.11
+    },
+    {
+     "word": "audited",
+     "start": 46.11,
+     "end": 46.55
+    },
+    {
+     "word": "its",
+     "start": 46.55,
+     "end": 46.73
+    },
+    {
+     "word": "axioms.",
+     "start": 46.73,
+     "end": 47.42
+    }
+   ]
+  }
+ ]
+}
