@@ -2,13 +2,21 @@
 
 An exposition of OpenAI's December 2026 proof of Schanuel's conjecture: the problem and its consequences, the three statements (MathDB, manuscript, Lean) compared, the manuscript's argument through marked periods, Kummer descent and jet bounds, the different route taken by the Lean proof, and the Lean declarations that carry each step. An article and a narrated film (8 minutes 13 seconds, in 4K, with subtitles in the picture and a quiet music bed).
 
-[Read the article (PDF)](https://github.com/cadamcat/schanuel-exposition/releases/latest/download/schanuel-exposition-article.pdf) · [Watch the film (4K)](https://github.com/cadamcat/schanuel-exposition/releases/latest/download/schanuel-exposition-film-4k.mp4) · [MathDB problem #316100](https://mathdb.com/p/316100)
+[Read the article (PDF)](https://github.com/cadamcat/schanuel-exposition/releases/latest/download/schanuel-exposition-article.pdf) · [Watch the film (4K)](https://github.com/cadamcat/schanuel-exposition/releases/download/v1.1.0/schanuel-exposition-film-4k.mp4) (v1.1.0) · [MathDB problem #316100](https://mathdb.com/p/316100)
 
 - Author: Yao Xu.
-- Version: v1.1.0.
-- Date: 22 December 2026.
+- Version: v1.2.0.
+- Date: 25 December 2026.
 
 Prepared by Yao Xu with AI assistance; the narration voice is synthesized with an open-source speech model.
+
+## Changes in v1.2.0
+
+- The article (version 1.2) is rewritten without evidence labels. The text itself says where a statement comes from, and what we checked is stated in full once, in Section 5.3.
+- Short explanations in words are added before the hard steps: why derivations measure transcendence degree, the forbidden integral direction, the Galois action on paths, the two counts behind the subgroup, the two sheets, evaluation at conjugate points, the residue, the question behind arithmetic tensor geometry, and the plan of the Lean proof. They follow the manuscripts' own explanations, cited by section and page; where a picture is ours, the text says so.
+- Credits that the manuscripts give and the article had left out are added: Gel'fond and Nesterenko on e and π; Schneider, Lang, Ramachandra and Roy on four exponentials; Waldschmidt on the p-adic conjecture; Kirby and Wilkie on exponential derivations; André on periods of 1-motives; Jossen, and Baril Boudreau and Perucca, on Kummer theory; Blázquez-Sanz, Casale, Freitag, Nagloo, Rosenlicht, Jaoui and Kirby on the residue argument.
+- The consequences of the theorem (four exponentials, the real exponential field, the p-adic analogue) move from the status section to the introduction.
+- The film is unchanged from v1.1.0. It follows version 1.0 of the article and shows that version's evidence labels.
 
 ## Changes in v1.1.0
 
@@ -17,13 +25,9 @@ Prepared by Yao Xu with AI assistance; the narration voice is synthesized with a
 - The article is unchanged; its PDF is attached to this release again, unchanged.
 - v1.0.0 stays available under its tag.
 
-## Status of each part
+## Status
 
-- **Manuscript claim:** OpenAI's *Schanuel's conjecture* (Theorem 1.1) proves that for complex z₁,…,z_m the transcendence degree of ℚ(z, e^z) is at least the rational rank of z.
-- **Lean:** the Comparator challenge statement `schanuel` (n ≤ trdeg over ℚ for ℚ-linearly independent z) is proved in the pinned source as `OAI.NumberTheory.Transcendence.schanuel`. Its proof follows a different route from the manuscript (a Laurent-series residue and an affine packet, rather than the manuscript's subgroup germ and projective residue); the article explains both. We have **not yet rebuilt** the development or run Comparator. A later version will report our build.
-- **Not established here:** independent refereeing of the manuscripts.
-
-Every paragraph of the article carries one of four labels: **Classical** (established literature, cited), **Manuscript claim** (asserted in a cited OpenAI manuscript, with section and page), **Proved in the Lean source** (a declaration with a proof body in the pinned Lean source, checked by reading the source; we have not yet rebuilt it), and **Interpretation** (our explanation or comparison).
+OpenAI's manuscript *Schanuel's conjecture* (Theorem 1.1) proves that for complex z₁,…,z_m the transcendence degree of ℚ(z, e^z) is at least the rational rank of z. The Lean source proves the Comparator statement `schanuel` (n ≤ trdeg over ℚ for ℚ-linearly independent z) as `OAI.NumberTheory.Transcendence.schanuel`, by a different route: a Laurent-series residue and an affine packet, rather than the manuscript's subgroup germ and projective residue. The article explains both. We read the manuscript and the Lean source; we have not built the Lean proof or run Comparator, and as of 25 December 2026 we know of no independent refereeing of the manuscripts.
 
 This exposition is our own work and has not been peer reviewed. Our contribution is the explanation, the comparison of the MathDB, manuscript and Lean statements, and the map from the manuscript's argument to the Lean declarations. The mathematics is due to the authors cited. Developed with AI assistance.
 
@@ -51,7 +55,7 @@ Attached to the release, not stored in Git:
 |---|---|
 | `schanuel-exposition-film-4k.mp4` | the film, 3840×2160 (the 1920×1080 layout rendered at twice the pixel density), with the subtitles in the picture; their text is `film/subtitles.srt` |
 | `schanuel-exposition-narration.flac` | the narration (voice only), lossless, all ten chapters in order; the film is rebuilt from it, and the build adds the music bed |
-| `schanuel-exposition-article.pdf` | the article, unchanged from v1.0.0 |
+| `schanuel-exposition-article.pdf` | the article, version 1.2 |
 
 The narration is synthesized with Chatterbox (Resemble AI, MIT licence), its default voice with exaggeration 0.35 and cfg_weight 0.4, sentence by sentence from the text in `film/audio/voice-request.json` (the script in spoken form: numbers written out as they are read). Each sentence was generated with up to four seeds and the take whose word-level transcription (faster-whisper large-v3) best matched the text was kept. Two sentences were generated again (`film/audio/voice-request-redo.json`) and the new takes replace the first ones inside their passages: "e and pi", which sounded like "e in pi" in the first take, and the sentence on Laurent series, where the name is respelled "Lor-on" in the text sent to the voice only. The script and subtitles keep the written form; `film/tools/voice_chatterbox.py` maps the transcription's word timings onto the written script and builds the chapters with the pipeline of `film/tools/narrate.py` (its speech-service step is not used). Chatterbox embeds an imperceptible audio watermark in its output, so the narration carries one. The music bed is composed in code (`film/tools/music_bed.py`, fixed seed) and mixed under the narration when the film is joined. The build reuses the saved narration and does not synthesize speech.
 

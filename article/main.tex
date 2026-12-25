@@ -27,22 +27,18 @@
 \DeclareMathOperator{\trdeg}{trdeg}
 \DeclareMathOperator{\rk}{rk}
 \DeclareMathOperator{\Res}{Res}
-\newcommand{\Classical}{\textit{Classical.}\enspace}
-\newcommand{\Manuscript}{\textit{Manuscript claim.}\enspace}
-\newcommand{\Source}{\textit{Proved in the Lean source (source inspection).}\enspace}
-\newcommand{\Interpretation}{\textit{Interpretation.}\enspace}
 \newcommand{\Locator}[2]{\nolinkurl{#1}\nobreak\mbox{:#2}}
-\newcommand{\Sch}[2]{\footnote{\cite{openai-schanuel}, #1,
+\newcommand{\Sch}[2]{\unskip\footnote{\cite{openai-schanuel}, #1,
   #2.}}
-\newcommand{\ATG}[2]{\footnote{\cite{openai-atg}, #1,
+\newcommand{\ATG}[2]{\unskip\footnote{\cite{openai-atg}, #1,
   #2.}}
-\newcommand{\Padic}[2]{\footnote{\cite{openai-padic}, #1,
+\newcommand{\Padic}[2]{\unskip\footnote{\cite{openai-padic}, #1,
   #2.}}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 
 \title{Schanuel's conjecture through periods and Lean}
 \author{Yao Xu}
-\date{Version 1.0, 13 December 2026}
+\date{Version 1.2, 25 December 2026}
 
 \begin{document}
 \maketitle
@@ -50,8 +46,7 @@
 \section{From two constants to a general problem}
 \label{sec:opening}
 
-\Classical
-The numbers $e$ and $\pi$ are both transcendental. Neither solves a
+The numbers $e$ and $\pi$ are both transcendental: neither solves a
 nonzero polynomial equation with rational coefficients
 \cite[standard Hermite--Lindemann]{baker}. Their
 individual transcendence leaves a different question.
@@ -63,45 +58,64 @@ linear and algebraic independence. Stephen Schanuel proposed it in
 the 1960s, and Serge Lang recorded it in his 1966 book
 \cite[Chapter III, historical note, pp.~30--31]{lang}.
 
-\Manuscript
 Start with complex numbers that satisfy no nontrivial rational linear
 relation. Form a list by keeping those numbers and adding all their
 exponentials. Schanuel's assertion is that the list contains at least
 as many algebraically independent numbers as there were starting
-arguments. OpenAI's manuscript asserts the full result.
+arguments. OpenAI's manuscript \emph{Schanuel's conjecture}
+\cite{openai-schanuel} proves the full result.
 To see its consequence for $e$ and $\pi$, take the arguments $1$
 and $i\pi$. They are rationally linearly independent, and their
 exponentials are $e$ and $-1$. The algebraic numbers $i$, $1$ and
 $-1$ contribute no transcendence. Thus the bound forces $e$ and
 $\pi$ to be algebraically independent.
 \Sch{\S1, Theorem 1.1 and the start of Corollary 1.2}{pp.~1--2}
+The manuscript recalls that Gel'fond predicted this independence and
+that Nesterenko proved the algebraic independence of $\pi$ and $e^\pi$
+\cite{nesterenko}.
+\Sch{\S1, applications of Schanuel's conjecture}{p.~2}
 
-\Interpretation
-The manuscript writes an argument $z$ as the integral of $du/u$
+The same bound has further consequences. The manuscript proves the four
+exponentials conjecture, which Waldschmidt attributes to Schneider,
+Lang and Ramachandra, and its strong form, which was suggested by Roy's
+work on matrices of logarithms \cite{waldschmidt,roy}.
+\Sch{\S1, Corollary 1.3 and the discussion before it}{pp.~2--3}
+It also applies the bound to the first-order theory of the
+real exponential field. Macintyre and Wilkie established
+decidability conditional on real Schanuel
+\cite{macintyre-wilkie}. Corollary~1.4 also gives a complete
+axiomatization, using Berarducci and Gallinaro's result
+\cite[Definition~4.5 and Theorem~14.4]{berarducci-gallinaro}.
+The manuscript obtains decidability there by enumerating the
+axioms and searching for a proof of a sentence or its negation.
+\Sch{\S1, Corollary 1.4}{pp.~3--4}
+A separate manuscript proves the $p$-adic
+analogue, which Waldschmidt had stated \cite{waldschmidt-padic}, for all
+primes, with arguments in the open disk of
+convergence of the $p$-adic exponential.
+\Padic{\S1, Theorem A}{p.~1}
+
+The proof starts from a picture of the argument as an integral.
+The manuscript writes $z$ as the integral of $du/u$
 along the path $u=e^{rz}$, with $r$ running from $0$ to $1$.
 Along the path, $du/u=z\,dr$. An additional counterclockwise
 turn around zero adds $2\pi i$ and leaves the endpoint $e^z$
-unchanged. The manuscript uses arithmetic information about roots
-of the endpoints to study these marked integrals.
+unchanged. These integrals are the periods of our title. The manuscript
+uses arithmetic information about roots
+of the endpoints to study them.
 \Sch{\S1 and \S3.1}{pp.~1, 8--9}
 
-\Interpretation
-OpenAI released the manuscripts and Lean source on 12 December
-2026.\footnote{\cite{openai-lean}, release commit \texttt{0a7d702b}
-and addition commit \texttt{2c4c41bc}.}
-The proof has yet to receive independent refereeing. We have not
-rebuilt the Lean proof or audited its axioms. The labels
-\textit{Classical} and \textit{Manuscript claim} point to the
-literature and the manuscripts, respectively. \textit{Proved in
-the Lean source (source inspection)} refers to a declaration with
-a proof in the pinned source as inspected in text.
-\textit{Interpretation} marks our explanations and comparisons.
+OpenAI released the manuscripts, together with a Lean proof of the same
+bound, on 12 December 2026.\footnote{\cite{openai-lean}, release commit
+\texttt{0a7d702b} and addition commit \texttt{2c4c41bc}.}
+We compared the statements and followed both arguments by reading them.
+We have not built the Lean proof, and as of 25 December 2026 we know of no
+independent refereeing of the manuscripts.
+Section~\ref{sec:caveats} says what was and was not checked.
 
-\clearpage
 \section{The three formulations}
 \label{sec:statement}
 
-\Interpretation
 \textbf{MathDB \#316100.} For every integer $n\geq 1$ and every tuple
 $z_1,\ldots,z_n\in\C$ linearly independent over $\Q$, the entry asks for
 \begin{equation}
@@ -110,12 +124,11 @@ $z_1,\ldots,z_n\in\C$ linearly independent over $\Q$, the entry asks for
 \end{equation}
 Here transcendence degree is the size of a transcendence basis over $\Q$.
 For this finitely generated field it is also the maximum size of an
-algebraically independent subfamily of the displayed generators.\footnote{MathDB,
-\cite{mathdb}, statement in \Locator{mathdb-316100.json}{4}. The last
+algebraically independent subfamily of the displayed generators.\footnote{\cite{mathdb},
+statement of the problem. The last
 description follows because every omitted generator is algebraic over the field
 of a maximal independent subfamily.}
 
-\Manuscript
 \textbf{OpenAI's Theorem 1.1.} For any $z=(z_1,\ldots,z_m)\in\C^m$,
 write $\rk_{\Q}z$ for the dimension of the rational span of its entries.
 Then\Sch{\S1, Theorem 1.1}{p.~1}
@@ -124,15 +137,13 @@ Then\Sch{\S1, Theorem 1.1}{p.~1}
   \label{eq:ms}
 \end{equation}
 
-\Source
-\textbf{Lean solution.} The declaration is
+\textbf{Lean solution.} The theorem in the Lean source is
 \nolinkurl{OAI.NumberTheory.Transcendence.schanuel}. Here and below,
 Lean citations refer to the revision in \cite{openai-lean}, indexed in
 Appendix~\ref{sec:lean-index}. The header at
 \Locator{Schanuel.lean}{\LeanSolutionLines} reads
 \VerbatimInput[fontsize=\small]{lean-quotes/solution.lean.txt}
 
-\Interpretation
 \textbf{Comparator target.} Comparator reads a separate challenge module
 with the same qualified theorem name. The target header at
 \Locator{ComparatorChallenges/Schanuel.lean}{\LeanChallengeLines} reads
@@ -141,17 +152,16 @@ as follows.\footnote{\cite{openai-lean},
 \Locator{lean/ComparatorChallenges/Schanuel.json}{1--14}.}
 \VerbatimInput[fontsize=\small]{lean-quotes/challenge.lean.txt}
 
-\Interpretation
-On source inspection, the two Lean headers express the same type.
-\texttt{Fin n} indexes the $n$ entries, \texttt{LinearIndependent} is rational
-linear independence of the indexed family, and \texttt{Set.range} collects its
-values. The scoped notation \texttt{cexp} denotes
+Read side by side, the two Lean headers express the same type.
+The $n$ entries are indexed by \texttt{Fin n}. The hypothesis
+\texttt{LinearIndependent} says that this indexed family is linearly independent
+over the rationals, and \texttt{Set.range} collects its values. The scoped notation \texttt{cexp} denotes
 \texttt{Complex.exp}.\footnote{The challenge opens the \texttt{Complex}
 scope at \Locator{lean/ComparatorChallenges/Schanuel.lean}{28--33}.
 See \Locator{Mathlib/Analysis/Complex/Exponential.lean}{65--66}
 at the pinned Mathlib revision.}
-The union of the two ranges supplies the generators to
-\texttt{IntermediateField.adjoin}. \texttt{Algebra.trdeg} returns a cardinal.
+The union of the two ranges is the set of generators given to the
+function \texttt{IntermediateField.adjoin}. \texttt{Algebra.trdeg} returns a cardinal.
 The coercion on $n$ is inferred in the challenge and explicit in the
 solution. Changing the hypothesis name from \texttt{h} to \texttt{hz}
 is immaterial. Section~\ref{sec:repro} gives the Comparator command.
@@ -174,13 +184,13 @@ Lean solution and Comparator & \texttt{Fin n} for every natural $n$,
           empty tuple, giving the bound $0\leq 0$. \\
 \bottomrule
 \end{tabularx}
-\caption{\textit{Interpretation.} The statements have the same mathematical
+\caption{In our reading, the statements have the same mathematical
 content with the indicated changes in presentation.}
 \label{tab:formulations}
 \end{table}
 
-\Interpretation
-For the reduction from \eqref{eq:mathdb} to \eqref{eq:ms}, choose a
+The two mathematical forms are equivalent. To pass from
+\eqref{eq:mathdb} to \eqref{eq:ms}, choose a
 basis from the entries. The field of that basis and its exponentials is a
 subfield of the original field, so the bound for the basis also bounds the
 larger field. A rank-zero tuple gives a tautological bound. In fact the two
@@ -193,7 +203,6 @@ The reverse implication just substitutes $\rk_{\Q}z=n$.
 
 \subsection{The classical results behind the conjecture}
 
-\Classical
 Hermite--Lindemann settles the $n=1$ case by giving transcendence
 of $e^z$ for every nonzero algebraic $z$. The general
 Lindemann--Weierstrass theorem says that exponentials of distinct
@@ -208,7 +217,6 @@ case. Hermite proved the transcendence of $e$. Lindemann's theorem
 yields that of $\pi$ using $e^{i\pi}=-1$
 \cite[standard Lindemann--Weierstrass theorem]{baker}.
 
-\Classical
 Baker's theorem gives a different boundary case for complex
 logarithms. Chosen logarithms of nonzero algebraic numbers
 that are linearly independent over $\Q$ are linearly independent
@@ -218,7 +226,6 @@ algebraic independence. If all exponentials are algebraic,
 all $n$ units of transcendence degree must come from the logarithms
 \cite[Conjecture~3.3]{waldschmidt}.
 
-\Classical
 Ax proved a differential-field analogue. For example, let $n\geq 1$, take
 $f_1,\ldots,f_n\in t\C[[t]]$ rationally linearly independent
 and let $g_i$ be their formal exponentials. In the Laurent series
@@ -230,7 +237,7 @@ therefore gives \cite[Theorem~3]{ax}
 \[
   \trdeg_{\C}\C(f_1,\ldots,f_n,g_1,\ldots,g_n)\geq n+1 .
 \]
-\Classical
+
 For an algebraic endpoint $y\notin\{0,1\}$, a logarithm is a
 relative period of $du/u$ on $\Gm$ with endpoints $1$ and $y$.
 The loop period $2\pi i$ records the choice of path. For $y=1$
@@ -239,17 +246,33 @@ Bertolin's treatment of periods of $1$-motives relates
 Schanuel's conjecture to a generalized period conjecture when
 the abelian part is absent, allowing the algebraically closed
 field of definition to vary \cite[Corollary~1.3 and \S3.5]{bertolin}.
+The manuscript credits André with the observation that this
+period conjecture recovers Schanuel's conjecture, in a letter printed in
+\cite[p.~26]{bertolin-andre}.
 \Sch{\S1.1, relation to $1$-motives}{p.~5}
 
 \section{The manuscript's proof in outline}
 \label{sec:overview}
 
-\Interpretation
-This section and Section~\ref{sec:steps} follow the manuscript's
+This section and Section~\ref{sec:steps} report the manuscript's
 period argument. Section~\ref{sec:lean-proof} follows the Lean source
 and compares its algebraic and arithmetic steps with the manuscript's.
 
-\Manuscript
+The manuscript bounds a transcendence degree from below by testing how
+the numbers can be varied. A field derivation $\C\to\C$ is an additive map
+that satisfies the product rule, and nothing more is asked of it. OpenAI's
+$p$-adic manuscript points out that a field derivation can be prescribed
+arbitrarily on a transcendence basis, with no continuity
+requirement.\Padic{\S1, field derivations and the chain rule}{p.~2}
+In our reading, this is why derivations can count: every further
+algebraically independent element of a field gives one more direction in
+which the field can be moved.
+Now move the endpoint $y=e^z$ of the path that represents $z$.
+Analytically, the integral changes to first order by $dy/y$. A field
+derivation need not obey this chain rule for the exponential, and the
+manuscript measures by how much it
+fails.\Sch{\S1.1, differential independence}{p.~4}
+
 The intermediate target is a rank statement in the Kähler differential space
 $\Omega^1_{\C/\Q}$. Write $d$ for the universal $\Q$-derivation and set
 \begin{equation}
@@ -269,11 +292,11 @@ functional on that basis after any choice on the extra vectors.
 Composing it with $d$ gives a single derivation with discrepancy
 $f$ on all of $\C$, by rational linearity.\Sch{\S1.1, Theorem 1.5}{p.~4}
 
-\Interpretation
-For intuition, $w$ compares two ways of varying the pair $(z,e^z)$.
-Following the usual analytic exponential graph makes $dz=dy/y$.
-A field derivation on $\C$ is an algebraic operation and may violate
-this equality. Ax fixes a derivation on a differential field and
+Thus $w$ compares two ways of varying the pair $(z,e^z)$: along the
+analytic exponential graph, where $dz=dy/y$, and by an algebraic
+operation that may violate this equality.
+In our reading, the manuscript turns Ax's setting around.
+Ax fixes a derivation on a differential field and
 starts with pairs satisfying its exponential differential equation.
 The manuscript varies derivations on the field of complex numbers
 and asks which discrepancies they can realize. For $z=1$ the
@@ -282,7 +305,13 @@ $z=i\pi$ it is $d(i\pi)$ since $e^{i\pi}=-1$.
 These are examples of the two sources of transcendence counted together
 in Schanuel's bound.\Sch{\S1.1}{pp.~4--5}
 
-\Manuscript
+The manuscript also credits Kirby, who proved the independence of these
+forms relative to a base field for certain extensions of exponential
+fields \cite{kirby}, and, citing Kirby, Wilkie for early use of
+exponential derivations. Kirby's result gives independence over $\Q$ if
+Schanuel's conjecture is assumed. The manuscript proves independence
+directly and deduces the conjecture.\Sch{\S1.1, related work}{p.~5}
+
 To get Theorem~1.1 from Theorem~1.5, set $K=\Q(z,e^z)$.
 If $B$ is a transcendence basis of $K/\Q$, every element of $K$
 is separable algebraic over $\Q(B)$. Differentiating its minimal
@@ -295,9 +324,27 @@ of $dB$ one at a time. Thus the complex span of $dK$ has dimension
 $\trdeg_{\Q}K$.
 The span contains each $w(z_j)$, giving the desired lower
 bound.\Sch{\S1.1, deduction of Theorem 1.1}{p.~4}
+The manuscript's local dimension formula, a further consequence of
+Theorem~1.5, identifies the dimension of the
+intersection of the algebraic locus with the exponential graph
+near the point: it is the transcendence degree minus the rational
+rank.\Sch{\S1.1, equality in Schanuel's bound}{pp.~4--5}
 
-\Manuscript
-For Theorem~1.5, suppose rational rank exceeds differential rank.
+The proof of Theorem~1.5 is by contradiction, and the manuscript's
+outline explains it through one forbidden
+direction.\Sch{\S1.2, outline of the proof}{pp.~5--6}
+If the theorem failed, the discrepancies realized by field derivations
+would fill only a proper subspace. For a shortest counterexample that
+subspace ``contains no nonzero integral vector with first coordinate
+zero'', and the aim is to produce one. Integers come from residues.
+At a zero or pole of an endpoint $y_i$, the form $dy_i/y_i$ has an
+integer residue, the order of $y_i$ there, while an exact term such as
+$dz_i$ has residue zero. The obstacle is that ``each $y_i$ is a unit near
+the original point''. The endpoint has to be carried to a place where it
+does vanish or blow up, and the residue found there has to be brought
+back to the original subspace.
+
+In detail, suppose rational rank exceeds differential rank.
 Adjoining $\theta=2\pi i$ preserves the positive rank deficit.
 If $\theta$ is in the rational span, both ranks are unchanged
 by rational linearity of $w$. Otherwise the rational rank grows by
@@ -316,7 +363,6 @@ combinations gives a shorter independent tuple. Its discrepancy image
 is the full quotient by the complex line through $(0,m)$. If $A_x$
 contained this line, it would be the whole space.\Sch{\S1.2 and \S2}{pp.~5--7}
 
-\Manuscript
 The proof now divides by whether all endpoints $y_j=e^{z_j}$ are
 algebraic. In that case the Galois action on roots of the $y_j$ and
 on roots of unity, combined with the fixed line test, yields algebraic
@@ -332,8 +378,8 @@ join.\Sch{\S1.2; \S7, conclusion}{pp.~5--6, 21}
 \begin{figure}[htbp]
 \centering
 \input{figures/proof-dependencies.tex}
-\caption{\textit{Interpretation.} The principal dependencies of the manuscript
-argument. The lower branch treats the moving-endpoint case.}
+\caption{The principal dependencies of the manuscript's
+argument, as we read them. The lower branch treats the moving-endpoint case.}
 \label{fig:proof-dependencies}
 \end{figure}
 
@@ -343,7 +389,25 @@ argument. The lower branch treats the moving-endpoint case.}
 \subsection{The loop, a marked path, and the Galois action}
 \label{sec:loop}
 
-\Manuscript
+When all endpoints are algebraic, the manuscript reduces algebraic
+independence ``to a question about the Galois action on
+paths''.\Sch{\S3}{p.~8} Roots connect the two. Lifting the path from $1$ to
+$y_i$ through the power map $u\mapsto u^N$ gives a path from $1$ to an
+$N$th root of $y_i$, and adding one loop to the path multiplies that root
+by a root of unity.\Sch{\S3.2}{p.~9} Galois automorphisms permute the
+roots, so on paths they act by scaling the loop and adding multiples of it
+to the path.\Sch{\S1}{p.~1} Here is an example of our own. For $y=2$ and $N=2$ the lifted
+path ends at $\sqrt2$. Adding a loop moves the end to $-\sqrt2$, and so
+does the automorphism that sends $\sqrt2$ to $-\sqrt2$.
+
+A multiplicative relation among the endpoints restricts this action,
+since it ties their roots together. The main point of the computation
+below is that, up to roots of unity, ``these are all the equations
+needed''.\Sch{\S3.2, before Lemma 3.1}{p.~10} Where there are no such
+relations, the action is as large as it can be, and the companion
+manuscript's fixed line test then rules out every nonzero polynomial
+relation among the integrals.\Sch{\S1}{p.~1}
+
 Put $y_i=e^{z_i}$. The path $u(r)=e^{rz_i}$ for $0\leq r\leq 1$
 runs from $1$ to $y_i$ and satisfies $u'(r)/u(r)=z_i$, so its
 integral of $du/u$ is $z_i$. Adding one counterclockwise loop around
@@ -366,7 +430,6 @@ $c=(\theta,\ell)$ in the affine group $M=\Gm\ltimes\Ga^s$,
 with product $(a,b)(a',b')=(aa',b+ab')$.
 \Sch{\S1 and \S3.1}{pp.~1, 8--9}
 
-\Manuscript
 At dyadic level $N=2^j$, lift the path through $u\mapsto u^N$ starting
 at $1$. The lift ends at $\rho_{i,j}=e^{\ell_i/N}$.
 If $\zeta_j=e^{\theta/N}$, the Galois action is
@@ -394,7 +457,6 @@ inverse limit gives $D(\lambda\cdot b)=(a-1)D r_\lambda$,
 and division by $D$ is valid in $\Q_2$.
 \Sch{\S3.2, Lemma 3.1}{pp.~9--10}
 
-\Manuscript
 For the reverse inclusion, let $u\in\Q_2^s$ be a row killing all
 translations over the cyclotomic tower, that is, all $b(g)$ with
 $\chi(g)=1$. By the affine group law,
@@ -411,7 +473,6 @@ where the exponent $c_0$ is read modulo $2^j$. Its $2^j$th
 power is $y^{u_j}$, so this gives a $2^j$th root in $K$.
 \Sch{\S3.2, Lemma 3.1, cyclotomic descent}{p.~10}
 
-\Manuscript
 Put these roots in the group $R$ of elements of $K^\times$
 some positive power of which belongs to the multiplicative group
 generated by $y_1,\ldots,y_s$. The divisor image of $R$ is
@@ -428,8 +489,12 @@ cyclotomic image give density in $H$. The same closure persists
 under finite extensions because the restricted Galois image has
 finite index and $H$ is irreducible.
 \Sch{\S3.2, Lemma 3.1, finite generation and density}{pp.~10--11}
+The manuscript relates its computation to earlier work: Jossen's
+comparison for $1$-motives \cite{jossen}, Bertolin's dimension formula
+\cite{bertolin}, and the Kummer theory of function fields of Baril
+Boudreau and Perucca \cite{baril-boudreau-perucca}. It computes the image
+directly to keep track of the marking.\Sch{\S3.2, before Lemma 3.1}{p.~10}
 
-\Manuscript
 \textbf{Algebraic endpoints.} Here the marking is chosen so that
 $\ell=z$. A nontrivial torsion relation would give a rational
 relation among $\theta,z_1,\ldots,z_s$, so $H=M$.
@@ -451,7 +516,23 @@ $s=0$.\Sch{\S3.1 and \S3.3, Proposition 3.2}{pp.~9, 11--12}
 \subsection{From arithmetic on nearby sheets to a subgroup germ}
 \label{sec:sheets}
 
-\Manuscript
+When an endpoint is transcendental, the manuscript lets it vary on an
+algebraic variety and approximates the original point by small analytic
+branches. The arithmetic action on paths determines a group for each
+branch.\Sch{\S1 and \S1.2}{pp.~1, 6}
+What must be shown is that the germ of this group lies in the local image
+of the whole variety, and the manuscript explains the reason by comparing
+two counts. If the group has dimension $h$, its polynomial functions of
+degree at most $d$ form a space of dimension on the order of $d^h$. If the
+group germ were not contained in that image, their intersection
+would retain only $O(j^{h-1})$ independent Taylor coefficients of order
+less than $j$. Tested up to order $Ld$, all but a small proportion of
+a suitable basis of functions would then vanish on the intersection to the
+full order $Ld$, so the mean order of vanishing would be close to $Ld$.
+Arithmetic bounds the same mean by $Cd$, with $C$ independent of $d$ and
+$L$. Choosing $L>C$ and then $d$ large makes the two bounds
+incompatible.\Sch{\S1.2, outline of the proof}{p.~6}
+
 \textbf{Moving endpoints.} Let $W$ be a smooth affine open of the
 rational algebraic locus of $x=(\theta,z,y)$. Write $t$ for the
 coordinate with value $\theta$ at $x$. Suppose $y_1(x)$ is
@@ -477,8 +558,15 @@ $Y_x$, and a tangent vector at $x$ whose image lies in its Lie
 algebra and on which $dy_1$ is nonzero.
 \Sch{\S2, Proposition 2.1}{p.~7}
 
-\Manuscript
-\textbf{The two sheets.} At scale $k$, the manuscript uses a variety
+\textbf{The two sheets.} Near $x$ the algebraic coordinates $(t,z)$ agree
+only approximately with the integrals $(\theta,\log y)$, so a linear
+relation among the integrals gives at first only an approximate relation
+among the coordinates. The manuscript uses two branches of the same cover
+to ``deduce exact vanishing from an approximation''. For the polynomials in
+question, ``every nonzero value on the finer branch exceeds the
+approximation error'', so a value below that error is zero. The coarser branch supplies algebraic points of small
+height for the arithmetic estimate.\Sch{\S4.1}{p.~12}
+At scale $k$, the manuscript uses a variety
 mapping to $W$ and finite étale over an open piece of affine space.
 A sheet is the image of a local analytic section over a polydisk in
 that affine space. One of the base coordinates is $y_1$, so $dy_1$
@@ -494,7 +582,6 @@ closed points used in the orbit estimate. Both sheets can be
 lifted to a common fixed cover with the marking preserved.
 \Sch{\S4.1, companion Lemmas 4.1--4.2}{pp.~12--13}
 
-\Manuscript
 On the fine sheet the two goals, in the notation of manuscript
 equation (4.1), are
 \begin{equation}
@@ -525,7 +612,6 @@ into $\operatorname{Lie}H_{\C}$. The second inclusion concerns
 the image of the whole ambient germ $(W,p)$.
 \Sch{\S4, equation (4.1) and companion Theorem 6.1}{pp.~12--14}
 
-\Manuscript
 \textbf{Degree versus order.} To get $(H,1)\subset Y_p$, restrict
 degree-$\le d$ polynomials to $H$. If $I_d\subset A_d$ consists
 of those vanishing on $H$, then $Q_d=A_d/I_d$ has dimension
@@ -549,7 +635,6 @@ intersection with the equation $u^r=0$ leaves
 $\min(r,j)$ coefficients modulo $u^j$.
 \Sch{\S4.2 and \S\S5--6, Lemmas 5.1--5.2}{pp.~14--17}
 
-\Manuscript
 If containment fails, Lemma~5.1 gives a fixed bound on the order
 of at least one nonzero restriction of an equation of $Y_p$ to $H$.
 In étale coordinates, the Taylor coefficients of $\Phi_p$
@@ -566,7 +651,6 @@ stabilize in that Noetherian ring. Consequently finitely many
 coefficients test containment, uniformly in $p$ and $H$.
 \Sch{\S5, Lemma 5.1, uniform contact order}{p.~15}
 
-\Manuscript
 If a restricted equation has order $u$ below that fixed bound,
 its multiples by polynomials of degree $<j-u$ have independent
 jets modulo degree $j$, because orders add. In the quotient by
@@ -578,7 +662,6 @@ the mean in \eqref{eq:mean-order} is therefore at least
 $Ld-O_L(1)$, since $\sum_{j=1}^{Ld}j^{h-1}/q=O_L(1)$.
 \Sch{\S5, Lemma 5.1, and \S7, jet count}{pp.~15, 17, 20}
 
-\Manuscript
 \textbf{A filtration fixed before taking sheets.} The arithmetic
 comparison needs an algebraic filtration on $W$ for fixed $d,n$,
 whereas $I_d$ changes with the sheet. Use an ambient system
@@ -601,8 +684,21 @@ of the map onto $Y_p$ let one read the resulting jet condition
 back on $Y_p$. This gives Lemma~5.2.
 \Sch{\S5.1, equation (5.1) and Lemma 5.2}{pp.~16--17}
 
-\Manuscript
-\textbf{Arithmetic upper bound.} On $Q_d$, evaluation at $1$
+\textbf{Arithmetic upper bound.} The upper bound comes from evaluating
+polynomials at the identity. This evaluation kills the first step of the
+filtration, and its arithmetic translates span the dual space, but a
+translate ``may no longer kill that step''. The manuscript therefore uses
+``evaluation at $1$ in several conjugate fibers'' and transports the
+results back to one fiber, where they give the different rows needed to
+span the dual.\Sch{\S6}{p.~17} The $p$-adic manuscript states the count
+behind its analogous step. If several evaluations together separate the
+polynomials in a space, the dimension of the space is at most the sum of
+the dimensions of their images. There ``each image is estimated at a
+different embedding'', and dimension is replaced by a length modeled on
+the logarithm of the order of a finite abelian
+group.\Padic{\S1.4, counting Taylor conditions}{p.~6}
+
+In detail, evaluation at $1$ on $Q_d$
 has kernel $(F_p')^1$. When the marking is transported to a
 conjugate fiber, evaluation there reads a translated row in
 the original fiber. A finite cover records enough binary digits
@@ -617,7 +713,6 @@ same original flag for every row, and the gap ensures the
 flag dimensions are constant along each fine sheet.
 \Sch{\S6, Proposition 6.1 and the digit-block comparison}{pp.~17--20}
 
-\Manuscript
 For the resulting upper bound, the relative homology has a
 weight-$-2$ loop and a weight-zero boundary quotient. The
 degree-one polynomial realization is built from their duals
@@ -631,7 +726,6 @@ Proposition~6.1 thus bounds \eqref{eq:mean-order} by $Cd$
 for a constant $C$ independent of both $d$ and $n$.
 \Sch{\S\S3.1, 3.3 and 6.1, Proposition 6.1}{pp.~9, 11, 17--18}
 
-\Manuscript
 First take the uniform constant $C$ from the arithmetic estimate.
 Choose an integer $L>C$ and then $d$ large enough that the
 lower bound $Ld-O_L(1)$ exceeds $Cd$ for every possible $h$.
@@ -651,7 +745,19 @@ at $x$. This gives Proposition~2.1.
 \subsection{A residue returns an integral translation}
 \label{sec:residue}
 
-\Manuscript
+Section~\ref{sec:overview} left one obstacle: near $x$ no endpoint has a
+zero or a pole. The manuscript must therefore ``pass from the analytic germ
+to an algebraic variety on which we can take a projective
+model''.\Sch{\S2}{p.~7} In our reading, this is what the subgroup is for,
+since the logarithms are not algebraic functions. On the graph over the
+inverse image of the subgroup one has $\log y=z-\theta b$, where the
+translation $b$ is an algebraic coordinate. The logarithm can thus be
+replaced by algebraic functions, and on the Zariski closure one can still
+form the rational differential $dy/y-dz+\theta\,db$. A zero or pole of an
+endpoint then gives an integral vector, and a conjugation in the affine
+group carries it back to the original
+subspace.\Sch{\S1.2, outline of the proof}{pp.~5--6}
+
 Take a connected germ $B$ of the local inverse image of $H$,
 through $x$, and the complex Zariski closure $G$ of the graph of
 $\Phi|_B$ inside $W_{\C}\times H$. The varying tangent makes
@@ -671,8 +777,11 @@ the tangent of that manifold at $0$. Since the graph is Zariski
 dense in $G$, the rational map recording the image subspace is
 constant wherever it has maximal rank.
 \Sch{\S2, deduction from Propositions 3.2 and 2.1}{pp.~7--8}
+The manuscript adapts this constancy argument from Blázquez-Sanz, Casale,
+Freitag and Nagloo \cite{blazquez-sanz}. For the next step it uses the
+simple-pole argument of Rosenlicht \cite{rosenlicht} and refers also to
+Jaoui and Kirby \cite{jaoui-kirby}.\Sch{\S2}{p.~8}
 
-\Manuscript
 On a normal projective model of $G$ some divisor $E$ has
 $\operatorname{ord}_E(y_1)\ne0$. Otherwise $y_1$ would be
 regular everywhere on the normal projective variety and constant.
@@ -697,16 +806,34 @@ Section~\ref{sec:overview}'s minimality argument excludes it.
 \subsection{What arithmetic tensor geometry contributes}
 \label{sec:atg}
 
-\Manuscript
-In \emph{Arithmetic tensor geometry}, place tensor factors at
+\emph{Arithmetic tensor geometry} \cite{openai-atg} asks how much an error
+that is small at one place can change a bound obtained at
+another.\ATG{\S1}{p.~1} A place of a number field is one of its absolute
+values, coming from an embedding in $\C$ or from a prime. In the usual scalar argument of Diophantine
+approximation, one takes a field trace to construct an integer divisible by
+$2^q$. If it is nonzero, its absolute value is at least $2^q$, and bounding
+the sum of its conjugate terms gives a contradiction. The manuscript runs
+this argument with a tensor in place of the integer. Some conjugate terms may
+then have large entries, provided that they are simple in the sense of a
+spectral measure of tensor size.\ATG{\S1.3}{p.~4}
+
+That measure is modeled on the length of wire needed to share an index.
+The manuscript's first example compares two sums in which the index
+$j=1,2$ carries one bit. In $x_1y_1+x_2y_2$, with the points $x$ and $y$
+a unit apart, sharing the bit costs $1$. In $x_1w_1y_1+x_2w_2y_2$, with
+$w$ at the third vertex of a unit equilateral triangle, it costs $3/2$,
+half the perimeter of the triangle.\ATG{\S1.1}{p.~1} A test that groups the
+points into two sets and takes a matrix rank can miss this extra cost
+entirely.\ATG{\S1.2}{p.~3}
+
+In general, place tensor factors at
 points of a Euclidean plane. A shared index of dimension $d$
 on a set of factors at $I$ has cost
 $\Delta(I)\log_2 d$, with $\Delta(I)$ half the perimeter of
 the convex hull, interpreted as length for a segment.
 The costs add for independent indices. For two factors this is
-wire length times the number of bits shared. For a common binary
-index at all vertices of a unit equilateral triangle, the cost is
-$3/2$. Theorem~1.1 and Corollary~1.2 give a stable lower bound.
+wire length times the number of bits shared.
+Theorem~1.1 and Corollary~1.2 give a stable lower bound.
 If a tensor power of a product of shared indices is approximated
 by a sum of subexponentially many tensor restrictions of wire
 products, the largest wire cost still grows at the target rate.
@@ -716,9 +843,11 @@ The hypotheses control both a small relative Frobenius-norm error
 and an error divisible by a power of two, with the number of
 denominator bits negligible compared to the congruence precision.
 \ATG{\S\S1.1--1.2, Theorem 1.1 and Corollary 1.2}{pp.~1--3}
+For exact restrictions, without either error, the manuscript takes the
+corresponding statement from OpenAI's earlier work on the asymptotic
+spectrum of tensors \cite{openai-euclid}.\ATG{\S1.1}{p.~2}
 
-\Interpretation
-The digit blocks in the period argument provide an example of
+In our reading, the digit blocks in the period argument are an example of
 the shared data that these tensors are designed to track.
 At a conjugate point, an integral transport acts on a block
 by reduction modulo $2^\ell$. Evaluation extracts a linear
@@ -731,10 +860,9 @@ $\sum_{j=1}^{2^\ell}\bigotimes_{i\in I}e_j$.
 Independent blocks give tensor products. In this example
 the shared index measures dependence between observations
 of one block.
-\ATG{\S1.1, diagonal tensors}{p.~2}
+\ATG{\S1.1, diagonal tensors}{p.~2}\textsuperscript{,}%
 \Sch{\S6, flag states and transport of evaluation}{pp.~18, 20}
 
-\Manuscript
 The trace mechanism in \emph{Arithmetic tensor geometry} compares
 local tensor descriptions of a single algebraic tensor $T$.
 For a multiplier $\xi$ in its number field, take the trace
@@ -749,10 +877,10 @@ of controlled spectral value moves the rounding error into the
 small real-norm term $L$ of $Y=Z+G+L$.
 \ATG{\S1.3, field trace and simultaneous errors}{p.~4}
 
-\Interpretation
-This example explains why simultaneous control of real accuracy
-and dyadic precision is relevant to relating data at conjugate
-points. In the Schanuel manuscript the quantitative steps use
+In our reading, this example explains why simultaneous control of real
+accuracy and dyadic precision is relevant to relating data at conjugate
+points. The Schanuel manuscript says that the theory enters its proof
+through ``estimates for periods''.\Sch{\S1}{p.~1} Its quantitative steps use
 the specific estimates from \emph{Monodromy and algebraic relations
 among periods} \cite{openai-monodromy}. Prescribed lifts supply
 conjugates, the orbit estimate controls group equations and
@@ -767,7 +895,16 @@ for algebraic endpoints.
 \subsection{The proof chain in the source}
 \label{sec:lean-proof}
 
-\Source
+The Lean source proves the same bound with a different ending. A comment in
+the source describes its arithmetic data as ``the main inputs to our affine
+counterpart of the manuscript's final packet
+argument''.\footnote{\Locator{Schanuel/ArithmeticPlane/Approximation.lean}{9--19}.
+Paths are relative to the directory in Appendix~\ref{sec:lean-index}.}
+In our reading, a plane built from rational approximations takes the place
+of the manuscript's subgroup. A residue, used early, shows that this plane
+and the possible discrepancies together fill the whole space, and two
+incompatible estimates for the same lengths then rule the plane out.
+
 The public theorem calls \nolinkurl{Schanuel.Conjecture.holds}
 for the independent-tuple bound from Section~\ref{sec:statement}.
 The proof assembly supplies two inputs.
@@ -785,10 +922,8 @@ with a moving endpoint.\footnote{\Locator{Schanuel.lean}{12--15},
 \Locator{Schanuel/Proof.lean}{728--740},
 \Locator{Exponential/Headline.lean}{45--48},
 \Locator{Proofs/ExponentialAndLogarithmIndependence.lean}{107--124},
-and \Locator{Schanuel/Reduction.lean}{74--88}.
-Paths are relative to the directory in Appendix~\ref{sec:lean-index}.}
+and \Locator{Schanuel/Reduction.lean}{74--88}.}
 
-\Source
 The reduction represents the vector of discrepancies by the
 linear map \texttt{disc}. It uses strong induction on the
 dimension of the rational span after adjoining $2\pi i$, whose
@@ -810,7 +945,6 @@ dimension equal to the transcendence degree.%
 \Locator{Schanuel/Counterexample.lean}{13--57}, and
 \Locator{Schanuel/Reduction.lean}{30--118, 179--226}.}
 
-\Source
 \textbf{The residue comes first in the Lean reduction.}
 The source embeds the field so a
 coordinate transcendental over the constants becomes a positive
@@ -824,7 +958,6 @@ The source uses this identity to extract the order vector.
 An endpoint $1$ has order zero, including the loop endpoint.%
 \footnote{\Locator{Schanuel/Ax/Residue.lean}{33--47, 89--119, 182--226}.}
 
-\Source
 For a derivation $D$ moving an endpoint, that endpoint is
 transcendental over the field of $D$-constants. Suppose the
 discrepancy of $D$ belongs to a plane spanned by $D$-constant
@@ -837,7 +970,6 @@ records this consequence for every overfield.%
 \footnote{\Locator{Schanuel/Ax/Tangents.lean}{110--156, 243--253}
 and \Locator{Schanuel/Counterexample.lean}{34--52}.}
 
-\Source
 \textbf{The approximation plane.}
 \nolinkurl{NoCounterexample.holds} assembles the sheet, orbit and
 packet inputs. The arithmetic exclusion it invokes is
@@ -860,7 +992,6 @@ image together span the ambient space.%
 \Locator{Schanuel/Approximation/Construction.lean}{30--116, 145--229},
 and \Locator{Schanuel/ArithmeticPlane/Approximation.lean}{35--100}.}
 
-\Source
 \textbf{The contradiction on the plane.}
 The measurement system assigns a length to a state associated
 with a filtered polynomial space. For the profiles used in the
@@ -887,7 +1018,6 @@ approximation data.%
 \Locator{Schanuel/MomentPacking/Evaluation.lean}{30--34, 176--177},
 and \Locator{Schanuel/Specialization/Contradiction.lean}{46--85}.}
 
-\Interpretation
 Table~\ref{tab:crosswalk} compares the conclusions used at
 each stage. In particular, the manuscript gets a subgroup
 germ by comparing mean jet orders and then takes a residue.
@@ -895,7 +1025,7 @@ Lean uses the residue earlier to establish a tangential
 criterion and uses a packing inequality to rule out the
 resulting arithmetic data. The separate discrepancy declarations
 in the pinned source follow from the same surjectivity argument
-used by the solution for Schanuel's bound.
+used by the solution for Schanuel's bound.%
 \footnote{\cite{openai-lean}, \Locator{Schanuel/Discrepancy.lean}{43--88}.
 For the paper's route, see \cite{openai-schanuel}, \S\S2 and 5--7,
 pp.~7--8
@@ -925,7 +1055,7 @@ Final bound
    the space of derivations of $K$. \\
 \bottomrule
 \end{tabularx}
-\caption{\textit{Interpretation.} The manuscript and Lean dependency chains at
+\caption{The manuscript and Lean dependency chains, in our reading, at
 the level of their intermediate conclusions.}
 \label{tab:crosswalk}
 \end{table}
@@ -933,14 +1063,13 @@ the level of their intermediate conclusions.}
 \subsection{Reproducing the formal check}
 \label{sec:repro}
 
-\Interpretation
 Use the \texttt{openai/math} checkout at commit
 \texttt{0a7d702b}, Lean \texttt{v4.34.1}, and the checked-in
 dependency manifest, which pins Mathlib to \texttt{d13f23b7}.
-With the pinned Lake dependencies available and
-\texttt{comparator}, \texttt{landrun} and \texttt{lean4export}
-on the path, run the Schanuel configuration from the
-checkout's \texttt{lean/} directory.
+With the pinned Lake dependencies available, and with
+\texttt{landrun}, \texttt{comparator} and \texttt{lean4export}
+on the path, run the Schanuel configuration from
+the \texttt{lean/} directory of the checkout.%
 \footnote{\cite{openai-lean},
 \Locator{lean/lean-toolchain}{1},
 \Locator{lean/lake-manifest.json}{3--13},
@@ -950,7 +1079,6 @@ and \Locator{lean/formalization.yaml}{2036--2038}.}
 lake env comparator ComparatorChallenges/Schanuel.json
 \end{Verbatim}
 
-\Interpretation
 The challenge provides the expected theorem type, using a
 placeholder as its body. The source of the configured solution
 module contains the proof term. The JSON names the theorem and permits
@@ -978,31 +1106,16 @@ lake env lean Audit.lean
 \subsection{Status and scope}
 \label{sec:caveats}
 
-\Interpretation
 The manuscript is dated 9 December 2026 and appears in
-OpenAI's 12 December release. The Lean build and axiom inventory
-remain open for a later version.
-\Sch{title page and abstract}{p.~1}
+OpenAI's 12 December release.\Sch{title page and abstract}{p.~1}
+Its quantitative inputs come from the companion manuscript
+\cite{openai-monodromy}. We describe them as the Schanuel manuscript states
+them and have not examined their proofs. On the Lean side, we read the
+statement and the proof steps indexed in Appendix~\ref{sec:lean-index} at the
+pinned revision. We have not built the source, run Comparator or
+taken the axiom inventory of Section~\ref{sec:repro}, so what we say about
+the Lean proof rests on reading.
 
-\Manuscript
-The complex manuscript also gives applications to the four
-exponentials conjectures and to the first-order theory of the
-real exponential field. Macintyre and Wilkie established
-decidability conditional on real Schanuel
-\cite{macintyre-wilkie}. Corollary~1.4 also gives a complete
-axiomatization, using Berarducci and Gallinaro's result
-\cite[Definition~4.5 and Theorem~14.4]{berarducci-gallinaro}.
-The manuscript obtains decidability there by enumerating the
-axioms and searching for a proof of a sentence or its negation.
-Its local dimension formula identifies the dimension of the
-intersection of the algebraic locus with the exponential graph
-near the point. A separate manuscript states the $p$-adic
-analogue for all primes, with arguments in the open disk of
-convergence of the $p$-adic exponential.
-\Sch{\S1, Corollaries 1.3--1.4 and discussion after Theorem 1.5}{pp.~3--5}
-\Padic{\S1, Theorem A}{p.~1}
-
-\Interpretation
 The repository scope note lists separate Comparator targets for
 differential independence, $e$ and $\pi$, the four exponentials
 statements and the $p$-adic analogue. The general tensor bounds,
@@ -1014,7 +1127,7 @@ bound in Table~\ref{tab:formulations}.
 The article's original contributions are the three-way statement
 comparison, the dependency diagram, and the manuscript-to-Lean
 crosswalk. The mathematics and formalization are due to OpenAI and
-the cited antecedents.
+the cited antecedents.%
 \footnote{\cite{openai-lean}, \Locator{lean/docs/382.md}{14--39}
 and \Locator{lean/ComparatorChallenges/Schanuel.json}{1--14}.}
 
@@ -1023,7 +1136,6 @@ and \Locator{lean/ComparatorChallenges/Schanuel.json}{1--14}.}
 \section{Lean source index}
 \label{sec:lean-index}
 
-\Interpretation
 Paths in the table are relative to
 \nolinkurl{lean/OAI/NumberTheory/Transcendence/} at revision
 \texttt{0a7d702b}. The line ranges identify the definitions and
@@ -1053,7 +1165,7 @@ Source and lines & Contents used here \\
 \Locator{Schanuel/Ax/Residue.lean}{33--47, 89--119, 182--226}
   & Primitivity and the integral-vector argument via Laurent series. \\
 \Locator{Schanuel/Approximation/Construction.lean}{30--116, 145--229}\newline
-\Locator{Schanuel/ArithmeticPlane/Approximation.lean}{35--100}
+\Locator{Schanuel/ArithmeticPlane/Approximation.lean}{9--19, 35--100}
   & Coherent field embedding, arithmetic plane and approximation data. \\
 \Locator{Schanuel/MovingFlags/Measurement.lean}{31--47}\newline
 \Locator{Schanuel/Specialization/Measurements.lean}{96--104}\newline
